@@ -1,0 +1,15 @@
+{
+  "version": "0.1.0",
+  "notes": "Primera versión de DarkNex:\n- Cuentas, servidores e invitaciones por link\n- Canales de texto con mensajes en tiempo real\n- Imágenes, emojis, editar y borrar mensajes\n- Miembros en línea y \"está escribiendo…\"\n- App de Windows con actualizaciones automáticas\n- App de Android con aviso de nuevas versiones",
+  "pub_date": "2026-12-05T01:28:40.530Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDVuWlhYelR3SmFxTFBrdlhla29sMlRqcjg0Q2t4amRwRUdpaDZoczVSWWlxSXQxajcxRmowMmo0MlBOZlp6dHNRbkVxNDVVVzJ0bkdQcytVRERBa1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDMzNjc2CWZpbGU6RGFya05leF8wLjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjAKM2FNTlVuSE1tMnZ4VDNOZ2tvU1NsRjNCZENTRmJBVXVISFVnaDNXM3pWVXRUVFpoaFhrd2l2d1pQU0NEaXppcjJFaG4xWVFub0tQa0JNbEFINjhlQkE9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v0.1.0/DarkNex_0.1.0_x64-setup.exe"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDVuWlhYelR3SmFxTFBrdlhla29sMlRqcjg0Q2t4amRwRUdpaDZoczVSWWlxSXQxajcxRmowMmo0MlBOZlp6dHNRbkVxNDVVVzJ0bkdQcytVRERBa1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDMzNjc2CWZpbGU6RGFya05leF8wLjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjAKM2FNTlVuSE1tMnZ4VDNOZ2tvU1NsRjNCZENTRmJBVXVISFVnaDNXM3pWVXRUVFpoaFhrd2l2d1pQU0NEaXppcjJFaG4xWVFub0tQa0JNbEFINjhlQkE9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v0.1.0/DarkNex_0.1.0_x64-setup.exe"
+    }
+  }
+}
