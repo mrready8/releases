@@ -1,6 +1,6 @@
 {
-  "version": "1.1.0",
-  "notes": "✨ Más para tu comunidad:\n- Encuestas 📊: botón junto a los emojis, con duración y opción de varias respuestas; los resultados se ven en vivo\n- Emojis propios del servidor: súbelos en Ajustes → Emojis y úsalos con :nombre: o como reacción\n- Niveles 🏆: XP por participar, anuncio al subir de nivel, roles de recompensa, comandos !nivel y !top, y Ranking en el menú del servidor\n- Invitaciones: elige cuándo vencen y cuántos usos tienen; en Ajustes → Invitaciones ves quién las creó, sus usos y puedes revocarlas\n- Tu nivel aparece en tu perfil",
-  "pub_date": "2026-12-05T14:46:33.257Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.1.0/DarkNex_1.1.0_android.apk"
+  "version": "1.2.0",
+  "notes": "🛡️ Rangos mejorados:\n- Plantillas de rangos con un clic: Comunidad, Servidor FiveM / Roleplay (Fundador, Admin, Moderador, Soporte, Policía, EMS, Mecánico, Gobierno, VIP, Whitelist, Ciudadano), Streamer y Clan / Gaming\n- Ícono (emoji) para cada rango, visible junto al nombre en el chat, los miembros y el perfil\n- Permisos por rango en cada canal: ver, escribir, subir archivos, reaccionar, mencionar @everyone, entrar a voz, hablar, cámara/pantalla y soundboard (permitir, denegar o igual que el servidor)\n- Nuevos permisos de voz: entrar, hablar y cámara/pantalla\n- Verificador de permisos: en el perfil de alguien → \"Ver sus permisos\" muestra qué puede hacer y de qué rango le viene",
+  "pub_date": "2026-12-05T14:51:22.700Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.2.0/DarkNex_1.2.0_android.apk"
 }
