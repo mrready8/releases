@@ -1,15 +1,15 @@
 {
-  "version": "1.6.0",
-  "notes": "🏰 Herramientas de comunidad:\n- Botones dentro de los mensajes (también los pueden usar tus bots)\n- Menús de roles: cada miembro elige sus roles tocando botones (juegos, avisos, región…)\n- Tickets de soporte: un botón abre un canal privado con el equipo; se cierran y borran desde el mismo ticket\n- Formularios: postulaciones o solicitudes con preguntas; llegan al equipo con botones Aceptar / Rechazar y pueden dar un rol\n- Reglas obligatorias: hay que aceptarlas antes de escribir\n- Nivel de verificación (correo confirmado, cuenta nueva, tiempo en el servidor)\n- Canales de foro (cada tema es un post) y canales de anuncios que otros servidores pueden seguir\n- Advertencias con historial y acciones automáticas (silenciar o expulsar al acumular)\n- Limpiar mensajes en masa\n- Anti-raid: si entra mucha gente de golpe, se pausan las invitaciones; también puedes pausarlas a mano\n- Link de invitación personalizado (darknex…/invite/tu-comunidad)\n- Estadísticas del servidor: mensajes y entradas por día, canales y miembros más activos",
-  "pub_date": "2026-12-05T15:41:59.063Z",
+  "version": "1.7.0",
+  "notes": "🎙️ Voz avanzada:\n- Canales de escenario: solo hablan los oradores, el público levanta la mano ✋ y los moderadores los invitan a hablar\n- Chat de texto dentro de la sala de voz (botón 💬 arriba)\n- Susurrar 🤫: habla solo a las personas que elijas de la sala\n- Límite de personas por canal de voz (se ve \"2/5\" en la lista)\n- Calidad de audio por canal (32 a 256 kbps)\n- \"Jugando a…\": la app de PC detecta el juego abierto y lo muestra en tu perfil (se puede apagar en Notificaciones y privacidad)",
+  "pub_date": "2026-12-05T15:49:55.169Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDhkeHRGMUV1SjY5UW1UTFh2K2VVRk94NTNHWEdlQVRYN3QwYVpiZW5TekNwOWVid3ZIYXgxMXlScnpSY0J0bk9OMmJKMER1RlFZaDVaK2V0UXJDb3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDg1MTIxCWZpbGU6RGFya05leF8xLjYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS42LjAKTXMvN3RZNDhxWHNzR0RiT3orSHNFQTNIRVNZVnBjbkErNVRxekhvdXI5QXZFM2N3YXdEaWNLNUZMYW5xVG85aXZRRFpJT3Z0SWxWUkNmbUJBZlpkQVE9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.6.0/DarkNex_1.6.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHdFYnJ4QnplZUN1eGdXR1hhRDdCeExHQ1krUGFIZ0hqZ2VpcTdnS0E4eE9lN1M3a0VZYjhVbW5WVEwvWTdzVzZEdXVtZFplcVlrb25JUU5NWllhc3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDg1NjYyCWZpbGU6RGFya05leF8xLjcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS43LjAKNUlJeUJtK3JDQnZRUmZTY2JwV0o2bHhldnVHOE9zcTJhd2RBWmErNmFVcmpNVzd3SGhFQVhMR2VTcVJENlk3MlRxb1o3MlpiSUI2Y29HT1M5Z0Y4Qnc9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.7.0/DarkNex_1.7.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDhkeHRGMUV1SjY5UW1UTFh2K2VVRk94NTNHWEdlQVRYN3QwYVpiZW5TekNwOWVid3ZIYXgxMXlScnpSY0J0bk9OMmJKMER1RlFZaDVaK2V0UXJDb3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDg1MTIxCWZpbGU6RGFya05leF8xLjYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS42LjAKTXMvN3RZNDhxWHNzR0RiT3orSHNFQTNIRVNZVnBjbkErNVRxekhvdXI5QXZFM2N3YXdEaWNLNUZMYW5xVG85aXZRRFpJT3Z0SWxWUkNmbUJBZlpkQVE9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.6.0/DarkNex_1.6.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHdFYnJ4QnplZUN1eGdXR1hhRDdCeExHQ1krUGFIZ0hqZ2VpcTdnS0E4eE9lN1M3a0VZYjhVbW5WVEwvWTdzVzZEdXVtZFplcVlrb25JUU5NWllhc3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDg1NjYyCWZpbGU6RGFya05leF8xLjcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS43LjAKNUlJeUJtK3JDQnZRUmZTY2JwV0o2bHhldnVHOE9zcTJhd2RBWmErNmFVcmpNVzd3SGhFQVhMR2VTcVJENlk3MlRxb1o3MlpiSUI2Y29HT1M5Z0Y4Qnc9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.7.0/DarkNex_1.7.0_x64-setup.exe"
     }
   }
 }
