@@ -1,15 +1,15 @@
 {
-  "version": "1.0.0",
-  "notes": "🎉 DarkNex 1.0:\n- Skins: 10 temas de colores (Medianoche, Esmeralda, Carmesí, Oro real, AMOLED…) y uno personalizado con tus colores\n- Apariencia: tamaño de letra, bordes, modo compacto, brillo neón y menos animaciones (se guarda en tu cuenta)\n- Perfiles: banner (imagen o color), \"Sobre mí\" y pronombres\n- Apodos por servidor\n- Bots: crea tus bots con token y prográmalos (Node, Python, Lua para FiveM…)\n- Comandos personalizados sin programar: !ip, !tienda, !reglas… los contesta el bot DarkNex\n- Bienvenida automática, rol automático al entrar y reglas del servidor\n- AutoMod: palabras prohibidas, links, invitaciones, mayúsculas y exceso de menciones\n- Modo lento por canal\n- El ID de cada canal se ve al editarlo (para bots y webhooks)",
-  "pub_date": "2026-12-05T14:35:37.202Z",
+  "version": "1.1.0",
+  "notes": "✨ Más para tu comunidad:\n- Encuestas 📊: botón junto a los emojis, con duración y opción de varias respuestas; los resultados se ven en vivo\n- Emojis propios del servidor: súbelos en Ajustes → Emojis y úsalos con :nombre: o como reacción\n- Niveles 🏆: XP por participar, anuncio al subir de nivel, roles de recompensa, comandos !nivel y !top, y Ranking en el menú del servidor\n- Invitaciones: elige cuándo vencen y cuántos usos tienen; en Ajustes → Invitaciones ves quién las creó, sus usos y puedes revocarlas\n- Tu nivel aparece en tu perfil",
+  "pub_date": "2026-12-05T14:46:33.257Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHcrZE5Zb0ZaaGpiRlZGbVJaY1RrdkdVNEhhOUhzTkh0WExaVGpVOEZBYzFGSGlvbnFGcFZBTFJkTXp2dWJXQytRWk1MemFva1BKcnJ4dHloWUdFL3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDgxMTE3CWZpbGU6RGFya05leF8xLjAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjAKQUw2ZkxJbjJiRE9ZUklPamZ4L0ZNZ3FPSDh1NC9qQ3paeGRLUGgxWmx4K2R3SVdPdFRJWlE3ZHlLREUrVzNJWGFFRzkzc0NxNkpqMlpXblZrK1A3RGc9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.0.0/DarkNex_1.0.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDZDOVN4cmN2Y2ZqMlVNSzVRa3g5dHhRUVNJNkQxdVZQc0c2OFo0TWdPVk1FQWxIVEVlVmlKOHZmWnlkRkNjTlYvVG9CTVlESitMYWp2aG5aUVNDY0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDgxNzU5CWZpbGU6RGFya05leF8xLjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjAKdkppOTNtNDVYRTNJZkY0MkpYTmhTNTN1S0JQUEZWU2ZZbFpDeWhpUzMvV3pDSXhyTE95UUN6TUZCMlhpaEtTZ2w3UmFRRlFEbklNWDBwbERNYUt4QlE9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.1.0/DarkNex_1.1.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHcrZE5Zb0ZaaGpiRlZGbVJaY1RrdkdVNEhhOUhzTkh0WExaVGpVOEZBYzFGSGlvbnFGcFZBTFJkTXp2dWJXQytRWk1MemFva1BKcnJ4dHloWUdFL3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDgxMTE3CWZpbGU6RGFya05leF8xLjAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjAKQUw2ZkxJbjJiRE9ZUklPamZ4L0ZNZ3FPSDh1NC9qQ3paeGRLUGgxWmx4K2R3SVdPdFRJWlE3ZHlLREUrVzNJWGFFRzkzc0NxNkpqMlpXblZrK1A3RGc9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.0.0/DarkNex_1.0.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDZDOVN4cmN2Y2ZqMlVNSzVRa3g5dHhRUVNJNkQxdVZQc0c2OFo0TWdPVk1FQWxIVEVlVmlKOHZmWnlkRkNjTlYvVG9CTVlESitMYWp2aG5aUVNDY0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDgxNzU5CWZpbGU6RGFya05leF8xLjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjAKdkppOTNtNDVYRTNJZkY0MkpYTmhTNTN1S0JQUEZWU2ZZbFpDeWhpUzMvV3pDSXhyTE95UUN6TUZCMlhpaEtTZ2w3UmFRRlFEbklNWDBwbERNYUt4QlE9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.1.0/DarkNex_1.1.0_x64-setup.exe"
     }
   }
 }
