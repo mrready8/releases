@@ -1,15 +1,15 @@
 {
-  "version": "1.4.0",
-  "notes": "💬 Chat completo:\n- Hilos: abre un hilo en cualquier mensaje y conversa al costado sin llenar el canal\n- Chats de grupo (hasta 10 personas) con nombre, agregar y sacar personas\n- GIFs: botón GIF junto a los emojis (el administrador activa la búsqueda con una clave gratis)\n- Notas de voz: graba y envía audios con el micrófono\n- Arrastra y suelta varios archivos a la vez (hasta 10), o pégalos\n- Imágenes y videos como spoiler (se ven borrosos hasta tocarlos)\n- Reenviar mensajes a otro canal o chat, con comentario\n- Mensajes guardados 🔖 y copiar el link de un mensaje (al abrirlo te lleva directo)\n- Formato completo: bloques de código, citas, títulos y listas",
-  "pub_date": "2026-12-05T15:19:37.155Z",
+  "version": "1.5.0",
+  "notes": "🔔 Notificaciones, estados y privacidad:\n- Estados: En línea, Ausente, No molestar (sin avisos ni sonidos) e Invisible; toca tu nombre abajo a la izquierda\n- \"Ausente\" automático cuando no usas la app un rato\n- Silencia servidores o canales (15 min, 1 h, 8 h, 24 h o siempre) y elige: todos los mensajes, solo menciones o nada\n- Ignorar @everyone por servidor\n- Sonido al recibir menciones y contador de menciones en la pestaña\n- Modo streamer 🎥: oculta correo, invitaciones, tokens y el texto de los avisos mientras transmites\n- Privacidad: elige quién te puede escribir y quién te puede enviar solicitudes de amistad\n- Verificación en dos pasos con app de autenticación (con códigos de respaldo)\n- Dispositivos conectados: mira dónde tienes la sesión abierta y ciérrala en uno solo\n- Descarga tus datos y borra tu cuenta\n- Transfiere la propiedad de tu servidor a otra persona",
+  "pub_date": "2026-12-05T15:30:11.896Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaC96dnNJV3FHZUJJRFhBQ0Z3SmtseDZjTGF2RzFxT1pGUlR5aUtHakIyYzBmQ3M5NUtmaGkzVlNQclQwaGxWdnhEa1duVjdCU3dEOWhlLzNUOTVaZFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDgzODE0CWZpbGU6RGFya05leF8xLjQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS40LjAKblJCeVR0bFMwQWMwY0xCMWZiYUxIZTZ0dTdWYUllVnRiVFhRK3R2M25YaXdGSmpUdmRwWGFQaHQ3UU92Q2UxQ1h6MXMzNmhhcERoTU1iK2JoVkJSQWc9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.4.0/DarkNex_1.4.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHlXWE1BS3ZZVWQ1QU5jTnlid3FUV056bEhtRkVOcFd6SjBkTGd6OWd4ZHRtQVlITi9XWDhyYmJVZFZ4aWZpc2JBUnZBUTZzVGNvS2JVLzAzMTZrSUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDg0MzU0CWZpbGU6RGFya05leF8xLjUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS41LjAKaW1ienl5dndCaHNWbGpSeFFIaGQ3VHJEZHdVVkROREJ6SVhMZVNjbW9SZCtsQVR5RG8yOWh0NHcxVEc5cFg0MUhsdjExS2ZHSXVsclpFdExFVUhpQmc9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.5.0/DarkNex_1.5.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaC96dnNJV3FHZUJJRFhBQ0Z3SmtseDZjTGF2RzFxT1pGUlR5aUtHakIyYzBmQ3M5NUtmaGkzVlNQclQwaGxWdnhEa1duVjdCU3dEOWhlLzNUOTVaZFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDgzODE0CWZpbGU6RGFya05leF8xLjQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS40LjAKblJCeVR0bFMwQWMwY0xCMWZiYUxIZTZ0dTdWYUllVnRiVFhRK3R2M25YaXdGSmpUdmRwWGFQaHQ3UU92Q2UxQ1h6MXMzNmhhcERoTU1iK2JoVkJSQWc9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.4.0/DarkNex_1.4.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHlXWE1BS3ZZVWQ1QU5jTnlid3FUV056bEhtRkVOcFd6SjBkTGd6OWd4ZHRtQVlITi9XWDhyYmJVZFZ4aWZpc2JBUnZBUTZzVGNvS2JVLzAzMTZrSUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDg0MzU0CWZpbGU6RGFya05leF8xLjUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS41LjAKaW1ienl5dndCaHNWbGpSeFFIaGQ3VHJEZHdVVkROREJ6SVhMZVNjbW9SZCtsQVR5RG8yOWh0NHcxVEc5cFg0MUhsdjExS2ZHSXVsclpFdExFVUhpQmc9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.5.0/DarkNex_1.5.0_x64-setup.exe"
     }
   }
 }
