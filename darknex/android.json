@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "notes": "🎙️ ¡Llegó la voz!\n- Canales de voz: haz clic en uno para entrar y hablar\n- Ves quién está en cada canal, quién habla (aro verde) y quién está silenciado\n- Botones para silenciar el micrófono y ensordecerte\n- \"Pulsar para hablar\" con la tecla que tú elijas\n- Elegir micrófono y salida de audio, prueba de micrófono y reducción de ruido\n- Tarjeta \"En voz ahora\" con botón para unirse\n- Sonidos al entrar y salir",
-  "pub_date": "2026-12-05T03:40:14.038Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v0.4.0/DarkNex_0.4.0_android.apk"
+  "version": "0.5.0",
+  "notes": "📺 Video y compartir pantalla:\n- Enciende tu cámara dentro de un canal de voz\n- Comparte tu pantalla (con sonido) en alta calidad, ideal para streams y FiveM\n- Sala de voz con mosaicos de cámaras y pantallas\n- Haz clic en un video para ampliarlo, o ponlo en pantalla completa\n- Insignia \"EN VIVO\" en la lista cuando alguien comparte pantalla\n- La calidad del video se ajusta sola según tu conexión",
+  "pub_date": "2026-12-05T03:49:37.355Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v0.5.0/DarkNex_0.5.0_android.apk"
 }
