@@ -1,15 +1,15 @@
 {
-  "version": "1.3.0",
-  "notes": "📡 Directos y eventos:\n- Avisos de directos de Twitch y Kick: cuando alguien entra en vivo, el bot DarkNex lo anuncia con título, juego y miniatura (Ajustes → Directos, con botón \"Probar\")\n- Eventos del servidor 📅: fecha, hora, lugar, canal de voz e imagen; botón \"Me interesa\"\n- Recordatorio 15 minutos antes a los interesados y anuncio automático cuando empieza\n- El próximo evento aparece arriba de la lista de canales",
-  "pub_date": "2026-12-05T14:54:17.621Z",
+  "version": "1.4.0",
+  "notes": "💬 Chat completo:\n- Hilos: abre un hilo en cualquier mensaje y conversa al costado sin llenar el canal\n- Chats de grupo (hasta 10 personas) con nombre, agregar y sacar personas\n- GIFs: botón GIF junto a los emojis (el administrador activa la búsqueda con una clave gratis)\n- Notas de voz: graba y envía audios con el micrófono\n- Arrastra y suelta varios archivos a la vez (hasta 10), o pégalos\n- Imágenes y videos como spoiler (se ven borrosos hasta tocarlos)\n- Reenviar mensajes a otro canal o chat, con comentario\n- Mensajes guardados 🔖 y copiar el link de un mensaje (al abrirlo te lleva directo)\n- Formato completo: bloques de código, citas, títulos y listas",
+  "pub_date": "2026-12-05T15:19:37.155Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDVqVVR2SDkyYlJwTWFIT1JNcm41Ni9HWWRMYWZBZ0srZmlSNlFDaElDcHFRRkZLYTF6b2d0RncxNHVoYnFzMXZIQUlIQjFjblU2K21vZmFOdy95WUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDgyMjgwCWZpbGU6RGFya05leF8xLjMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4zLjAKV3IzMDBLSEEvYXZDV0g4NjRqaVVJZk5WeCtZeTVmb3FJRHc4NjVGM2lUaTgvRTZJSUtBRUcvd1NPVXVkY1N1dERVS0loSXgrdVRNa1lPZkxSTjlvQnc9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.3.0/DarkNex_1.3.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaC96dnNJV3FHZUJJRFhBQ0Z3SmtseDZjTGF2RzFxT1pGUlR5aUtHakIyYzBmQ3M5NUtmaGkzVlNQclQwaGxWdnhEa1duVjdCU3dEOWhlLzNUOTVaZFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDgzODE0CWZpbGU6RGFya05leF8xLjQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS40LjAKblJCeVR0bFMwQWMwY0xCMWZiYUxIZTZ0dTdWYUllVnRiVFhRK3R2M25YaXdGSmpUdmRwWGFQaHQ3UU92Q2UxQ1h6MXMzNmhhcERoTU1iK2JoVkJSQWc9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.4.0/DarkNex_1.4.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDVqVVR2SDkyYlJwTWFIT1JNcm41Ni9HWWRMYWZBZ0srZmlSNlFDaElDcHFRRkZLYTF6b2d0RncxNHVoYnFzMXZIQUlIQjFjblU2K21vZmFOdy95WUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDgyMjgwCWZpbGU6RGFya05leF8xLjMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4zLjAKV3IzMDBLSEEvYXZDV0g4NjRqaVVJZk5WeCtZeTVmb3FJRHc4NjVGM2lUaTgvRTZJSUtBRUcvd1NPVXVkY1N1dERVS0loSXgrdVRNa1lPZkxSTjlvQnc9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.3.0/DarkNex_1.3.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaC96dnNJV3FHZUJJRFhBQ0Z3SmtseDZjTGF2RzFxT1pGUlR5aUtHakIyYzBmQ3M5NUtmaGkzVlNQclQwaGxWdnhEa1duVjdCU3dEOWhlLzNUOTVaZFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDgzODE0CWZpbGU6RGFya05leF8xLjQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS40LjAKblJCeVR0bFMwQWMwY0xCMWZiYUxIZTZ0dTdWYUllVnRiVFhRK3R2M25YaXdGSmpUdmRwWGFQaHQ3UU92Q2UxQ1h6MXMzNmhhcERoTU1iK2JoVkJSQWc9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.4.0/DarkNex_1.4.0_x64-setup.exe"
     }
   }
 }
