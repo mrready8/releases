@@ -1,15 +1,15 @@
 {
-  "version": "0.9.0",
-  "notes": "🎙️ Voz pro:\n- Pulsar para hablar que funciona dentro del juego (FiveM y otros) en la app de PC, también con los botones laterales del mouse\n- Cambiador de voz con 14 voces: grave, gigante, aguda, ardilla, robot, alien, demonio, fantasma, radio policía, teléfono, megáfono, eco y estadio\n- Mejora de sonido: ecualizador (voz clara, cálida, locutor), nivelador de volumen, puerta de ruido y volumen del micrófono\n- Prueba tu micrófono y escúchate con los efectos antes de entrar\n- Volumen de cada persona (0% a 200%), solo para ti\n- Soundboard: 8 sonidos incluidos y los que suba tu servidor\n- Moderación de voz: silenciar, ensordecer, mover de canal y desconectar (permisos nuevos)\n- Nuevas opciones: cancelación de eco y volumen automático",
-  "pub_date": "2026-12-05T14:24:06.806Z",
+  "version": "1.0.0",
+  "notes": "🎉 DarkNex 1.0:\n- Skins: 10 temas de colores (Medianoche, Esmeralda, Carmesí, Oro real, AMOLED…) y uno personalizado con tus colores\n- Apariencia: tamaño de letra, bordes, modo compacto, brillo neón y menos animaciones (se guarda en tu cuenta)\n- Perfiles: banner (imagen o color), \"Sobre mí\" y pronombres\n- Apodos por servidor\n- Bots: crea tus bots con token y prográmalos (Node, Python, Lua para FiveM…)\n- Comandos personalizados sin programar: !ip, !tienda, !reglas… los contesta el bot DarkNex\n- Bienvenida automática, rol automático al entrar y reglas del servidor\n- AutoMod: palabras prohibidas, links, invitaciones, mayúsculas y exceso de menciones\n- Modo lento por canal\n- El ID de cada canal se ve al editarlo (para bots y webhooks)",
+  "pub_date": "2026-12-05T14:35:37.202Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaC8wQ2lqZHhBLzQ1TlQzSTNXbjNnVlI2OVJEZWNZdTJUOWZITTZSMUdUNGV2ckVjRnkyR2ROVUg4dnFuRkJ6aTVZVThjTEpXRS9oZTExb1ZZSU9uUVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDgwMjU3CWZpbGU6RGFya05leF8wLjkuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC45LjAKRHdMcEJ1SmNsbitHWGpxd2VVV1J2NnBLcmljMFpPZ3NCa2dJSlFTN2JqdHd2dWI5a08ySnc2bTdoazgvdkRYRlNScUovbGUrYUdaU2UySWdYN3RrQ3c9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v0.9.0/DarkNex_0.9.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHcrZE5Zb0ZaaGpiRlZGbVJaY1RrdkdVNEhhOUhzTkh0WExaVGpVOEZBYzFGSGlvbnFGcFZBTFJkTXp2dWJXQytRWk1MemFva1BKcnJ4dHloWUdFL3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDgxMTE3CWZpbGU6RGFya05leF8xLjAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjAKQUw2ZkxJbjJiRE9ZUklPamZ4L0ZNZ3FPSDh1NC9qQ3paeGRLUGgxWmx4K2R3SVdPdFRJWlE3ZHlLREUrVzNJWGFFRzkzc0NxNkpqMlpXblZrK1A3RGc9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.0.0/DarkNex_1.0.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaC8wQ2lqZHhBLzQ1TlQzSTNXbjNnVlI2OVJEZWNZdTJUOWZITTZSMUdUNGV2ckVjRnkyR2ROVUg4dnFuRkJ6aTVZVThjTEpXRS9oZTExb1ZZSU9uUVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDgwMjU3CWZpbGU6RGFya05leF8wLjkuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC45LjAKRHdMcEJ1SmNsbitHWGpxd2VVV1J2NnBLcmljMFpPZ3NCa2dJSlFTN2JqdHd2dWI5a08ySnc2bTdoazgvdkRYRlNScUovbGUrYUdaU2UySWdYN3RrQ3c9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v0.9.0/DarkNex_0.9.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHcrZE5Zb0ZaaGpiRlZGbVJaY1RrdkdVNEhhOUhzTkh0WExaVGpVOEZBYzFGSGlvbnFGcFZBTFJkTXp2dWJXQytRWk1MemFva1BKcnJ4dHloWUdFL3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDgxMTE3CWZpbGU6RGFya05leF8xLjAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjAKQUw2ZkxJbjJiRE9ZUklPamZ4L0ZNZ3FPSDh1NC9qQ3paeGRLUGgxWmx4K2R3SVdPdFRJWlE3ZHlLREUrVzNJWGFFRzkzc0NxNkpqMlpXblZrK1A3RGc9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.0.0/DarkNex_1.0.0_x64-setup.exe"
     }
   }
 }
