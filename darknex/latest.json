@@ -1,15 +1,15 @@
 {
-  "version": "0.7.0",
-  "notes": "🔐 Cuentas más seguras y panel de administración:\n- Las cuentas nuevas se confirman con un código que llega al correo\n- ¿Olvidaste tu contraseña? Recupérala con un código por correo\n- Inicia sesión con tu usuario o tu correo\n- Cuenta y seguridad: cambia tu correo y tu contraseña, y cierra la sesión en todos tus dispositivos\n- Reporta mensajes o usuarios (bandera 🚩) y los administradores lo revisan\n- Panel de administración de DarkNex: estadísticas, usuarios, suspensiones, servidores y reportes\n- Anti-spam: límite de mensajes seguidos y de mensajes repetidos",
-  "pub_date": "2026-12-05T05:31:55.021Z",
+  "version": "0.8.0",
+  "notes": "👥 Social:\n- Amigos: envía solicitudes por nombre de usuario, acéptalas y mira quién está en línea\n- Bloquear usuarios: no podrán escribirte y sus mensajes se ocultan\n- Centro de notificaciones 🔔 con menciones, respuestas y solicitudes de amistad\n- Explorar 🧭: encuentra servidores públicos y únete sin invitación\n- Los dueños pueden hacer su servidor público, con descripción y etiquetas\n- Búsqueda de mensajes en todo el servidor (escribe y pulsa Enter), también solo archivos\n- Toca un resultado o una notificación y te lleva directo al mensaje\n- Los \"no leídos\" ahora se sincronizan entre la PC, la web y el celular",
+  "pub_date": "2026-12-05T05:46:06.813Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDhEMXdtblF3WkpjeHB2Qy9BR2M3Z0l3VjhqK0pXTkdTa1RONytSUkJkaEwzN3NzWUJUc05MWk9pM1ZNYW5JVEs5eUJ6VXZPL3pYQTdTLzhoNmw4cXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ4NDg5CWZpbGU6RGFya05leF8wLjcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43LjAKK0Q0NmZ0K0Q3K0htclRLVExtcUR0NCtWcWJlQ3RQYjE2czU1NGdiRUNFb0N0ZVZ3L2VUZWd4bzdxVVhFVWh4VTRCWmFLNE5rNHBpdnBMbVRVUXp2QXc9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v0.7.0/DarkNex_0.7.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDhyb01WckRMSGRwYmxkREU0Skx0TnV1YXFXODFVR0FUTTNCaW94RktQY0hXdExxemhsOWl2UURGc1JnNlZIckRxMzFXaU1BTGVFKzJLbVdTVHVlRGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ5MTU4CWZpbGU6RGFya05leF8wLjguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC44LjAKNmRsUHpQdno1TDQ5RGNjR3FiVGxHVXE5V08vVmNHclE3ZDZJVTViRmxHaTJzVkhqc0lpc0xoNU9YWFJtbi9udzBwaUg2S0Q4ZzhrM3RidTYxbThOQmc9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v0.8.0/DarkNex_0.8.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDhEMXdtblF3WkpjeHB2Qy9BR2M3Z0l3VjhqK0pXTkdTa1RONytSUkJkaEwzN3NzWUJUc05MWk9pM1ZNYW5JVEs5eUJ6VXZPL3pYQTdTLzhoNmw4cXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ4NDg5CWZpbGU6RGFya05leF8wLjcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43LjAKK0Q0NmZ0K0Q3K0htclRLVExtcUR0NCtWcWJlQ3RQYjE2czU1NGdiRUNFb0N0ZVZ3L2VUZWd4bzdxVVhFVWh4VTRCWmFLNE5rNHBpdnBMbVRVUXp2QXc9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v0.7.0/DarkNex_0.7.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDhyb01WckRMSGRwYmxkREU0Skx0TnV1YXFXODFVR0FUTTNCaW94RktQY0hXdExxemhsOWl2UURGc1JnNlZIckRxMzFXaU1BTGVFKzJLbVdTVHVlRGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ5MTU4CWZpbGU6RGFya05leF8wLjguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC44LjAKNmRsUHpQdno1TDQ5RGNjR3FiVGxHVXE5V08vVmNHclE3ZDZJVTViRmxHaTJzVkhqc0lpc0xoNU9YWFJtbi9udzBwaUg2S0Q4ZzhrM3RidTYxbThOQmc9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v0.8.0/DarkNex_0.8.0_x64-setup.exe"
     }
   }
 }
