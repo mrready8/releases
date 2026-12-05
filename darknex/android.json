@@ -1,6 +1,6 @@
 {
-  "version": "0.5.0",
-  "notes": "📺 Video y compartir pantalla:\n- Enciende tu cámara dentro de un canal de voz\n- Comparte tu pantalla (con sonido) en alta calidad, ideal para streams y FiveM\n- Sala de voz con mosaicos de cámaras y pantallas\n- Haz clic en un video para ampliarlo, o ponlo en pantalla completa\n- Insignia \"EN VIVO\" en la lista cuando alguien comparte pantalla\n- La calidad del video se ajusta sola según tu conexión",
-  "pub_date": "2026-12-05T03:49:37.355Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v0.5.0/DarkNex_0.5.0_android.apk"
+  "version": "0.6.0",
+  "notes": "🛡️ Seguridad y bots externos:\n- Webhooks: tus scripts de FiveM, Twitch o GitHub pueden publicar mensajes en un canal (compatibles con el formato de Discord, con tarjetas de colores)\n- Registro de auditoría: mira quién expulsó, baneó, borró mensajes o cambió roles y canales\n- Copias de seguridad automáticas de la base de datos y de los archivos cada día\n- Formato de texto: **negrita**, *cursiva*, __subrayado__, ~~tachado~~, `código` y ||spoilers||\n- Aviso cuando el servidor está desactualizado respecto a la app\n- Corregido: el chat ahora baja hasta el final con mensajes grandes",
+  "pub_date": "2026-12-05T05:21:41.489Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v0.6.0/DarkNex_0.6.0_android.apk"
 }
