@@ -1,6 +1,6 @@
 {
-  "version": "1.7.0",
-  "notes": "🎙️ Voz avanzada:\n- Canales de escenario: solo hablan los oradores, el público levanta la mano ✋ y los moderadores los invitan a hablar\n- Chat de texto dentro de la sala de voz (botón 💬 arriba)\n- Susurrar 🤫: habla solo a las personas que elijas de la sala\n- Límite de personas por canal de voz (se ve \"2/5\" en la lista)\n- Calidad de audio por canal (32 a 256 kbps)\n- \"Jugando a…\": la app de PC detecta el juego abierto y lo muestra en tu perfil (se puede apagar en Notificaciones y privacidad)",
-  "pub_date": "2026-12-05T15:49:55.169Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.7.0/DarkNex_1.7.0_android.apk"
+  "version": "1.8.0",
+  "notes": "✨ Pulido y comodidad:\n- Ctrl+K: salta a cualquier canal, servidor o mensaje directo escribiendo su nombre\n- Atajos de teclado (Ctrl+/ para verlos todos): Alt+↑/↓ cambia de canal, Alt+Shift salta a no leídos, Ctrl+Shift+M silencia, Ctrl+Shift+D ensordece\n- Borradores: lo que dejas escrito en un canal se guarda al cambiar de canal\n- Flecha ↑ en la caja vacía edita tu último mensaje; Esc cancela la respuesta\n- Línea roja de \"Mensajes nuevos\" donde te quedaste\n- Videos de YouTube se reproducen dentro del chat\n- Arrastra los servidores de la barra izquierda para ordenarlos (se guarda en tu cuenta)\n- Calidad al compartir pantalla (720p a 1440p 60 fps, con o sin sonido) y de la cámara, en Ajustes de voz → Video y pantalla\n- Accesibilidad: modo alto contraste, links subrayados y borde visible al navegar con teclado",
+  "pub_date": "2026-12-05T16:09:46.294Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.8.0/DarkNex_1.8.0_android.apk"
 }
