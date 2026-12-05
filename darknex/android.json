@@ -1,6 +1,6 @@
 {
-  "version": "1.4.0",
-  "notes": "💬 Chat completo:\n- Hilos: abre un hilo en cualquier mensaje y conversa al costado sin llenar el canal\n- Chats de grupo (hasta 10 personas) con nombre, agregar y sacar personas\n- GIFs: botón GIF junto a los emojis (el administrador activa la búsqueda con una clave gratis)\n- Notas de voz: graba y envía audios con el micrófono\n- Arrastra y suelta varios archivos a la vez (hasta 10), o pégalos\n- Imágenes y videos como spoiler (se ven borrosos hasta tocarlos)\n- Reenviar mensajes a otro canal o chat, con comentario\n- Mensajes guardados 🔖 y copiar el link de un mensaje (al abrirlo te lleva directo)\n- Formato completo: bloques de código, citas, títulos y listas",
-  "pub_date": "2026-12-05T15:19:37.155Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.4.0/DarkNex_1.4.0_android.apk"
+  "version": "1.5.0",
+  "notes": "🔔 Notificaciones, estados y privacidad:\n- Estados: En línea, Ausente, No molestar (sin avisos ni sonidos) e Invisible; toca tu nombre abajo a la izquierda\n- \"Ausente\" automático cuando no usas la app un rato\n- Silencia servidores o canales (15 min, 1 h, 8 h, 24 h o siempre) y elige: todos los mensajes, solo menciones o nada\n- Ignorar @everyone por servidor\n- Sonido al recibir menciones y contador de menciones en la pestaña\n- Modo streamer 🎥: oculta correo, invitaciones, tokens y el texto de los avisos mientras transmites\n- Privacidad: elige quién te puede escribir y quién te puede enviar solicitudes de amistad\n- Verificación en dos pasos con app de autenticación (con códigos de respaldo)\n- Dispositivos conectados: mira dónde tienes la sesión abierta y ciérrala en uno solo\n- Descarga tus datos y borra tu cuenta\n- Transfiere la propiedad de tu servidor a otra persona",
+  "pub_date": "2026-12-05T15:30:11.896Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.5.0/DarkNex_1.5.0_android.apk"
 }
