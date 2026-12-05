@@ -1,15 +1,15 @@
 {
-  "version": "1.5.0",
-  "notes": "🔔 Notificaciones, estados y privacidad:\n- Estados: En línea, Ausente, No molestar (sin avisos ni sonidos) e Invisible; toca tu nombre abajo a la izquierda\n- \"Ausente\" automático cuando no usas la app un rato\n- Silencia servidores o canales (15 min, 1 h, 8 h, 24 h o siempre) y elige: todos los mensajes, solo menciones o nada\n- Ignorar @everyone por servidor\n- Sonido al recibir menciones y contador de menciones en la pestaña\n- Modo streamer 🎥: oculta correo, invitaciones, tokens y el texto de los avisos mientras transmites\n- Privacidad: elige quién te puede escribir y quién te puede enviar solicitudes de amistad\n- Verificación en dos pasos con app de autenticación (con códigos de respaldo)\n- Dispositivos conectados: mira dónde tienes la sesión abierta y ciérrala en uno solo\n- Descarga tus datos y borra tu cuenta\n- Transfiere la propiedad de tu servidor a otra persona",
-  "pub_date": "2026-12-05T15:30:11.896Z",
+  "version": "1.6.0",
+  "notes": "🏰 Herramientas de comunidad:\n- Botones dentro de los mensajes (también los pueden usar tus bots)\n- Menús de roles: cada miembro elige sus roles tocando botones (juegos, avisos, región…)\n- Tickets de soporte: un botón abre un canal privado con el equipo; se cierran y borran desde el mismo ticket\n- Formularios: postulaciones o solicitudes con preguntas; llegan al equipo con botones Aceptar / Rechazar y pueden dar un rol\n- Reglas obligatorias: hay que aceptarlas antes de escribir\n- Nivel de verificación (correo confirmado, cuenta nueva, tiempo en el servidor)\n- Canales de foro (cada tema es un post) y canales de anuncios que otros servidores pueden seguir\n- Advertencias con historial y acciones automáticas (silenciar o expulsar al acumular)\n- Limpiar mensajes en masa\n- Anti-raid: si entra mucha gente de golpe, se pausan las invitaciones; también puedes pausarlas a mano\n- Link de invitación personalizado (darknex…/invite/tu-comunidad)\n- Estadísticas del servidor: mensajes y entradas por día, canales y miembros más activos",
+  "pub_date": "2026-12-05T15:41:59.063Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHlXWE1BS3ZZVWQ1QU5jTnlid3FUV056bEhtRkVOcFd6SjBkTGd6OWd4ZHRtQVlITi9XWDhyYmJVZFZ4aWZpc2JBUnZBUTZzVGNvS2JVLzAzMTZrSUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDg0MzU0CWZpbGU6RGFya05leF8xLjUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS41LjAKaW1ienl5dndCaHNWbGpSeFFIaGQ3VHJEZHdVVkROREJ6SVhMZVNjbW9SZCtsQVR5RG8yOWh0NHcxVEc5cFg0MUhsdjExS2ZHSXVsclpFdExFVUhpQmc9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.5.0/DarkNex_1.5.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDhkeHRGMUV1SjY5UW1UTFh2K2VVRk94NTNHWEdlQVRYN3QwYVpiZW5TekNwOWVid3ZIYXgxMXlScnpSY0J0bk9OMmJKMER1RlFZaDVaK2V0UXJDb3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDg1MTIxCWZpbGU6RGFya05leF8xLjYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS42LjAKTXMvN3RZNDhxWHNzR0RiT3orSHNFQTNIRVNZVnBjbkErNVRxekhvdXI5QXZFM2N3YXdEaWNLNUZMYW5xVG85aXZRRFpJT3Z0SWxWUkNmbUJBZlpkQVE9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.6.0/DarkNex_1.6.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHlXWE1BS3ZZVWQ1QU5jTnlid3FUV056bEhtRkVOcFd6SjBkTGd6OWd4ZHRtQVlITi9XWDhyYmJVZFZ4aWZpc2JBUnZBUTZzVGNvS2JVLzAzMTZrSUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDg0MzU0CWZpbGU6RGFya05leF8xLjUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS41LjAKaW1ienl5dndCaHNWbGpSeFFIaGQ3VHJEZHdVVkROREJ6SVhMZVNjbW9SZCtsQVR5RG8yOWh0NHcxVEc5cFg0MUhsdjExS2ZHSXVsclpFdExFVUhpQmc9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.5.0/DarkNex_1.5.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDhkeHRGMUV1SjY5UW1UTFh2K2VVRk94NTNHWEdlQVRYN3QwYVpiZW5TekNwOWVid3ZIYXgxMXlScnpSY0J0bk9OMmJKMER1RlFZaDVaK2V0UXJDb3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDg1MTIxCWZpbGU6RGFya05leF8xLjYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS42LjAKTXMvN3RZNDhxWHNzR0RiT3orSHNFQTNIRVNZVnBjbkErNVRxekhvdXI5QXZFM2N3YXdEaWNLNUZMYW5xVG85aXZRRFpJT3Z0SWxWUkNmbUJBZlpkQVE9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.6.0/DarkNex_1.6.0_x64-setup.exe"
     }
   }
 }
