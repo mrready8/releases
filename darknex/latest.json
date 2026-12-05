@@ -1,15 +1,15 @@
 {
-  "version": "0.2.0",
-  "notes": "Fase 2 — comunidad y moderación:\n- Roles con colores y permisos (como en Discord), ordenables\n- Mensajes directos: abre el perfil de alguien y toca \"Enviar mensaje\"\n- Menciones con @usuario y @everyone (resaltadas y con aviso)\n- Reacciones con emojis en los mensajes\n- Moderación: silenciar, expulsar y banear\n- Ajustes del servidor: nombre, ícono, banner propio y permisos\n- Avisos de mensajes nuevos y menciones en cada servidor\n- Notificaciones del sistema cuando te mencionan o te escriben",
-  "pub_date": "2026-12-05T03:04:02.391Z",
+  "version": "0.3.0",
+  "notes": "Mejoras del chat:\n- Responder mensajes citándolos (y le avisa al autor)\n- Fijar mensajes importantes (📌 arriba a la derecha de cada canal)\n- Categorías de canales: crear, renombrar, ordenar y plegar\n- Canales privados que solo ven ciertos roles\n- Canales de solo lectura (ideal para #anuncios)\n- Tema (descripción) de cada canal\n- Archivos: PDF, ZIP, RAR, documentos de Office, videos y audio\n- Vista previa de los links (título, descripción e imagen)\n- Estado personalizado (\"🎮 Jugando FiveM\", \"🔴 En stream\"...)\n- Lista de miembros también en el celular\n- Arreglos de diseño en pantallas pequeñas",
+  "pub_date": "2026-12-05T03:28:53.454Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDd5WnM0TC9ScitqSWJ1amRrckhMYlRuTnQ4aVBLbGVqNFJveGl1RG9RbGNjNmY4QTJNL1FERCtzNkdkQzB6dnB6TDRSeVlyalhFdTQwRW9JVHhLWUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDM5NTI5CWZpbGU6RGFya05leF8wLjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjAKNDBJSW84WHdWNFdNL2tkc2VSV3lYT3RvdjFVNS95WlY5QmFLRkp3L0NXZVJXaVo5QXFUcWRROVFOSkZqWnoyMFJKWHpKaXdYUmUvTFBPOGNXbmVTQlE9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v0.2.0/DarkNex_0.2.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDIycXBJME1lRnNLbEhtdCtkcFZoRGJHMWNaR0xqVTZ0b2tSTVFldWEvdkJDWTI5OHhZLzNhcHhCZTRRbWhwYU5pVS9KbVR0c1kvYWRYNmRSMVZKb2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQxMDg5CWZpbGU6RGFya05leF8wLjMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjAKempjZERneHVqN01yNVc4WnlTcVIxMWpHOWhraHhZczhzZHlEME5JWWFrZGFnakhFWHBLZXE3K3cwM0FyMVkvRGMwOTJEVkcrTGpDL1VlenNXRGtFQlE9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v0.3.0/DarkNex_0.3.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDd5WnM0TC9ScitqSWJ1amRrckhMYlRuTnQ4aVBLbGVqNFJveGl1RG9RbGNjNmY4QTJNL1FERCtzNkdkQzB6dnB6TDRSeVlyalhFdTQwRW9JVHhLWUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDM5NTI5CWZpbGU6RGFya05leF8wLjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjAKNDBJSW84WHdWNFdNL2tkc2VSV3lYT3RvdjFVNS95WlY5QmFLRkp3L0NXZVJXaVo5QXFUcWRROVFOSkZqWnoyMFJKWHpKaXdYUmUvTFBPOGNXbmVTQlE9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v0.2.0/DarkNex_0.2.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDIycXBJME1lRnNLbEhtdCtkcFZoRGJHMWNaR0xqVTZ0b2tSTVFldWEvdkJDWTI5OHhZLzNhcHhCZTRRbWhwYU5pVS9KbVR0c1kvYWRYNmRSMVZKb2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQxMDg5CWZpbGU6RGFya05leF8wLjMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjAKempjZERneHVqN01yNVc4WnlTcVIxMWpHOWhraHhZczhzZHlEME5JWWFrZGFnakhFWHBLZXE3K3cwM0FyMVkvRGMwOTJEVkcrTGpDL1VlenNXRGtFQlE9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v0.3.0/DarkNex_0.3.0_x64-setup.exe"
     }
   }
 }
