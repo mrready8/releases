@@ -1,6 +1,6 @@
 {
-  "version": "0.7.0",
-  "notes": "🔐 Cuentas más seguras y panel de administración:\n- Las cuentas nuevas se confirman con un código que llega al correo\n- ¿Olvidaste tu contraseña? Recupérala con un código por correo\n- Inicia sesión con tu usuario o tu correo\n- Cuenta y seguridad: cambia tu correo y tu contraseña, y cierra la sesión en todos tus dispositivos\n- Reporta mensajes o usuarios (bandera 🚩) y los administradores lo revisan\n- Panel de administración de DarkNex: estadísticas, usuarios, suspensiones, servidores y reportes\n- Anti-spam: límite de mensajes seguidos y de mensajes repetidos",
-  "pub_date": "2026-12-05T05:31:55.021Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v0.7.0/DarkNex_0.7.0_android.apk"
+  "version": "0.8.0",
+  "notes": "👥 Social:\n- Amigos: envía solicitudes por nombre de usuario, acéptalas y mira quién está en línea\n- Bloquear usuarios: no podrán escribirte y sus mensajes se ocultan\n- Centro de notificaciones 🔔 con menciones, respuestas y solicitudes de amistad\n- Explorar 🧭: encuentra servidores públicos y únete sin invitación\n- Los dueños pueden hacer su servidor público, con descripción y etiquetas\n- Búsqueda de mensajes en todo el servidor (escribe y pulsa Enter), también solo archivos\n- Toca un resultado o una notificación y te lleva directo al mensaje\n- Los \"no leídos\" ahora se sincronizan entre la PC, la web y el celular",
+  "pub_date": "2026-12-05T05:46:06.813Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v0.8.0/DarkNex_0.8.0_android.apk"
 }
