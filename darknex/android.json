@@ -1,6 +1,6 @@
 {
-  "version": "0.8.0",
-  "notes": "👥 Social:\n- Amigos: envía solicitudes por nombre de usuario, acéptalas y mira quién está en línea\n- Bloquear usuarios: no podrán escribirte y sus mensajes se ocultan\n- Centro de notificaciones 🔔 con menciones, respuestas y solicitudes de amistad\n- Explorar 🧭: encuentra servidores públicos y únete sin invitación\n- Los dueños pueden hacer su servidor público, con descripción y etiquetas\n- Búsqueda de mensajes en todo el servidor (escribe y pulsa Enter), también solo archivos\n- Toca un resultado o una notificación y te lleva directo al mensaje\n- Los \"no leídos\" ahora se sincronizan entre la PC, la web y el celular",
-  "pub_date": "2026-12-05T05:46:06.813Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v0.8.0/DarkNex_0.8.0_android.apk"
+  "version": "0.9.0",
+  "notes": "🎙️ Voz pro:\n- Pulsar para hablar que funciona dentro del juego (FiveM y otros) en la app de PC, también con los botones laterales del mouse\n- Cambiador de voz con 14 voces: grave, gigante, aguda, ardilla, robot, alien, demonio, fantasma, radio policía, teléfono, megáfono, eco y estadio\n- Mejora de sonido: ecualizador (voz clara, cálida, locutor), nivelador de volumen, puerta de ruido y volumen del micrófono\n- Prueba tu micrófono y escúchate con los efectos antes de entrar\n- Volumen de cada persona (0% a 200%), solo para ti\n- Soundboard: 8 sonidos incluidos y los que suba tu servidor\n- Moderación de voz: silenciar, ensordecer, mover de canal y desconectar (permisos nuevos)\n- Nuevas opciones: cancelación de eco y volumen automático",
+  "pub_date": "2026-12-05T14:24:06.806Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v0.9.0/DarkNex_0.9.0_android.apk"
 }
