@@ -1,15 +1,15 @@
 {
-  "version": "0.4.0",
-  "notes": "🎙️ ¡Llegó la voz!\n- Canales de voz: haz clic en uno para entrar y hablar\n- Ves quién está en cada canal, quién habla (aro verde) y quién está silenciado\n- Botones para silenciar el micrófono y ensordecerte\n- \"Pulsar para hablar\" con la tecla que tú elijas\n- Elegir micrófono y salida de audio, prueba de micrófono y reducción de ruido\n- Tarjeta \"En voz ahora\" con botón para unirse\n- Sonidos al entrar y salir",
-  "pub_date": "2026-12-05T03:40:14.038Z",
+  "version": "0.5.0",
+  "notes": "📺 Video y compartir pantalla:\n- Enciende tu cámara dentro de un canal de voz\n- Comparte tu pantalla (con sonido) en alta calidad, ideal para streams y FiveM\n- Sala de voz con mosaicos de cámaras y pantallas\n- Haz clic en un video para ampliarlo, o ponlo en pantalla completa\n- Insignia \"EN VIVO\" en la lista cuando alguien comparte pantalla\n- La calidad del video se ajusta sola según tu conexión",
+  "pub_date": "2026-12-05T03:49:37.355Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHdqMGxhWWNWL2cxRUp2YWV1Vi81Sk5lTk9mZHYwTnlPdjlrcTlYUnZKMFFHTjkxWDNObE9GZWFmQ1NvUCtwY0VmRzhob0xiMHd2TG1zakRSU04vK0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQxNjQ2CWZpbGU6RGFya05leF8wLjQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjAKdzJhamUzb2pJSndPT2FnRTN0aTJrY21FYnhQaCszalVTQzB6aGRXQXRDa1psZkowSEV5MktlUVpIdU00aFlKUmJhSXphZVJWVUc0WTlFemtWcElmREE9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v0.4.0/DarkNex_0.4.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHdWcmZzT3FGRUtsMWhvOFVWV1NTL2JDSk12elY5QkQ3VEIwODZYbjFWREdwdjNNbngyM2ZoVUtYWHBMcmFCUXh5ZlBPL3BZUjZKb2VWWUlqSmNyM0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQyMjI3CWZpbGU6RGFya05leF8wLjUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjAKV1VPa1BJNnNLQ2Q2cWZPVUdlYlFvbEZqeHRhU2IxKzc0MGRJcG1sbEdXYzFGS0JJTk5QcWhsSXdDK3h4RXVSSk1FY0VtbHhvUWk3VHlqcUtTZ1dtQ3c9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v0.5.0/DarkNex_0.5.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHdqMGxhWWNWL2cxRUp2YWV1Vi81Sk5lTk9mZHYwTnlPdjlrcTlYUnZKMFFHTjkxWDNObE9GZWFmQ1NvUCtwY0VmRzhob0xiMHd2TG1zakRSU04vK0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQxNjQ2CWZpbGU6RGFya05leF8wLjQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjAKdzJhamUzb2pJSndPT2FnRTN0aTJrY21FYnhQaCszalVTQzB6aGRXQXRDa1psZkowSEV5MktlUVpIdU00aFlKUmJhSXphZVJWVUc0WTlFemtWcElmREE9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v0.4.0/DarkNex_0.4.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHdWcmZzT3FGRUtsMWhvOFVWV1NTL2JDSk12elY5QkQ3VEIwODZYbjFWREdwdjNNbngyM2ZoVUtYWHBMcmFCUXh5ZlBPL3BZUjZKb2VWWUlqSmNyM0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQyMjI3CWZpbGU6RGFya05leF8wLjUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjAKV1VPa1BJNnNLQ2Q2cWZPVUdlYlFvbEZqeHRhU2IxKzc0MGRJcG1sbEdXYzFGS0JJTk5QcWhsSXdDK3h4RXVSSk1FY0VtbHhvUWk3VHlqcUtTZ1dtQ3c9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v0.5.0/DarkNex_0.5.0_x64-setup.exe"
     }
   }
 }
