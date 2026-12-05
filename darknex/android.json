@@ -1,6 +1,6 @@
 {
-  "version": "1.2.0",
-  "notes": "🛡️ Rangos mejorados:\n- Plantillas de rangos con un clic: Comunidad, Servidor FiveM / Roleplay (Fundador, Admin, Moderador, Soporte, Policía, EMS, Mecánico, Gobierno, VIP, Whitelist, Ciudadano), Streamer y Clan / Gaming\n- Ícono (emoji) para cada rango, visible junto al nombre en el chat, los miembros y el perfil\n- Permisos por rango en cada canal: ver, escribir, subir archivos, reaccionar, mencionar @everyone, entrar a voz, hablar, cámara/pantalla y soundboard (permitir, denegar o igual que el servidor)\n- Nuevos permisos de voz: entrar, hablar y cámara/pantalla\n- Verificador de permisos: en el perfil de alguien → \"Ver sus permisos\" muestra qué puede hacer y de qué rango le viene",
-  "pub_date": "2026-12-05T14:51:22.700Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.2.0/DarkNex_1.2.0_android.apk"
+  "version": "1.3.0",
+  "notes": "📡 Directos y eventos:\n- Avisos de directos de Twitch y Kick: cuando alguien entra en vivo, el bot DarkNex lo anuncia con título, juego y miniatura (Ajustes → Directos, con botón \"Probar\")\n- Eventos del servidor 📅: fecha, hora, lugar, canal de voz e imagen; botón \"Me interesa\"\n- Recordatorio 15 minutos antes a los interesados y anuncio automático cuando empieza\n- El próximo evento aparece arriba de la lista de canales",
+  "pub_date": "2026-12-05T14:54:17.621Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.3.0/DarkNex_1.3.0_android.apk"
 }
