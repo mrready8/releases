@@ -1,15 +1,15 @@
 {
-  "version": "0.1.1",
-  "notes": "Nueva imagen de DarkNex:\n- Nuevo ícono y logo\n- Nueva pantalla de carga con barra de progreso\n- Nuevo diseño del inicio de sesión (PC y celular)\n- Nuevo banner de servidor\n- Corregido: el ícono de la app de Android",
-  "pub_date": "2026-12-05T01:51:20.869Z",
+  "version": "0.2.0",
+  "notes": "Fase 2 — comunidad y moderación:\n- Roles con colores y permisos (como en Discord), ordenables\n- Mensajes directos: abre el perfil de alguien y toca \"Enviar mensaje\"\n- Menciones con @usuario y @everyone (resaltadas y con aviso)\n- Reacciones con emojis en los mensajes\n- Moderación: silenciar, expulsar y banear\n- Ajustes del servidor: nombre, ícono, banner propio y permisos\n- Avisos de mensajes nuevos y menciones en cada servidor\n- Notificaciones del sistema cuando te mencionan o te escriben",
+  "pub_date": "2026-12-05T03:04:02.391Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDVPVm9WOWVQdXdzODU4Z0ljUGZ0cGxrZ2hvcDA3Z0FUY0R6MDFudEJSNEJmWUFac1U5clJ2Rjl4QTRRMk5jMVBHNmcyL2NDcU9JS05EQ0ljSFdxbFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDM1MjYyCWZpbGU6RGFya05leF8wLjEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjEKa3ExRzlHbWpTdGZkR0l6S0xQdTlvZGJGMXVXZVAwQVFnbm8vNFpueWZGb2syYzl0MHdDSjJLUnpwQnJtQ2VmRTNjdHllWDJXT20rNlRSZVFzVElwQVE9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v0.1.1/DarkNex_0.1.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDd5WnM0TC9ScitqSWJ1amRrckhMYlRuTnQ4aVBLbGVqNFJveGl1RG9RbGNjNmY4QTJNL1FERCtzNkdkQzB6dnB6TDRSeVlyalhFdTQwRW9JVHhLWUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDM5NTI5CWZpbGU6RGFya05leF8wLjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjAKNDBJSW84WHdWNFdNL2tkc2VSV3lYT3RvdjFVNS95WlY5QmFLRkp3L0NXZVJXaVo5QXFUcWRROVFOSkZqWnoyMFJKWHpKaXdYUmUvTFBPOGNXbmVTQlE9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v0.2.0/DarkNex_0.2.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDVPVm9WOWVQdXdzODU4Z0ljUGZ0cGxrZ2hvcDA3Z0FUY0R6MDFudEJSNEJmWUFac1U5clJ2Rjl4QTRRMk5jMVBHNmcyL2NDcU9JS05EQ0ljSFdxbFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDM1MjYyCWZpbGU6RGFya05leF8wLjEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjEKa3ExRzlHbWpTdGZkR0l6S0xQdTlvZGJGMXVXZVAwQVFnbm8vNFpueWZGb2syYzl0MHdDSjJLUnpwQnJtQ2VmRTNjdHllWDJXT20rNlRSZVFzVElwQVE9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v0.1.1/DarkNex_0.1.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDd5WnM0TC9ScitqSWJ1amRrckhMYlRuTnQ4aVBLbGVqNFJveGl1RG9RbGNjNmY4QTJNL1FERCtzNkdkQzB6dnB6TDRSeVlyalhFdTQwRW9JVHhLWUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDM5NTI5CWZpbGU6RGFya05leF8wLjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjAKNDBJSW84WHdWNFdNL2tkc2VSV3lYT3RvdjFVNS95WlY5QmFLRkp3L0NXZVJXaVo5QXFUcWRROVFOSkZqWnoyMFJKWHpKaXdYUmUvTFBPOGNXbmVTQlE9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v0.2.0/DarkNex_0.2.0_x64-setup.exe"
     }
   }
 }
