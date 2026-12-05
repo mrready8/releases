@@ -1,0 +1,6 @@
+{
+  "version": "0.1.0",
+  "notes": "Primera versión de DarkNex:\n- Cuentas, servidores e invitaciones por link\n- Canales de texto con mensajes en tiempo real\n- Imágenes, emojis, editar y borrar mensajes\n- Miembros en línea y \"está escribiendo…\"\n- App de Windows con actualizaciones automáticas\n- App de Android con aviso de nuevas versiones",
+  "pub_date": "2026-12-05T01:28:40.530Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v0.1.0/DarkNex_0.1.0_android.apk"
+}
