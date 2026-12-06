@@ -1,6 +1,6 @@
 {
-  "version": "2.12.1",
-  "notes": "📱 Android: la app ya no queda pegada debajo de la barra de la hora y la batería, así el nombre y el botón del menú se pueden tocar sin bajar la barra de Android",
-  "pub_date": "2026-12-06T17:15:10.867Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.12.1/DarkNex_2.12.1_android.apk"
+  "version": "2.13.0",
+  "notes": "📥 Importar desde Discord (solo administradores de DarkNex): sube la exportación de tu server y se crea igual, con roles, canales, permisos, mensajes, menús de roles, tickets, AutoMod y reglas\n🎨 Los menús de roles de \"elige uno\" (como el color) quitan solos el anterior al elegir otro",
+  "pub_date": "2026-12-06T17:41:04.021Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.13.0/DarkNex_2.13.0_android.apk"
 }
