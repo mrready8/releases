@@ -1,15 +1,15 @@
 {
-  "version": "2.0.0",
-  "notes": "🎨 Nuevo diseño DarkNex 2.0:\n- Barra de título propia en la app de PC, con el color de tu tema (adiós barra blanca)\n- Fondo \"aurora\" animado con los colores del tema, paneles de cristal con esquinas de luz y botones con destello\n- Nueva pantalla de inicio de sesión: bienvenida animada, partículas de luz y lo que ofrece DarkNex\n- Ajustes a pantalla completa: secciones a la izquierda (Mi perfil, Cuenta, Privacidad, Apariencia, Voz, Video, Notificaciones, Atajos, Accesibilidad, Bots, Acerca de) con buscador\n- Editor de perfil con vista previa en vivo\n- Temas nuevos: Morado Neón, Rojo Carmesí, Azul Hielo, Verde Tóxico y más, con vista previa animada\n- Crea tus propios temas, cambia el color de acento, la intensidad del brillo y la opacidad del cristal\n- Al tocar tu nombre abajo: tarjeta de perfil con banner, estado y accesos rápidos\n- Flechita junto al micrófono y los audífonos para elegir el dispositivo de entrada y salida al instante\n- Firma DarkPrince ✍️",
-  "pub_date": "2026-12-06T01:58:52.477Z",
+  "version": "2.0.1",
+  "notes": "🔔 Avisos en la PC:\n- Notificaciones nativas de Windows (y de Android en la app) cuando te mencionan o te escriben\n- El ícono de DarkNex parpadea en la barra de tareas cuando llega algo\n- Elige el sonido de aviso (Neón, Cristal, Pop, Campana, Digital) y su volumen, con botón \"Probar aviso\"\n- Los administradores de DarkNex pueden subir archivos más grandes",
+  "pub_date": "2026-12-06T02:08:39.404Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDV2K0hBKytxTjMyWXJuVytzZUtab09iaFkyOUR1MUlFcWZvbThVNVYwNndwek1jOVN1ZmRxZ2lzQ2dwRjhJMjBSY1NhQmNqaXowU05SY01FR1BtdndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTIyMTEyCWZpbGU6RGFya05leF8yLjAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjAKQkZzNis1ZGpGOHJKaDN5TU81N0JVcTFYbEV5UnFJNmdqS1g3UGE2ODhHZjRKcEp2dVNXODdRNzI1aW01a3l0YzVxTnJSeTZULzVVOVpMQ2lUcmIvQlE9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.0.0/DarkNex_2.0.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDNUTVY4VkFNRlFQQmhzdHVmZWpGajBxMFkycXNMeE9VZVdGa0kyc29tVkd4VUpaem9VYktVaTUzQzhNZzUyQUNNQ2JDSmMwWlVrT1Qwemd4YVBTZWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTIyNzI3CWZpbGU6RGFya05leF8yLjAuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjEKckxpM2F3NnFKdENiazBtSWY4SWord3lDbDY0azU4YncxaXZId1J3anFqOWZFWlZxZUYxbm1UTDJUSldneFlOL0ZCYWQ2TU9nbVVya2YwWnA3blpSQkE9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.0.1/DarkNex_2.0.1_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDV2K0hBKytxTjMyWXJuVytzZUtab09iaFkyOUR1MUlFcWZvbThVNVYwNndwek1jOVN1ZmRxZ2lzQ2dwRjhJMjBSY1NhQmNqaXowU05SY01FR1BtdndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTIyMTEyCWZpbGU6RGFya05leF8yLjAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjAKQkZzNis1ZGpGOHJKaDN5TU81N0JVcTFYbEV5UnFJNmdqS1g3UGE2ODhHZjRKcEp2dVNXODdRNzI1aW01a3l0YzVxTnJSeTZULzVVOVpMQ2lUcmIvQlE9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.0.0/DarkNex_2.0.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDNUTVY4VkFNRlFQQmhzdHVmZWpGajBxMFkycXNMeE9VZVdGa0kyc29tVkd4VUpaem9VYktVaTUzQzhNZzUyQUNNQ2JDSmMwWlVrT1Qwemd4YVBTZWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTIyNzI3CWZpbGU6RGFya05leF8yLjAuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjEKckxpM2F3NnFKdENiazBtSWY4SWord3lDbDY0azU4YncxaXZId1J3anFqOWZFWlZxZUYxbm1UTDJUSldneFlOL0ZCYWQ2TU9nbVVya2YwWnA3blpSQkE9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.0.1/DarkNex_2.0.1_x64-setup.exe"
     }
   }
 }
