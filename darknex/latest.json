@@ -1,15 +1,15 @@
 {
-  "version": "2.0.1",
-  "notes": "🔔 Avisos en la PC:\n- Notificaciones nativas de Windows (y de Android en la app) cuando te mencionan o te escriben\n- El ícono de DarkNex parpadea en la barra de tareas cuando llega algo\n- Elige el sonido de aviso (Neón, Cristal, Pop, Campana, Digital) y su volumen, con botón \"Probar aviso\"\n- Los administradores de DarkNex pueden subir archivos más grandes",
-  "pub_date": "2026-12-06T02:08:39.404Z",
+  "version": "2.0.2",
+  "notes": "📐 Tamaños más cómodos:\n- Nuevo tamaño Compacto (por defecto): letra, canales, mensajes y paneles más proporcionados, cabe más en pantalla\n- Elige el tamaño en Ajustes → Apariencia → Tamaño de la interfaz (Compacto, Normal o Grande)\n- Tu nombre abajo ya no se corta y el nombre largo del servidor cabe en una línea",
+  "pub_date": "2026-12-06T02:41:17.121Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDNUTVY4VkFNRlFQQmhzdHVmZWpGajBxMFkycXNMeE9VZVdGa0kyc29tVkd4VUpaem9VYktVaTUzQzhNZzUyQUNNQ2JDSmMwWlVrT1Qwemd4YVBTZWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTIyNzI3CWZpbGU6RGFya05leF8yLjAuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjEKckxpM2F3NnFKdENiazBtSWY4SWord3lDbDY0azU4YncxaXZId1J3anFqOWZFWlZxZUYxbm1UTDJUSldneFlOL0ZCYWQ2TU9nbVVya2YwWnA3blpSQkE9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.0.1/DarkNex_2.0.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaC9KbWZRSEhPcGpRMUdEdW9YWTBIYzNBODVEcU9Vd2h2UXpMdnJPVHhPYS8vQ09IUnk0dGpUblRENHdpV0lpKzJlbGFsZ3dSdjZRVnh4L2dVZVVpckFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI0NzMwCWZpbGU6RGFya05leF8yLjAuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjIKc05IaDdLZ3RhQUV1a0FLZnRlRjBaTVVBSmEwQnZJaUNJVURDTGxITlVDWUJNWFdtUWNXVHpuQldPczBNQTQrSGkzcjQ5eXVEa1FyYlUwYk5kc2FVQWc9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.0.2/DarkNex_2.0.2_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDNUTVY4VkFNRlFQQmhzdHVmZWpGajBxMFkycXNMeE9VZVdGa0kyc29tVkd4VUpaem9VYktVaTUzQzhNZzUyQUNNQ2JDSmMwWlVrT1Qwemd4YVBTZWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTIyNzI3CWZpbGU6RGFya05leF8yLjAuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjEKckxpM2F3NnFKdENiazBtSWY4SWord3lDbDY0azU4YncxaXZId1J3anFqOWZFWlZxZUYxbm1UTDJUSldneFlOL0ZCYWQ2TU9nbVVya2YwWnA3blpSQkE9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.0.1/DarkNex_2.0.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaC9KbWZRSEhPcGpRMUdEdW9YWTBIYzNBODVEcU9Vd2h2UXpMdnJPVHhPYS8vQ09IUnk0dGpUblRENHdpV0lpKzJlbGFsZ3dSdjZRVnh4L2dVZVVpckFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI0NzMwCWZpbGU6RGFya05leF8yLjAuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjIKc05IaDdLZ3RhQUV1a0FLZnRlRjBaTVVBSmEwQnZJaUNJVURDTGxITlVDWUJNWFdtUWNXVHpuQldPczBNQTQrSGkzcjQ5eXVEa1FyYlUwYk5kc2FVQWc9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.0.2/DarkNex_2.0.2_x64-setup.exe"
     }
   }
 }
