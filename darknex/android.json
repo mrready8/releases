@@ -1,6 +1,6 @@
 {
-  "version": "2.17.1",
-  "notes": "🤖 El Ayudante ahora lo configura cada servidor: sus administradores (\"Gestionar servidor\") cambian imágenes, textos, canales y funciones de su propia comunidad",
-  "pub_date": "2026-12-06T20:34:18.630Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.17.1/DarkNex_2.17.1_android.apk"
+  "version": "2.17.2",
+  "notes": "🐛 Arreglado de verdad: en canales cortos (como autoroles) la ruedita no dejaba subir porque cualquier movimiento te devolvía abajo",
+  "pub_date": "2026-12-06T20:48:52.950Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.17.2/DarkNex_2.17.2_android.apk"
 }
