@@ -1,6 +1,6 @@
 {
-  "version": "2.8.0",
-  "notes": "✨ Supresión de ruido con IA (Ajustes → Voz y audio):\n- Quita teclado, ventilador, perros y ruido de la calle sin tocar tu voz (como Krisp)\n- Corre en tu PC: tu audio no sale a ningún lado\n\n🎮 Atajos y mando (Ajustes → Atajos y mando):\n- Asigna tus propias teclas para silenciar, ensordecer, cámara, compartir pantalla y el modo editar del overlay\n- En la app de PC los atajos funcionan dentro del juego\n- Usa los botones del mando o joystick (Xbox, PlayStation y otros), incluso para pulsar para hablar",
-  "pub_date": "2026-12-06T04:17:39.535Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.8.0/DarkNex_2.8.0_android.apk"
+  "version": "2.9.0",
+  "notes": "📺 Transmisiones:\n- Vista previa: pasa el ratón sobre el \"EN VIVO\" de alguien y ve una miniatura de lo que comparte antes de entrar (se puede apagar en Calidad de video)\n- Imagen dentro de imagen: si sales de la sala para escribir en otro canal, la pantalla o cámara que veías queda flotando; arrástrala, agrándala o tócala para volver",
+  "pub_date": "2026-12-06T04:21:31.149Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.9.0/DarkNex_2.9.0_android.apk"
 }
