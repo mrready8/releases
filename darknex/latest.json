@@ -1,15 +1,15 @@
 {
-  "version": "2.11.0",
-  "notes": "📺 Ver juntos: en una sala de voz toca el botón de YouTube, pega un link y todos lo ven sincronizado. Cualquiera puede pausar, darle play o adelantar y a todos les pasa lo mismo\n\n📋 Plantillas de servidor:\n- Al crear un servidor elige una plantilla lista: Gaming, Comunidad, Streamer, Estudio, Amigos o Roleplay (con sus canales, categorías y roles)\n- Guarda tu servidor como plantilla (Ajustes del servidor → Plantilla) y comparte el código: cualquiera puede crear uno igual con los mismos canales, roles y permisos\n- Actualiza la plantilla cuando cambies tu servidor\n\n🌐 Idioma: la app ahora está en español e inglés (Ajustes → Idioma). Los mensajes de la gente no se traducen\n\n⬇️ Página de descarga: darknex.finzaur.com/descargar con la app de Windows, la APK de Android y el acceso web (detecta tu sistema y siempre apunta a la última versión)",
-  "pub_date": "2026-12-06T16:04:19.433Z",
+  "version": "2.12.0",
+  "notes": "📲 Avisos push en Android: te llegan los mensajes directos, menciones, respuestas, llamadas y solicitudes de amistad aunque la app esté cerrada. Solo llegan al celular cuando no tienes DarkNex abierto a la vista",
+  "pub_date": "2026-12-06T16:47:12.126Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDdnV3FIdFJzcmJUc0FFYlJpSUgxdllMWUtvK2tVM2EvNlUvMWRnNnhUaU5HbUcwcUMvNnJub3AvL00vZ2Vjdm9UcUsyVmFKM2RXdUozOWFsYWJVYkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTcyOTQwCWZpbGU6RGFya05leF8yLjExLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMTEuMApFbXFDaURyL0JxMUc3LzdoaUNDUjd5bFF2U3E1OG9tdE5PQVJyL3F3enVSTXYyZC9VZXVna0hSNDRGbkdqUER2TUN1b2c2Ym5mRWl6YUd5YVRkcGhCdz09Cg==",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.11.0/DarkNex_2.11.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDJkaFBiWFRncXhHblhwaWhWdG1ONjAxSjdZS0lpYTcwNGlxN0oxSTkrWWRnUklZK2VRQkV6RWdtZ3dNL2xiVHQ4MkFRL2YrVCtES25rY1hGdFlLRUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTc1NDU5CWZpbGU6RGFya05leF8yLjEyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMTIuMApqK0ZvbEFJbUpvbVhhTTM4aUxwdyt4WEQ4SnpXRUYxTjZwK3kxWXlWbGE0WUs2bk1kU1BCV1lrUjVBbUtwWlhOSnJWZlhGSGVTQlRIY2tZcGxIZW5EUT09Cg==",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.12.0/DarkNex_2.12.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDdnV3FIdFJzcmJUc0FFYlJpSUgxdllMWUtvK2tVM2EvNlUvMWRnNnhUaU5HbUcwcUMvNnJub3AvL00vZ2Vjdm9UcUsyVmFKM2RXdUozOWFsYWJVYkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTcyOTQwCWZpbGU6RGFya05leF8yLjExLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMTEuMApFbXFDaURyL0JxMUc3LzdoaUNDUjd5bFF2U3E1OG9tdE5PQVJyL3F3enVSTXYyZC9VZXVna0hSNDRGbkdqUER2TUN1b2c2Ym5mRWl6YUd5YVRkcGhCdz09Cg==",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.11.0/DarkNex_2.11.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDJkaFBiWFRncXhHblhwaWhWdG1ONjAxSjdZS0lpYTcwNGlxN0oxSTkrWWRnUklZK2VRQkV6RWdtZ3dNL2xiVHQ4MkFRL2YrVCtES25rY1hGdFlLRUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTc1NDU5CWZpbGU6RGFya05leF8yLjEyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMTIuMApqK0ZvbEFJbUpvbVhhTTM4aUxwdyt4WEQ4SnpXRUYxTjZwK3kxWXlWbGE0WUs2bk1kU1BCV1lrUjVBbUtwWlhOSnJWZlhGSGVTQlRIY2tZcGxIZW5EUT09Cg==",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.12.0/DarkNex_2.12.0_x64-setup.exe"
     }
   }
 }
