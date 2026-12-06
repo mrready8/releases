@@ -1,15 +1,15 @@
 {
-  "version": "2.5.0",
-  "notes": "🪟 DarkNex en la bandeja de Windows:\n- Al cerrar con la X, DarkNex se esconde junto al reloj (sigues en la voz y recibes avisos) y no ocupa la barra de tareas\n- Clic en el ícono de la bandeja: abrir · Clic derecho: Silenciar, Ensordecer o Salir de DarkNex\n- Si lo abres otra vez estando en la bandeja, se muestra el que ya estaba (no se abren dos)\n- Nuevo en Ajustes → Windows: minimizar a la bandeja al cerrar, abrir DarkNex al iniciar Windows e iniciar minimizado",
-  "pub_date": "2026-12-06T03:51:08.044Z",
+  "version": "2.6.0",
+  "notes": "✋ Arrastrar y soltar:\n- Arrastra los canales para cambiarles el orden o pasarlos a otra categoría (si tienes \"Gestionar canales\")\n- Arrastra a una persona que está en voz hasta otro canal de voz para moverla (si tienes \"Mover miembros\")",
+  "pub_date": "2026-12-06T03:59:40.129Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHpYSDhRTC9QWlpkTXpDazF1MkZMK0xvSiszSnNZczFiQlZoQXIxZU9sdkt0UlI0K25ER2JmcVZSVXFWMktjd3l1UmNYb3VNZWtOajB6d3c3N0lhUEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI4OTEwCWZpbGU6RGFya05leF8yLjUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi41LjAKOEZnclJGTkM5dks2MWdNbUtGa25NMVJicDU1Z2sxbExQY0JBYkhaMFU2RU9KdklTRlRidlhpSVYxbThOMDMxYjl4V1MyU1pVUVl3TENBZE9tTXVRQnc9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.5.0/DarkNex_2.5.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHhFK0pYWXFOTlVaOGtKa25aZFNTa3MySGRQYy9ROVpZNzUrUGRPSXhzQ1dqdHAwY0NXOXhzdkJzNTFhZ1dXMXV2T252VU1LaGwwUk42U3l6VHl4N3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI5NDk5CWZpbGU6RGFya05leF8yLjYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi42LjAKVWI2UFJ1aUZUSGpWbXlVam1XQlU5UWZuODBJUjlqNmtib3JLLzBpT1pLeFRUZWZWdXk1ejdpRmgwaWw3QklJSFVuMlR6MHpRRzFoWHdaUWZLZUhDREE9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.6.0/DarkNex_2.6.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHpYSDhRTC9QWlpkTXpDazF1MkZMK0xvSiszSnNZczFiQlZoQXIxZU9sdkt0UlI0K25ER2JmcVZSVXFWMktjd3l1UmNYb3VNZWtOajB6d3c3N0lhUEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI4OTEwCWZpbGU6RGFya05leF8yLjUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi41LjAKOEZnclJGTkM5dks2MWdNbUtGa25NMVJicDU1Z2sxbExQY0JBYkhaMFU2RU9KdklTRlRidlhpSVYxbThOMDMxYjl4V1MyU1pVUVl3TENBZE9tTXVRQnc9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.5.0/DarkNex_2.5.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHhFK0pYWXFOTlVaOGtKa25aZFNTa3MySGRQYy9ROVpZNzUrUGRPSXhzQ1dqdHAwY0NXOXhzdkJzNTFhZ1dXMXV2T252VU1LaGwwUk42U3l6VHl4N3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI5NDk5CWZpbGU6RGFya05leF8yLjYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi42LjAKVWI2UFJ1aUZUSGpWbXlVam1XQlU5UWZuODBJUjlqNmtib3JLLzBpT1pLeFRUZWZWdXk1ejdpRmgwaWw3QklJSFVuMlR6MHpRRzFoWHdaUWZLZUhDREE9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.6.0/DarkNex_2.6.0_x64-setup.exe"
     }
   }
 }
