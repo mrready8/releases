@@ -1,6 +1,6 @@
 {
-  "version": "2.2.0",
-  "notes": "📷 Cámaras encima del juego:\n- Las cámaras de tu sala de voz (la tuya y las de los demás) aparecen en el overlay, encima del juego\n- Modo editar (Ctrl+Shift+O o Ajustes → Overlay → Acomodar): arrastra cada cámara a donde quieras, cámbiale el tamaño desde la esquina o con la ruedita, u ocúltala\n- Las posiciones se guardan; botón para restablecerlas\n- La cámara de quien habla brilla con los colores de tu tema\n- El atajo del modo editar se puede cambiar y funciona dentro del juego",
-  "pub_date": "2026-12-06T03:08:29.827Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.2.0/DarkNex_2.2.0_android.apk"
+  "version": "2.3.0",
+  "notes": "📷 Efectos de cámara (como Discord):\n- Fondo del video: difuminar, difuminar fuerte o una imagen (DarkNex, Synthwave, Aurora, Galaxia, Cuarto gamer) o sube la tuya\n- Filtros de color: Vivo, Neón, Cálido, Frío, Vintage, Blanco y negro, Noir y Más luz\n- Los demás ven tu cámara ya con el efecto (también en el overlay)\n- Prueba de video en Ajustes → Cámara, elegir cámara si tienes varias y efecto espejo\n- \"Previsualizar siempre\": antes de encender la cámara en una llamada te muestra cómo te ves\n- Funciona sin internet extra: el detector de personas viene dentro de la app",
+  "pub_date": "2026-12-06T03:18:45.175Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.3.0/DarkNex_2.3.0_android.apk"
 }
