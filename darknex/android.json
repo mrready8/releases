@@ -1,6 +1,6 @@
 {
-  "version": "2.16.1",
-  "notes": "🐛 Arreglado: en algunos canales (sobre todo con imágenes) no se podía subir a leer mensajes viejos porque te bajaba solo",
-  "pub_date": "2026-12-06T20:15:06.942Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.16.1/DarkNex_2.16.1_android.apk"
+  "version": "2.17.0",
+  "notes": "👋 Tarjeta de bienvenida como en Discord: tu imagen de fondo con la foto de perfil de quien llega, su nombre y su número de miembro. Botón para probarla en Ajustes del servidor → Ayudante",
+  "pub_date": "2026-12-06T20:24:44.253Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.17.0/DarkNex_2.17.0_android.apk"
 }
