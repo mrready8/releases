@@ -1,6 +1,6 @@
 {
-  "version": "2.0.1",
-  "notes": "🔔 Avisos en la PC:\n- Notificaciones nativas de Windows (y de Android en la app) cuando te mencionan o te escriben\n- El ícono de DarkNex parpadea en la barra de tareas cuando llega algo\n- Elige el sonido de aviso (Neón, Cristal, Pop, Campana, Digital) y su volumen, con botón \"Probar aviso\"\n- Los administradores de DarkNex pueden subir archivos más grandes",
-  "pub_date": "2026-12-06T02:08:39.404Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.0.1/DarkNex_2.0.1_android.apk"
+  "version": "2.0.2",
+  "notes": "📐 Tamaños más cómodos:\n- Nuevo tamaño Compacto (por defecto): letra, canales, mensajes y paneles más proporcionados, cabe más en pantalla\n- Elige el tamaño en Ajustes → Apariencia → Tamaño de la interfaz (Compacto, Normal o Grande)\n- Tu nombre abajo ya no se corta y el nombre largo del servidor cabe en una línea",
+  "pub_date": "2026-12-06T02:41:17.121Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.0.2/DarkNex_2.0.2_android.apk"
 }
