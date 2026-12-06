@@ -1,6 +1,6 @@
 {
-  "version": "2.17.0",
-  "notes": "👋 Tarjeta de bienvenida como en Discord: tu imagen de fondo con la foto de perfil de quien llega, su nombre y su número de miembro. Botón para probarla en Ajustes del servidor → Ayudante",
-  "pub_date": "2026-12-06T20:24:44.253Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.17.0/DarkNex_2.17.0_android.apk"
+  "version": "2.17.1",
+  "notes": "🤖 El Ayudante ahora lo configura cada servidor: sus administradores (\"Gestionar servidor\") cambian imágenes, textos, canales y funciones de su propia comunidad",
+  "pub_date": "2026-12-06T20:34:18.630Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.17.1/DarkNex_2.17.1_android.apk"
 }
