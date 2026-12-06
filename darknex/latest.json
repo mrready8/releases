@@ -1,15 +1,15 @@
 {
-  "version": "2.1.0",
-  "notes": "🎮 Overlay en juegos (app de PC):\n- Una ventanita encima del juego con tu sala de voz: quién está y quién habla\n- Animación al hablar: anillo de luz girando con los colores de tu tema, pulso, barritas de sonido y brillo; al callarte se apaga suave\n- Los silenciados se ven en rojo apagado\n- Tus menciones y mensajes directos aparecen unos segundos encima del juego\n- No estorba: los clics pasan al juego\n- Configúralo en Ajustes → Overlay en juegos: esquina, opacidad, tamaño, solo quien habla y nombres\n- Funciona con el juego en \"ventana sin bordes\"",
-  "pub_date": "2026-12-06T02:54:54.408Z",
+  "version": "2.2.0",
+  "notes": "📷 Cámaras encima del juego:\n- Las cámaras de tu sala de voz (la tuya y las de los demás) aparecen en el overlay, encima del juego\n- Modo editar (Ctrl+Shift+O o Ajustes → Overlay → Acomodar): arrastra cada cámara a donde quieras, cámbiale el tamaño desde la esquina o con la ruedita, u ocúltala\n- Las posiciones se guardan; botón para restablecerlas\n- La cámara de quien habla brilla con los colores de tu tema\n- El atajo del modo editar se puede cambiar y funciona dentro del juego",
+  "pub_date": "2026-12-06T03:08:29.827Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDFTZjhvTFRFd05CZmpUT29oSFlsVUFsbjlhaDlSYXpsSXRjc1haQzQxNnpFdmEvTlRNdnZwNzE3SUtOMjBvN2RJSm9GcU1iQW5aME1uSVVFV2FNcXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI1NTI0CWZpbGU6RGFya05leF8yLjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4xLjAKL3BibEpBb0w3K1ZNRWR0OERhZmF1dUFscWRKL0Vnc3MycUF6bHBDcERWRm1VMU1IY2Z6bHE2L3ZtUUpPZ0VtUFNjTUFzczhQRThVV2Y4RkwrS0VmQnc9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.1.0/DarkNex_2.1.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDdEdElzaGR2Z1BjTlNNWUJrMGdQTkFQcWxPbVZBZDJlVGxCc0RLWndDYWdHQUNTWmVySzFLTElya28ra2xwejJUQTFlQWJRUzVJRkw5K1oxLzNTeEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI2MjY5CWZpbGU6RGFya05leF8yLjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4yLjAKa1VqWXNIbnladGxYV0ZSWjVjR3cvVlRPYUVDUTlmbEkyWWxiZTQ5d2FlUFVxQWx5a0FQZ0U2Q0tRVjdSNjN1Z1E0OWZ2R2VGQUZLQnI4N3AzbUlBQUE9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.2.0/DarkNex_2.2.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDFTZjhvTFRFd05CZmpUT29oSFlsVUFsbjlhaDlSYXpsSXRjc1haQzQxNnpFdmEvTlRNdnZwNzE3SUtOMjBvN2RJSm9GcU1iQW5aME1uSVVFV2FNcXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI1NTI0CWZpbGU6RGFya05leF8yLjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4xLjAKL3BibEpBb0w3K1ZNRWR0OERhZmF1dUFscWRKL0Vnc3MycUF6bHBDcERWRm1VMU1IY2Z6bHE2L3ZtUUpPZ0VtUFNjTUFzczhQRThVV2Y4RkwrS0VmQnc9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.1.0/DarkNex_2.1.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDdEdElzaGR2Z1BjTlNNWUJrMGdQTkFQcWxPbVZBZDJlVGxCc0RLWndDYWdHQUNTWmVySzFLTElya28ra2xwejJUQTFlQWJRUzVJRkw5K1oxLzNTeEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI2MjY5CWZpbGU6RGFya05leF8yLjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4yLjAKa1VqWXNIbnladGxYV0ZSWjVjR3cvVlRPYUVDUTlmbEkyWWxiZTQ5d2FlUFVxQWx5a0FQZ0U2Q0tRVjdSNjN1Z1E0OWZ2R2VGQUZLQnI4N3AzbUlBQUE9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.2.0/DarkNex_2.2.0_x64-setup.exe"
     }
   }
 }
