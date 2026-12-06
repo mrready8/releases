@@ -1,15 +1,15 @@
 {
-  "version": "2.17.1",
-  "notes": "🤖 El Ayudante ahora lo configura cada servidor: sus administradores (\"Gestionar servidor\") cambian imágenes, textos, canales y funciones de su propia comunidad",
-  "pub_date": "2026-12-06T20:34:18.630Z",
+  "version": "2.17.2",
+  "notes": "🐛 Arreglado de verdad: en canales cortos (como autoroles) la ruedita no dejaba subir porque cualquier movimiento te devolvía abajo",
+  "pub_date": "2026-12-06T20:48:52.950Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHlOS3dNOFhxR0ZXODB2RnlPL2VQUXJKT2JQNXlUdHFtTXUzdjlSOUJkUEZsSzBqdkI4aHhTTEN2WkNJejU2Y0Q4SitPK1VJSlZjcEdsYzJZNzJuREFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg5MDY4CWZpbGU6RGFya05leF8yLjE3LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMTcuMQpWaUxXV0Z3bmZvVmRXb2VCN1AyMk0zZFZWODVmLytBK2xQRk80VjlnSGN5VDcxNVRMM3BLMXpmK2hqZlNkLzllY215UVl2UThnNm5RVDg1MDlKK29CZz09Cg==",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.17.1/DarkNex_2.17.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDJrdzhHYS8xNFhaT25xbmFjcnYvbkZkcHNBb1JBZmg0Lzc5elMzRmw4cjBYVXZBak1GUlpKTUIvdisxVjk2bEJ1TExaQU91ZkxIS0tIbzJDWFhHZVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg5OTM0CWZpbGU6RGFya05leF8yLjE3LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMTcuMgpKclk0RDNiWkVVcStFVHd2T3FWQVhQS210ZE5MalNOYiszYzYzTTN6b1RBdWFZTlZrc1pSUWh2dCtVSjVTZ3lkblZOek9DUXNZNjRNS2tPRURHN3hEZz09Cg==",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.17.2/DarkNex_2.17.2_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHlOS3dNOFhxR0ZXODB2RnlPL2VQUXJKT2JQNXlUdHFtTXUzdjlSOUJkUEZsSzBqdkI4aHhTTEN2WkNJejU2Y0Q4SitPK1VJSlZjcEdsYzJZNzJuREFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg5MDY4CWZpbGU6RGFya05leF8yLjE3LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMTcuMQpWaUxXV0Z3bmZvVmRXb2VCN1AyMk0zZFZWODVmLytBK2xQRk80VjlnSGN5VDcxNVRMM3BLMXpmK2hqZlNkLzllY215UVl2UThnNm5RVDg1MDlKK29CZz09Cg==",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.17.1/DarkNex_2.17.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDJrdzhHYS8xNFhaT25xbmFjcnYvbkZkcHNBb1JBZmg0Lzc5elMzRmw4cjBYVXZBak1GUlpKTUIvdisxVjk2bEJ1TExaQU91ZkxIS0tIbzJDWFhHZVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg5OTM0CWZpbGU6RGFya05leF8yLjE3LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMTcuMgpKclk0RDNiWkVVcStFVHd2T3FWQVhQS210ZE5MalNOYiszYzYzTTN6b1RBdWFZTlZrc1pSUWh2dCtVSjVTZ3lkblZOek9DUXNZNjRNS2tPRURHN3hEZz09Cg==",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.17.2/DarkNex_2.17.2_x64-setup.exe"
     }
   }
 }
