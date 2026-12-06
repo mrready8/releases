@@ -1,6 +1,6 @@
 {
-  "version": "2.13.0",
-  "notes": "📥 Importar desde Discord (solo administradores de DarkNex): sube la exportación de tu server y se crea igual, con roles, canales, permisos, mensajes, menús de roles, tickets, AutoMod y reglas\n🎨 Los menús de roles de \"elige uno\" (como el color) quitan solos el anterior al elegir otro",
-  "pub_date": "2026-12-06T17:41:04.021Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.13.0/DarkNex_2.13.0_android.apk"
+  "version": "2.14.0",
+  "notes": "🤖 Conectar con Claude (solo administradores de DarkNex): genera un enlace privado en Ajustes → Administración y Claude puede configurar DarkNex por ti desde el chat",
+  "pub_date": "2026-12-06T18:06:43.593Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.14.0/DarkNex_2.14.0_android.apk"
 }
