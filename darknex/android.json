@@ -1,6 +1,6 @@
 {
-  "version": "2.0.2",
-  "notes": "📐 Tamaños más cómodos:\n- Nuevo tamaño Compacto (por defecto): letra, canales, mensajes y paneles más proporcionados, cabe más en pantalla\n- Elige el tamaño en Ajustes → Apariencia → Tamaño de la interfaz (Compacto, Normal o Grande)\n- Tu nombre abajo ya no se corta y el nombre largo del servidor cabe en una línea",
-  "pub_date": "2026-12-06T02:41:17.121Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.0.2/DarkNex_2.0.2_android.apk"
+  "version": "2.1.0",
+  "notes": "🎮 Overlay en juegos (app de PC):\n- Una ventanita encima del juego con tu sala de voz: quién está y quién habla\n- Animación al hablar: anillo de luz girando con los colores de tu tema, pulso, barritas de sonido y brillo; al callarte se apaga suave\n- Los silenciados se ven en rojo apagado\n- Tus menciones y mensajes directos aparecen unos segundos encima del juego\n- No estorba: los clics pasan al juego\n- Configúralo en Ajustes → Overlay en juegos: esquina, opacidad, tamaño, solo quien habla y nombres\n- Funciona con el juego en \"ventana sin bordes\"",
+  "pub_date": "2026-12-06T02:54:54.408Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.1.0/DarkNex_2.1.0_android.apk"
 }
