@@ -1,15 +1,15 @@
 {
-  "version": "2.6.0",
-  "notes": "✋ Arrastrar y soltar:\n- Arrastra los canales para cambiarles el orden o pasarlos a otra categoría (si tienes \"Gestionar canales\")\n- Arrastra a una persona que está en voz hasta otro canal de voz para moverla (si tienes \"Mover miembros\")",
-  "pub_date": "2026-12-06T03:59:40.129Z",
+  "version": "2.7.0",
+  "notes": "📞 Llamadas directas:\n- Botones de llamar y videollamada en tus mensajes privados\n- Timbre con ventana para aceptar, aceptar con cámara o rechazar (en No molestar no suena)\n- Con cámara y compartir pantalla, igual que en los canales de voz\n- Si ya hay una llamada en un chat: botón \"Unirse a la llamada\"\n- Aviso en el chat de llamada perdida o de cuánto duró\n- Si nadie contesta en 35 segundos, se corta sola\n\n🔧 Arreglo: la app ya no cierra tu sesión por un error pasajero al abrirse; solo si tu acceso de verdad venció",
+  "pub_date": "2026-12-06T04:11:18.707Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHhFK0pYWXFOTlVaOGtKa25aZFNTa3MySGRQYy9ROVpZNzUrUGRPSXhzQ1dqdHAwY0NXOXhzdkJzNTFhZ1dXMXV2T252VU1LaGwwUk42U3l6VHl4N3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI5NDk5CWZpbGU6RGFya05leF8yLjYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi42LjAKVWI2UFJ1aUZUSGpWbXlVam1XQlU5UWZuODBJUjlqNmtib3JLLzBpT1pLeFRUZWZWdXk1ejdpRmgwaWw3QklJSFVuMlR6MHpRRzFoWHdaUWZLZUhDREE9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.6.0/DarkNex_2.6.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDVqeURjQkNtb24vV0twOVhHaGpwbGJEaXZTcjZVeDl0NmozNGs3LzkvUEZsUng1ZFY4dnFyMUc2RUpGYnhQVEh4TjU3QUJqUlJHQ2xmMndlYjg2bndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTMwMjA3CWZpbGU6RGFya05leF8yLjcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi43LjAKbzhaS2RpOHdyRE1zSkFCRjZobFJtbHZEa0NXVHFPbDJmQmJoUFdFbnN3dXVoL1ZCZGhmTHNoWXlObEJnNlhHMnR3YU4rMWw2c3U0MkR2QU1vZHZYQXc9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.7.0/DarkNex_2.7.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHhFK0pYWXFOTlVaOGtKa25aZFNTa3MySGRQYy9ROVpZNzUrUGRPSXhzQ1dqdHAwY0NXOXhzdkJzNTFhZ1dXMXV2T252VU1LaGwwUk42U3l6VHl4N3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI5NDk5CWZpbGU6RGFya05leF8yLjYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi42LjAKVWI2UFJ1aUZUSGpWbXlVam1XQlU5UWZuODBJUjlqNmtib3JLLzBpT1pLeFRUZWZWdXk1ejdpRmgwaWw3QklJSFVuMlR6MHpRRzFoWHdaUWZLZUhDREE9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.6.0/DarkNex_2.6.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDVqeURjQkNtb24vV0twOVhHaGpwbGJEaXZTcjZVeDl0NmozNGs3LzkvUEZsUng1ZFY4dnFyMUc2RUpGYnhQVEh4TjU3QUJqUlJHQ2xmMndlYjg2bndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTMwMjA3CWZpbGU6RGFya05leF8yLjcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi43LjAKbzhaS2RpOHdyRE1zSkFCRjZobFJtbHZEa0NXVHFPbDJmQmJoUFdFbnN3dXVoL1ZCZGhmTHNoWXlObEJnNlhHMnR3YU4rMWw2c3U0MkR2QU1vZHZYQXc9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.7.0/DarkNex_2.7.0_x64-setup.exe"
     }
   }
 }
