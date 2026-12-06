@@ -1,6 +1,6 @@
 {
-  "version": "2.14.0",
-  "notes": "🤖 Conectar con Claude (solo administradores de DarkNex): genera un enlace privado en Ajustes → Administración y Claude puede configurar DarkNex por ti desde el chat",
-  "pub_date": "2026-12-06T18:06:43.593Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.14.0/DarkNex_2.14.0_android.apk"
+  "version": "2.15.0",
+  "notes": "🤖 Ayudante del servidor (Ajustes del servidor → Ayudante, lo configura el administrador de DarkNex):\n- 📊 Contadores en vivo: canales que muestran total, miembros, bots o en línea y se actualizan solos\n- 💭 Sugerencias con votos 👍/👎; el staff las aprueba o rechaza y a quien la envió le llega el aviso\n- 🤫 Confesiones anónimas (pasan por el AutoMod)\n- ➕ Salas de voz temporales: entra a \"Crear sala\" y tienes tu propia sala, que se borra sola al quedar vacía\n- Al importar desde Discord, todo esto queda configurado solo",
+  "pub_date": "2026-12-06T18:34:21.015Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.15.0/DarkNex_2.15.0_android.apk"
 }
