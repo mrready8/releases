@@ -1,6 +1,6 @@
 {
-  "version": "2.16.0",
-  "notes": "➕ Menú del \"+\" como en Discord: subir un archivo, crear hilo, crear encuesta, programar mensaje, grabar mensaje de voz y usar comandos\n\n🤖 Ayudante, segunda tanda:\n- 🎂 Cumpleaños: cada uno registra su día y ese día el servidor lo felicita y le da un rol\n- 🔎 Buscar equipo: dices a qué juegas y cuántos faltan, se crea una sala de voz y los demás se unen con un toque\n- 📷 Directos de los miembros: registra tu Twitch, Kick o YouTube, avisa a mano que estás en vivo o activa los avisos de los demás\n- 📺 Avisos de directos de YouTube (sin clave)\n- ⏳ Sala de espera: al staff le llega un aviso para traer a la persona o darle acceso\n- 👋 Tarjeta de bienvenida con tu imagen y mensaje de despedida\n- 📋 Registro: mensajes borrados y editados, entradas, salidas, expulsiones y baneos\n- 📈 Resumen semanal para el staff cada lunes\n\n🔒 Crear bots ahora es solo para administradores de DarkNex\n🎨 Las tarjetas importadas de Discord se ven con su color",
-  "pub_date": "2026-12-06T19:57:13.883Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.16.0/DarkNex_2.16.0_android.apk"
+  "version": "2.16.1",
+  "notes": "🐛 Arreglado: en algunos canales (sobre todo con imágenes) no se podía subir a leer mensajes viejos porque te bajaba solo",
+  "pub_date": "2026-12-06T20:15:06.942Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.16.1/DarkNex_2.16.1_android.apk"
 }
