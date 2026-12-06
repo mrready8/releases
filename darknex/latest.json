@@ -1,15 +1,15 @@
 {
-  "version": "2.16.0",
-  "notes": "➕ Menú del \"+\" como en Discord: subir un archivo, crear hilo, crear encuesta, programar mensaje, grabar mensaje de voz y usar comandos\n\n🤖 Ayudante, segunda tanda:\n- 🎂 Cumpleaños: cada uno registra su día y ese día el servidor lo felicita y le da un rol\n- 🔎 Buscar equipo: dices a qué juegas y cuántos faltan, se crea una sala de voz y los demás se unen con un toque\n- 📷 Directos de los miembros: registra tu Twitch, Kick o YouTube, avisa a mano que estás en vivo o activa los avisos de los demás\n- 📺 Avisos de directos de YouTube (sin clave)\n- ⏳ Sala de espera: al staff le llega un aviso para traer a la persona o darle acceso\n- 👋 Tarjeta de bienvenida con tu imagen y mensaje de despedida\n- 📋 Registro: mensajes borrados y editados, entradas, salidas, expulsiones y baneos\n- 📈 Resumen semanal para el staff cada lunes\n\n🔒 Crear bots ahora es solo para administradores de DarkNex\n🎨 Las tarjetas importadas de Discord se ven con su color",
-  "pub_date": "2026-12-06T19:57:13.883Z",
+  "version": "2.16.1",
+  "notes": "🐛 Arreglado: en algunos canales (sobre todo con imágenes) no se podía subir a leer mensajes viejos porque te bajaba solo",
+  "pub_date": "2026-12-06T20:15:06.942Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHpmUkw4alRlZ05qYVNXVFdJSFNYUG1XdDVyRzY5T2prV1N6RFhLa3h3VTVnb0xEU0pWai9RZDVXdXVHYThqZnlMNTVwWkY4dVJFNWVPTXVzM3FSUkFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg2ODUzCWZpbGU6RGFya05leF8yLjE2LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMTYuMApsTW1IcWlwZjNEa1FWMEg0a1ZjRlgwU2g0OWhaVjE1WXZFeVRJUzFGdG5id0xrT3pmME1yVHdhUThTcXJGVTBJZDloc3ZmTVY1Q0xUTXYvaGdQZldEUT09Cg==",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.16.0/DarkNex_2.16.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDhMUFk4aE1GN1QvMTcvTDZJYUpCTm5hTnVVV0ZSV0w0U2o4Vy9VdG51WUJlaUw4UkFuT284VjlPUjN1UEdRby8xWndlSml2ckI0UWI4ai83dG40RUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg3ODcyCWZpbGU6RGFya05leF8yLjE2LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMTYuMQpGSENaTXhOOTBUL2FFZCt2Qk5YbWVsTmowODVjSE9abEdLZ0ppR3NiWHZCbGFYbUcvN2hzSzJNVE1STnF2MmJMeDFwUCtUbU80UkFTcVhnclpNTDlEUT09Cg==",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.16.1/DarkNex_2.16.1_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHpmUkw4alRlZ05qYVNXVFdJSFNYUG1XdDVyRzY5T2prV1N6RFhLa3h3VTVnb0xEU0pWai9RZDVXdXVHYThqZnlMNTVwWkY4dVJFNWVPTXVzM3FSUkFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg2ODUzCWZpbGU6RGFya05leF8yLjE2LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMTYuMApsTW1IcWlwZjNEa1FWMEg0a1ZjRlgwU2g0OWhaVjE1WXZFeVRJUzFGdG5id0xrT3pmME1yVHdhUThTcXJGVTBJZDloc3ZmTVY1Q0xUTXYvaGdQZldEUT09Cg==",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.16.0/DarkNex_2.16.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDhMUFk4aE1GN1QvMTcvTDZJYUpCTm5hTnVVV0ZSV0w0U2o4Vy9VdG51WUJlaUw4UkFuT284VjlPUjN1UEdRby8xWndlSml2ckI0UWI4ai83dG40RUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg3ODcyCWZpbGU6RGFya05leF8yLjE2LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMTYuMQpGSENaTXhOOTBUL2FFZCt2Qk5YbWVsTmowODVjSE9abEdLZ0ppR3NiWHZCbGFYbUcvN2hzSzJNVE1STnF2MmJMeDFwUCtUbU80UkFTcVhnclpNTDlEUT09Cg==",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.16.1/DarkNex_2.16.1_x64-setup.exe"
     }
   }
 }
