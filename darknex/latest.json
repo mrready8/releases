@@ -1,15 +1,15 @@
 {
-  "version": "2.18.0",
-  "notes": "🔗 Links personalizados: ahora solo los pone un administrador de DarkNex (también desde Administración → Servidores, para cualquier servidor). Los dueños ven y copian el suyo",
-  "pub_date": "2026-12-06T21:09:07.320Z",
+  "version": "2.18.1",
+  "notes": "📱 Android: la caja para escribir ahora ocupa todo el ancho (antes se aplastaba) y sube encima del teclado; al cerrar el teclado vuelve a bajar\n📱 Al abrir el teclado sigues viendo el último mensaje",
+  "pub_date": "2026-12-06T21:32:44.444Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDIxeVJtVFh5QjlpY0V5SHpsRTY0alo2T29KanQ4Nm5HdWlwMm41QVJOM3ByRDdXdkh5Q0l4SVhRMmdGKzJCMHAvK3ZycFlGWmNyb1g0L1NTZlIwQUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTkxMDg0CWZpbGU6RGFya05leF8yLjE4LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMTguMAo1UVFLME1WZlgvMHpiS3N0czZsdnJKYjdHdDFwMmdVZS94TFNjVFBaMjNWditDelBrTE1Db055aTdRTzFxekJOWjBuVndOcHU2NVJDcndIWlNkTjRCUT09Cg==",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.18.0/DarkNex_2.18.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHpiekdSd05uQWpScUZEUDBGT0doRkRMQk12QWhlV2VNeGhIMGh3VnBzMFA4VnpwQ1VlcXdUdmxIVm1URWZSOTVtTEJ0a2Z2N2d5aFJBNW9SQjFFS0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTkyNTY3CWZpbGU6RGFya05leF8yLjE4LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMTguMQpXUjI3QlJCOGdHejl4VHZETEVKVmtXd0s2VXRvOFFoeUtVdEkrSmVreG8zczZCSzk5Y05sVjRIb2srcEI3WGFJbFVxTVNoR3U2aDRLc2Z2ZnQweTNBUT09Cg==",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.18.1/DarkNex_2.18.1_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDIxeVJtVFh5QjlpY0V5SHpsRTY0alo2T29KanQ4Nm5HdWlwMm41QVJOM3ByRDdXdkh5Q0l4SVhRMmdGKzJCMHAvK3ZycFlGWmNyb1g0L1NTZlIwQUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTkxMDg0CWZpbGU6RGFya05leF8yLjE4LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMTguMAo1UVFLME1WZlgvMHpiS3N0czZsdnJKYjdHdDFwMmdVZS94TFNjVFBaMjNWditDelBrTE1Db055aTdRTzFxekJOWjBuVndOcHU2NVJDcndIWlNkTjRCUT09Cg==",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.18.0/DarkNex_2.18.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHpiekdSd05uQWpScUZEUDBGT0doRkRMQk12QWhlV2VNeGhIMGh3VnBzMFA4VnpwQ1VlcXdUdmxIVm1URWZSOTVtTEJ0a2Z2N2d5aFJBNW9SQjFFS0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTkyNTY3CWZpbGU6RGFya05leF8yLjE4LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMTguMQpXUjI3QlJCOGdHejl4VHZETEVKVmtXd0s2VXRvOFFoeUtVdEkrSmVreG8zczZCSzk5Y05sVjRIb2srcEI3WGFJbFVxTVNoR3U2aDRLc2Z2ZnQweTNBUT09Cg==",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.18.1/DarkNex_2.18.1_x64-setup.exe"
     }
   }
 }
