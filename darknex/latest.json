@@ -1,15 +1,15 @@
 {
-  "version": "2.12.0",
-  "notes": "📲 Avisos push en Android: te llegan los mensajes directos, menciones, respuestas, llamadas y solicitudes de amistad aunque la app esté cerrada. Solo llegan al celular cuando no tienes DarkNex abierto a la vista",
-  "pub_date": "2026-12-06T16:47:12.126Z",
+  "version": "2.12.1",
+  "notes": "📱 Android: la app ya no queda pegada debajo de la barra de la hora y la batería, así el nombre y el botón del menú se pueden tocar sin bajar la barra de Android",
+  "pub_date": "2026-12-06T17:15:10.867Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDJkaFBiWFRncXhHblhwaWhWdG1ONjAxSjdZS0lpYTcwNGlxN0oxSTkrWWRnUklZK2VRQkV6RWdtZ3dNL2xiVHQ4MkFRL2YrVCtES25rY1hGdFlLRUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTc1NDU5CWZpbGU6RGFya05leF8yLjEyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMTIuMApqK0ZvbEFJbUpvbVhhTTM4aUxwdyt4WEQ4SnpXRUYxTjZwK3kxWXlWbGE0WUs2bk1kU1BCV1lrUjVBbUtwWlhOSnJWZlhGSGVTQlRIY2tZcGxIZW5EUT09Cg==",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.12.0/DarkNex_2.12.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDUvczZuS21HMGlEakJQamhiQUZXZGdsa25KUVB1ZUNKa1M2WERLREpadW90M1phendpV2VuUm9WWVdlR2U4LytCT25NSVROcXNMSEI4MmRyTnFzMlFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTc3MTY5CWZpbGU6RGFya05leF8yLjEyLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMTIuMQo4Qnk0VklPb0lDalpTem1pdFVQWVBBZ1hjRzlRdHhjeUFVcmZiM0R4bzI2SWRtaDBSMTZLVEpBQnAyczdDZ29jSm5IcmJuRzU5MzdIZHBPckMxM3pCdz09Cg==",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.12.1/DarkNex_2.12.1_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDJkaFBiWFRncXhHblhwaWhWdG1ONjAxSjdZS0lpYTcwNGlxN0oxSTkrWWRnUklZK2VRQkV6RWdtZ3dNL2xiVHQ4MkFRL2YrVCtES25rY1hGdFlLRUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTc1NDU5CWZpbGU6RGFya05leF8yLjEyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMTIuMApqK0ZvbEFJbUpvbVhhTTM4aUxwdyt4WEQ4SnpXRUYxTjZwK3kxWXlWbGE0WUs2bk1kU1BCV1lrUjVBbUtwWlhOSnJWZlhGSGVTQlRIY2tZcGxIZW5EUT09Cg==",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.12.0/DarkNex_2.12.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDUvczZuS21HMGlEakJQamhiQUZXZGdsa25KUVB1ZUNKa1M2WERLREpadW90M1phendpV2VuUm9WWVdlR2U4LytCT25NSVROcXNMSEI4MmRyTnFzMlFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTc3MTY5CWZpbGU6RGFya05leF8yLjEyLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMTIuMQo4Qnk0VklPb0lDalpTem1pdFVQWVBBZ1hjRzlRdHhjeUFVcmZiM0R4bzI2SWRtaDBSMTZLVEpBQnAyczdDZ29jSm5IcmJuRzU5MzdIZHBPckMxM3pCdz09Cg==",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.12.1/DarkNex_2.12.1_x64-setup.exe"
     }
   }
 }
