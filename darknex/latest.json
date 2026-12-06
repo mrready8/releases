@@ -1,15 +1,15 @@
 {
-  "version": "2.3.0",
-  "notes": "📷 Efectos de cámara (como Discord):\n- Fondo del video: difuminar, difuminar fuerte o una imagen (DarkNex, Synthwave, Aurora, Galaxia, Cuarto gamer) o sube la tuya\n- Filtros de color: Vivo, Neón, Cálido, Frío, Vintage, Blanco y negro, Noir y Más luz\n- Los demás ven tu cámara ya con el efecto (también en el overlay)\n- Prueba de video en Ajustes → Cámara, elegir cámara si tienes varias y efecto espejo\n- \"Previsualizar siempre\": antes de encender la cámara en una llamada te muestra cómo te ves\n- Funciona sin internet extra: el detector de personas viene dentro de la app",
-  "pub_date": "2026-12-06T03:18:45.175Z",
+  "version": "2.4.0",
+  "notes": "🔊 Sonidos de la app (Ajustes → Sonidos):\n- Silenciar, desactivar silencio, ensordecer, entrar y salir de la voz, alguien entra o sale, cámara, pantalla, te movieron y desconexión: cada uno con su sonido, su interruptor y su prueba\n- Volumen de los sonidos\n\n🛡️ Permisos (31 en total, agrupados como en Discord, con buscador y \"dar todos\"):\n- Nuevos: Compartir pantalla (separado de la cámara), Crear hilos, Vista previa de links, Fijar mensajes, Gestionar eventos, Cambiar apodos de otros, Enviar notas de voz y Crear encuestas\n- Ningún rol pierde lo que ya podía hacer\n\n🎮 Overlay:\n- Sin título de canal y servidor (se puede activar)\n- Opacidad propia para la lista de voz y para las cámaras\n- Fondo de las tarjetas ajustable hasta 0 % (solo el nombre)",
+  "pub_date": "2026-12-06T03:25:05.372Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDN4UEU5YXFFdVpseVBsVG92ejBlQWZaSXR4NWp1MnBpVmIyaFYwd3g0WWkvekxtaFhvS1NsMXBvYmRnSEdnZG5rYStTVng2N2R5MXBrK3VsU25XandFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI2ODc0CWZpbGU6RGFya05leF8yLjMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4zLjAKaWtaMlZsUXNuV0lsbnBpdFBDWEFhZjE0V29Mc0EwVC90aTlaWVVQZ3FudFpmUzZHYzRKOE5zcU9xbXN3RkVxdEYxYkVPNHl3MDh0M2YwZ012c0JCREE9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.3.0/DarkNex_2.3.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDMxMlI0ekp1K2NMdUt4MEIvZjF5ZWxsaEJTTmdIbFFiUG4zcWpuTEtpWndjNDB1VFAyM3JwUHZ6WWdmdFEzZk1mZVhtdy9ySGE0QXdVZy9YbmRoVHdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI3MzA1CWZpbGU6RGFya05leF8yLjQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi40LjAKSDRnNlpWUEdrL3hqV1BkTm4vY3djN0FYUXYvUXpRaC9mcWtLNG1QNjFPcE81Z3VzWHhsa1JCVldzd0dGaUMzcGlQa1d4a3NDODJtVkFuRG94akdVQnc9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.4.0/DarkNex_2.4.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDN4UEU5YXFFdVpseVBsVG92ejBlQWZaSXR4NWp1MnBpVmIyaFYwd3g0WWkvekxtaFhvS1NsMXBvYmRnSEdnZG5rYStTVng2N2R5MXBrK3VsU25XandFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI2ODc0CWZpbGU6RGFya05leF8yLjMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4zLjAKaWtaMlZsUXNuV0lsbnBpdFBDWEFhZjE0V29Mc0EwVC90aTlaWVVQZ3FudFpmUzZHYzRKOE5zcU9xbXN3RkVxdEYxYkVPNHl3MDh0M2YwZ012c0JCREE9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.3.0/DarkNex_2.3.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDMxMlI0ekp1K2NMdUt4MEIvZjF5ZWxsaEJTTmdIbFFiUG4zcWpuTEtpWndjNDB1VFAyM3JwUHZ6WWdmdFEzZk1mZVhtdy9ySGE0QXdVZy9YbmRoVHdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI3MzA1CWZpbGU6RGFya05leF8yLjQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi40LjAKSDRnNlpWUEdrL3hqV1BkTm4vY3djN0FYUXYvUXpRaC9mcWtLNG1QNjFPcE81Z3VzWHhsa1JCVldzd0dGaUMzcGlQa1d4a3NDODJtVkFuRG94akdVQnc9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.4.0/DarkNex_2.4.0_x64-setup.exe"
     }
   }
 }
