@@ -1,6 +1,6 @@
 {
-  "version": "1.8.0",
-  "notes": "✨ Pulido y comodidad:\n- Ctrl+K: salta a cualquier canal, servidor o mensaje directo escribiendo su nombre\n- Atajos de teclado (Ctrl+/ para verlos todos): Alt+↑/↓ cambia de canal, Alt+Shift salta a no leídos, Ctrl+Shift+M silencia, Ctrl+Shift+D ensordece\n- Borradores: lo que dejas escrito en un canal se guarda al cambiar de canal\n- Flecha ↑ en la caja vacía edita tu último mensaje; Esc cancela la respuesta\n- Línea roja de \"Mensajes nuevos\" donde te quedaste\n- Videos de YouTube se reproducen dentro del chat\n- Arrastra los servidores de la barra izquierda para ordenarlos (se guarda en tu cuenta)\n- Calidad al compartir pantalla (720p a 1440p 60 fps, con o sin sonido) y de la cámara, en Ajustes de voz → Video y pantalla\n- Accesibilidad: modo alto contraste, links subrayados y borde visible al navegar con teclado",
-  "pub_date": "2026-12-05T16:09:46.294Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.8.0/DarkNex_1.8.0_android.apk"
+  "version": "1.8.1",
+  "notes": "🔧 Arreglo importante:\n- La app de PC y la de Android vuelven a poder iniciar sesión (una cabecera nueva bloqueaba las peticiones al servidor)",
+  "pub_date": "2026-12-06T01:46:00.781Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.8.1/DarkNex_1.8.1_android.apk"
 }
