@@ -1,6 +1,6 @@
 {
-  "version": "2.18.0",
-  "notes": "🔗 Links personalizados: ahora solo los pone un administrador de DarkNex (también desde Administración → Servidores, para cualquier servidor). Los dueños ven y copian el suyo",
-  "pub_date": "2026-12-06T21:09:07.320Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.18.0/DarkNex_2.18.0_android.apk"
+  "version": "2.18.1",
+  "notes": "📱 Android: la caja para escribir ahora ocupa todo el ancho (antes se aplastaba) y sube encima del teclado; al cerrar el teclado vuelve a bajar\n📱 Al abrir el teclado sigues viendo el último mensaje",
+  "pub_date": "2026-12-06T21:32:44.444Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.18.1/DarkNex_2.18.1_android.apk"
 }
