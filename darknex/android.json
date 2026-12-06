@@ -1,6 +1,6 @@
 {
-  "version": "2.9.0",
-  "notes": "📺 Transmisiones:\n- Vista previa: pasa el ratón sobre el \"EN VIVO\" de alguien y ve una miniatura de lo que comparte antes de entrar (se puede apagar en Calidad de video)\n- Imagen dentro de imagen: si sales de la sala para escribir en otro canal, la pantalla o cámara que veías queda flotando; arrástrala, agrándala o tócala para volver",
-  "pub_date": "2026-12-06T04:21:31.149Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.9.0/DarkNex_2.9.0_android.apk"
+  "version": "2.10.0",
+  "notes": "🕒 Mensajes programados: escribe ahora y elige cuándo se envía (botón del calendario junto a Enviar). Ves y cancelas los pendientes de cada canal\n⏰ Recordatorios: en cualquier mensaje toca \"Recordarme\" y elige cuándo; te llega un aviso con el mensaje\n🎨 Stickers: 12 stickers neón de DarkNex para todos, y cada servidor puede subir los suyos (Ajustes del servidor → Emojis y stickers)",
+  "pub_date": "2026-12-06T15:52:19.260Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.10.0/DarkNex_2.10.0_android.apk"
 }
