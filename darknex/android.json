@@ -1,6 +1,6 @@
 {
-  "version": "2.5.0",
-  "notes": "🪟 DarkNex en la bandeja de Windows:\n- Al cerrar con la X, DarkNex se esconde junto al reloj (sigues en la voz y recibes avisos) y no ocupa la barra de tareas\n- Clic en el ícono de la bandeja: abrir · Clic derecho: Silenciar, Ensordecer o Salir de DarkNex\n- Si lo abres otra vez estando en la bandeja, se muestra el que ya estaba (no se abren dos)\n- Nuevo en Ajustes → Windows: minimizar a la bandeja al cerrar, abrir DarkNex al iniciar Windows e iniciar minimizado",
-  "pub_date": "2026-12-06T03:51:08.044Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.5.0/DarkNex_2.5.0_android.apk"
+  "version": "2.6.0",
+  "notes": "✋ Arrastrar y soltar:\n- Arrastra los canales para cambiarles el orden o pasarlos a otra categoría (si tienes \"Gestionar canales\")\n- Arrastra a una persona que está en voz hasta otro canal de voz para moverla (si tienes \"Mover miembros\")",
+  "pub_date": "2026-12-06T03:59:40.129Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.6.0/DarkNex_2.6.0_android.apk"
 }
