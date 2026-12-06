@@ -1,6 +1,6 @@
 {
-  "version": "2.12.0",
-  "notes": "📲 Avisos push en Android: te llegan los mensajes directos, menciones, respuestas, llamadas y solicitudes de amistad aunque la app esté cerrada. Solo llegan al celular cuando no tienes DarkNex abierto a la vista",
-  "pub_date": "2026-12-06T16:47:12.126Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.12.0/DarkNex_2.12.0_android.apk"
+  "version": "2.12.1",
+  "notes": "📱 Android: la app ya no queda pegada debajo de la barra de la hora y la batería, así el nombre y el botón del menú se pueden tocar sin bajar la barra de Android",
+  "pub_date": "2026-12-06T17:15:10.867Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.12.1/DarkNex_2.12.1_android.apk"
 }
