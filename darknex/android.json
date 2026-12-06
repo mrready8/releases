@@ -1,6 +1,6 @@
 {
-  "version": "2.6.0",
-  "notes": "✋ Arrastrar y soltar:\n- Arrastra los canales para cambiarles el orden o pasarlos a otra categoría (si tienes \"Gestionar canales\")\n- Arrastra a una persona que está en voz hasta otro canal de voz para moverla (si tienes \"Mover miembros\")",
-  "pub_date": "2026-12-06T03:59:40.129Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.6.0/DarkNex_2.6.0_android.apk"
+  "version": "2.7.0",
+  "notes": "📞 Llamadas directas:\n- Botones de llamar y videollamada en tus mensajes privados\n- Timbre con ventana para aceptar, aceptar con cámara o rechazar (en No molestar no suena)\n- Con cámara y compartir pantalla, igual que en los canales de voz\n- Si ya hay una llamada en un chat: botón \"Unirse a la llamada\"\n- Aviso en el chat de llamada perdida o de cuánto duró\n- Si nadie contesta en 35 segundos, se corta sola\n\n🔧 Arreglo: la app ya no cierra tu sesión por un error pasajero al abrirse; solo si tu acceso de verdad venció",
+  "pub_date": "2026-12-06T04:11:18.707Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.7.0/DarkNex_2.7.0_android.apk"
 }
