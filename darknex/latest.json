@@ -1,15 +1,15 @@
 {
-  "version": "1.8.0",
-  "notes": "✨ Pulido y comodidad:\n- Ctrl+K: salta a cualquier canal, servidor o mensaje directo escribiendo su nombre\n- Atajos de teclado (Ctrl+/ para verlos todos): Alt+↑/↓ cambia de canal, Alt+Shift salta a no leídos, Ctrl+Shift+M silencia, Ctrl+Shift+D ensordece\n- Borradores: lo que dejas escrito en un canal se guarda al cambiar de canal\n- Flecha ↑ en la caja vacía edita tu último mensaje; Esc cancela la respuesta\n- Línea roja de \"Mensajes nuevos\" donde te quedaste\n- Videos de YouTube se reproducen dentro del chat\n- Arrastra los servidores de la barra izquierda para ordenarlos (se guarda en tu cuenta)\n- Calidad al compartir pantalla (720p a 1440p 60 fps, con o sin sonido) y de la cámara, en Ajustes de voz → Video y pantalla\n- Accesibilidad: modo alto contraste, links subrayados y borde visible al navegar con teclado",
-  "pub_date": "2026-12-05T16:09:46.294Z",
+  "version": "1.8.1",
+  "notes": "🔧 Arreglo importante:\n- La app de PC y la de Android vuelven a poder iniciar sesión (una cabecera nueva bloqueaba las peticiones al servidor)",
+  "pub_date": "2026-12-06T01:46:00.781Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDNoWkQ3OHhHWHNHL3duVmtDbGxPalRBSWpoN1hJNkNTZ3lWRDdlZU9ZSzh0MjY0OGJqOGhxUkVxWGFIc1pWODZUUDY5bDlYM29Fd0RDNWd2L09PRGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDg2Nzg5CWZpbGU6RGFya05leF8xLjguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS44LjAKcTZ2M214dG9PejVwRDMzaEg5NzcwQ2FTMVl4MkowUG1URG1RYkc1SmZqTGprUUYrUlNRN3NGNVVWbU02TjVOK0ZzOENETndrU1F0bmxRNnJXeWRyQXc9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.8.0/DarkNex_1.8.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDJ1YVhTazRET0ZPcW1TUDN4eFErcFllQkwzcnErNjBvbXVacEtNODMrMndqOEZyR2ovcmtjNkE0Z3lkY241TEgxTEcvNk5BSExYN1lPWkljdXhCV2dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTIxNDIxCWZpbGU6RGFya05leF8xLjguMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS44LjEKY1BrQThKVWtTVHo1aStjOWZxYmQ4Y2tFdkVreHlQalA1ZFRFOVBIZGZmbjBkVHdpYjI2TEpzWG9CZjVubWE0cE9JL2Fzd0VxQVBiWExUZ2pVTVRNQWc9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.8.1/DarkNex_1.8.1_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDNoWkQ3OHhHWHNHL3duVmtDbGxPalRBSWpoN1hJNkNTZ3lWRDdlZU9ZSzh0MjY0OGJqOGhxUkVxWGFIc1pWODZUUDY5bDlYM29Fd0RDNWd2L09PRGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDg2Nzg5CWZpbGU6RGFya05leF8xLjguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS44LjAKcTZ2M214dG9PejVwRDMzaEg5NzcwQ2FTMVl4MkowUG1URG1RYkc1SmZqTGprUUYrUlNRN3NGNVVWbU02TjVOK0ZzOENETndrU1F0bmxRNnJXeWRyQXc9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.8.0/DarkNex_1.8.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDJ1YVhTazRET0ZPcW1TUDN4eFErcFllQkwzcnErNjBvbXVacEtNODMrMndqOEZyR2ovcmtjNkE0Z3lkY241TEgxTEcvNk5BSExYN1lPWkljdXhCV2dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTIxNDIxCWZpbGU6RGFya05leF8xLjguMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS44LjEKY1BrQThKVWtTVHo1aStjOWZxYmQ4Y2tFdkVreHlQalA1ZFRFOVBIZGZmbjBkVHdpYjI2TEpzWG9CZjVubWE0cE9JL2Fzd0VxQVBiWExUZ2pVTVRNQWc9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.8.1/DarkNex_1.8.1_x64-setup.exe"
     }
   }
 }
