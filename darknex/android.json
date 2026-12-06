@@ -1,6 +1,6 @@
 {
-  "version": "2.17.2",
-  "notes": "🐛 Arreglado de verdad: en canales cortos (como autoroles) la ruedita no dejaba subir porque cualquier movimiento te devolvía abajo",
-  "pub_date": "2026-12-06T20:48:52.950Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.17.2/DarkNex_2.17.2_android.apk"
+  "version": "2.18.0",
+  "notes": "🔗 Links personalizados: ahora solo los pone un administrador de DarkNex (también desde Administración → Servidores, para cualquier servidor). Los dueños ven y copian el suyo",
+  "pub_date": "2026-12-06T21:09:07.320Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.18.0/DarkNex_2.18.0_android.apk"
 }
