@@ -1,6 +1,6 @@
 {
-  "version": "2.0.0",
-  "notes": "🎨 Nuevo diseño DarkNex 2.0:\n- Barra de título propia en la app de PC, con el color de tu tema (adiós barra blanca)\n- Fondo \"aurora\" animado con los colores del tema, paneles de cristal con esquinas de luz y botones con destello\n- Nueva pantalla de inicio de sesión: bienvenida animada, partículas de luz y lo que ofrece DarkNex\n- Ajustes a pantalla completa: secciones a la izquierda (Mi perfil, Cuenta, Privacidad, Apariencia, Voz, Video, Notificaciones, Atajos, Accesibilidad, Bots, Acerca de) con buscador\n- Editor de perfil con vista previa en vivo\n- Temas nuevos: Morado Neón, Rojo Carmesí, Azul Hielo, Verde Tóxico y más, con vista previa animada\n- Crea tus propios temas, cambia el color de acento, la intensidad del brillo y la opacidad del cristal\n- Al tocar tu nombre abajo: tarjeta de perfil con banner, estado y accesos rápidos\n- Flechita junto al micrófono y los audífonos para elegir el dispositivo de entrada y salida al instante\n- Firma DarkPrince ✍️",
-  "pub_date": "2026-12-06T01:58:52.477Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.0.0/DarkNex_2.0.0_android.apk"
+  "version": "2.0.1",
+  "notes": "🔔 Avisos en la PC:\n- Notificaciones nativas de Windows (y de Android en la app) cuando te mencionan o te escriben\n- El ícono de DarkNex parpadea en la barra de tareas cuando llega algo\n- Elige el sonido de aviso (Neón, Cristal, Pop, Campana, Digital) y su volumen, con botón \"Probar aviso\"\n- Los administradores de DarkNex pueden subir archivos más grandes",
+  "pub_date": "2026-12-06T02:08:39.404Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.0.1/DarkNex_2.0.1_android.apk"
 }
