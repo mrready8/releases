@@ -1,6 +1,6 @@
 {
-  "version": "2.3.0",
-  "notes": "📷 Efectos de cámara (como Discord):\n- Fondo del video: difuminar, difuminar fuerte o una imagen (DarkNex, Synthwave, Aurora, Galaxia, Cuarto gamer) o sube la tuya\n- Filtros de color: Vivo, Neón, Cálido, Frío, Vintage, Blanco y negro, Noir y Más luz\n- Los demás ven tu cámara ya con el efecto (también en el overlay)\n- Prueba de video en Ajustes → Cámara, elegir cámara si tienes varias y efecto espejo\n- \"Previsualizar siempre\": antes de encender la cámara en una llamada te muestra cómo te ves\n- Funciona sin internet extra: el detector de personas viene dentro de la app",
-  "pub_date": "2026-12-06T03:18:45.175Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.3.0/DarkNex_2.3.0_android.apk"
+  "version": "2.4.0",
+  "notes": "🔊 Sonidos de la app (Ajustes → Sonidos):\n- Silenciar, desactivar silencio, ensordecer, entrar y salir de la voz, alguien entra o sale, cámara, pantalla, te movieron y desconexión: cada uno con su sonido, su interruptor y su prueba\n- Volumen de los sonidos\n\n🛡️ Permisos (31 en total, agrupados como en Discord, con buscador y \"dar todos\"):\n- Nuevos: Compartir pantalla (separado de la cámara), Crear hilos, Vista previa de links, Fijar mensajes, Gestionar eventos, Cambiar apodos de otros, Enviar notas de voz y Crear encuestas\n- Ningún rol pierde lo que ya podía hacer\n\n🎮 Overlay:\n- Sin título de canal y servidor (se puede activar)\n- Opacidad propia para la lista de voz y para las cámaras\n- Fondo de las tarjetas ajustable hasta 0 % (solo el nombre)",
+  "pub_date": "2026-12-06T03:25:05.372Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.4.0/DarkNex_2.4.0_android.apk"
 }
