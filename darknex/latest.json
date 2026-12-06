@@ -1,15 +1,15 @@
 {
-  "version": "2.15.0",
-  "notes": "🤖 Ayudante del servidor (Ajustes del servidor → Ayudante, lo configura el administrador de DarkNex):\n- 📊 Contadores en vivo: canales que muestran total, miembros, bots o en línea y se actualizan solos\n- 💭 Sugerencias con votos 👍/👎; el staff las aprueba o rechaza y a quien la envió le llega el aviso\n- 🤫 Confesiones anónimas (pasan por el AutoMod)\n- ➕ Salas de voz temporales: entra a \"Crear sala\" y tienes tu propia sala, que se borra sola al quedar vacía\n- Al importar desde Discord, todo esto queda configurado solo",
-  "pub_date": "2026-12-06T18:34:21.015Z",
+  "version": "2.16.0",
+  "notes": "➕ Menú del \"+\" como en Discord: subir un archivo, crear hilo, crear encuesta, programar mensaje, grabar mensaje de voz y usar comandos\n\n🤖 Ayudante, segunda tanda:\n- 🎂 Cumpleaños: cada uno registra su día y ese día el servidor lo felicita y le da un rol\n- 🔎 Buscar equipo: dices a qué juegas y cuántos faltan, se crea una sala de voz y los demás se unen con un toque\n- 📷 Directos de los miembros: registra tu Twitch, Kick o YouTube, avisa a mano que estás en vivo o activa los avisos de los demás\n- 📺 Avisos de directos de YouTube (sin clave)\n- ⏳ Sala de espera: al staff le llega un aviso para traer a la persona o darle acceso\n- 👋 Tarjeta de bienvenida con tu imagen y mensaje de despedida\n- 📋 Registro: mensajes borrados y editados, entradas, salidas, expulsiones y baneos\n- 📈 Resumen semanal para el staff cada lunes\n\n🔒 Crear bots ahora es solo para administradores de DarkNex\n🎨 Las tarjetas importadas de Discord se ven con su color",
+  "pub_date": "2026-12-06T19:57:13.883Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDVyMEpVWGtkQlppRmhmVjc4NFZxUjRadEgrVjJaNEVKb0NRSHlxOFNjcC9mUGFHRU1SL1lZZTRpcExNY2kyaVBaSE8vaWxVMk5hQ2owUmZ0bFZrSEFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTgxOTQ5CWZpbGU6RGFya05leF8yLjE1LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMTUuMAozeURVTmpkVmZxRi9QdTlYeE9RQ1orWEVVVXRNcGxlQ3dPMXFpZ05GQTVIL2JTTVpRL2ZWNENaVVM2MHJudmJPVGdVYVNEZ0UrRFRwa2FMcmpJVEpEZz09Cg==",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.15.0/DarkNex_2.15.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHpmUkw4alRlZ05qYVNXVFdJSFNYUG1XdDVyRzY5T2prV1N6RFhLa3h3VTVnb0xEU0pWai9RZDVXdXVHYThqZnlMNTVwWkY4dVJFNWVPTXVzM3FSUkFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg2ODUzCWZpbGU6RGFya05leF8yLjE2LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMTYuMApsTW1IcWlwZjNEa1FWMEg0a1ZjRlgwU2g0OWhaVjE1WXZFeVRJUzFGdG5id0xrT3pmME1yVHdhUThTcXJGVTBJZDloc3ZmTVY1Q0xUTXYvaGdQZldEUT09Cg==",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.16.0/DarkNex_2.16.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDVyMEpVWGtkQlppRmhmVjc4NFZxUjRadEgrVjJaNEVKb0NRSHlxOFNjcC9mUGFHRU1SL1lZZTRpcExNY2kyaVBaSE8vaWxVMk5hQ2owUmZ0bFZrSEFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTgxOTQ5CWZpbGU6RGFya05leF8yLjE1LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMTUuMAozeURVTmpkVmZxRi9QdTlYeE9RQ1orWEVVVXRNcGxlQ3dPMXFpZ05GQTVIL2JTTVpRL2ZWNENaVVM2MHJudmJPVGdVYVNEZ0UrRFRwa2FMcmpJVEpEZz09Cg==",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.15.0/DarkNex_2.15.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHpmUkw4alRlZ05qYVNXVFdJSFNYUG1XdDVyRzY5T2prV1N6RFhLa3h3VTVnb0xEU0pWai9RZDVXdXVHYThqZnlMNTVwWkY4dVJFNWVPTXVzM3FSUkFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg2ODUzCWZpbGU6RGFya05leF8yLjE2LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMTYuMApsTW1IcWlwZjNEa1FWMEg0a1ZjRlgwU2g0OWhaVjE1WXZFeVRJUzFGdG5id0xrT3pmME1yVHdhUThTcXJGVTBJZDloc3ZmTVY1Q0xUTXYvaGdQZldEUT09Cg==",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.16.0/DarkNex_2.16.0_x64-setup.exe"
     }
   }
 }
