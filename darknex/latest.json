@@ -1,15 +1,15 @@
 {
-  "version": "2.4.0",
-  "notes": "🔊 Sonidos de la app (Ajustes → Sonidos):\n- Silenciar, desactivar silencio, ensordecer, entrar y salir de la voz, alguien entra o sale, cámara, pantalla, te movieron y desconexión: cada uno con su sonido, su interruptor y su prueba\n- Volumen de los sonidos\n\n🛡️ Permisos (31 en total, agrupados como en Discord, con buscador y \"dar todos\"):\n- Nuevos: Compartir pantalla (separado de la cámara), Crear hilos, Vista previa de links, Fijar mensajes, Gestionar eventos, Cambiar apodos de otros, Enviar notas de voz y Crear encuestas\n- Ningún rol pierde lo que ya podía hacer\n\n🎮 Overlay:\n- Sin título de canal y servidor (se puede activar)\n- Opacidad propia para la lista de voz y para las cámaras\n- Fondo de las tarjetas ajustable hasta 0 % (solo el nombre)",
-  "pub_date": "2026-12-06T03:25:05.372Z",
+  "version": "2.5.0",
+  "notes": "🪟 DarkNex en la bandeja de Windows:\n- Al cerrar con la X, DarkNex se esconde junto al reloj (sigues en la voz y recibes avisos) y no ocupa la barra de tareas\n- Clic en el ícono de la bandeja: abrir · Clic derecho: Silenciar, Ensordecer o Salir de DarkNex\n- Si lo abres otra vez estando en la bandeja, se muestra el que ya estaba (no se abren dos)\n- Nuevo en Ajustes → Windows: minimizar a la bandeja al cerrar, abrir DarkNex al iniciar Windows e iniciar minimizado",
+  "pub_date": "2026-12-06T03:51:08.044Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDMxMlI0ekp1K2NMdUt4MEIvZjF5ZWxsaEJTTmdIbFFiUG4zcWpuTEtpWndjNDB1VFAyM3JwUHZ6WWdmdFEzZk1mZVhtdy9ySGE0QXdVZy9YbmRoVHdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI3MzA1CWZpbGU6RGFya05leF8yLjQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi40LjAKSDRnNlpWUEdrL3hqV1BkTm4vY3djN0FYUXYvUXpRaC9mcWtLNG1QNjFPcE81Z3VzWHhsa1JCVldzd0dGaUMzcGlQa1d4a3NDODJtVkFuRG94akdVQnc9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.4.0/DarkNex_2.4.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHpYSDhRTC9QWlpkTXpDazF1MkZMK0xvSiszSnNZczFiQlZoQXIxZU9sdkt0UlI0K25ER2JmcVZSVXFWMktjd3l1UmNYb3VNZWtOajB6d3c3N0lhUEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI4OTEwCWZpbGU6RGFya05leF8yLjUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi41LjAKOEZnclJGTkM5dks2MWdNbUtGa25NMVJicDU1Z2sxbExQY0JBYkhaMFU2RU9KdklTRlRidlhpSVYxbThOMDMxYjl4V1MyU1pVUVl3TENBZE9tTXVRQnc9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.5.0/DarkNex_2.5.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDMxMlI0ekp1K2NMdUt4MEIvZjF5ZWxsaEJTTmdIbFFiUG4zcWpuTEtpWndjNDB1VFAyM3JwUHZ6WWdmdFEzZk1mZVhtdy9ySGE0QXdVZy9YbmRoVHdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI3MzA1CWZpbGU6RGFya05leF8yLjQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi40LjAKSDRnNlpWUEdrL3hqV1BkTm4vY3djN0FYUXYvUXpRaC9mcWtLNG1QNjFPcE81Z3VzWHhsa1JCVldzd0dGaUMzcGlQa1d4a3NDODJtVkFuRG94akdVQnc9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.4.0/DarkNex_2.4.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHpYSDhRTC9QWlpkTXpDazF1MkZMK0xvSiszSnNZczFiQlZoQXIxZU9sdkt0UlI0K25ER2JmcVZSVXFWMktjd3l1UmNYb3VNZWtOajB6d3c3N0lhUEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI4OTEwCWZpbGU6RGFya05leF8yLjUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi41LjAKOEZnclJGTkM5dks2MWdNbUtGa25NMVJicDU1Z2sxbExQY0JBYkhaMFU2RU9KdklTRlRidlhpSVYxbThOMDMxYjl4V1MyU1pVUVl3TENBZE9tTXVRQnc9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.5.0/DarkNex_2.5.0_x64-setup.exe"
     }
   }
 }
