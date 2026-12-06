@@ -1,15 +1,15 @@
 {
-  "version": "1.8.1",
-  "notes": "🔧 Arreglo importante:\n- La app de PC y la de Android vuelven a poder iniciar sesión (una cabecera nueva bloqueaba las peticiones al servidor)",
-  "pub_date": "2026-12-06T01:46:00.781Z",
+  "version": "2.0.0",
+  "notes": "🎨 Nuevo diseño DarkNex 2.0:\n- Barra de título propia en la app de PC, con el color de tu tema (adiós barra blanca)\n- Fondo \"aurora\" animado con los colores del tema, paneles de cristal con esquinas de luz y botones con destello\n- Nueva pantalla de inicio de sesión: bienvenida animada, partículas de luz y lo que ofrece DarkNex\n- Ajustes a pantalla completa: secciones a la izquierda (Mi perfil, Cuenta, Privacidad, Apariencia, Voz, Video, Notificaciones, Atajos, Accesibilidad, Bots, Acerca de) con buscador\n- Editor de perfil con vista previa en vivo\n- Temas nuevos: Morado Neón, Rojo Carmesí, Azul Hielo, Verde Tóxico y más, con vista previa animada\n- Crea tus propios temas, cambia el color de acento, la intensidad del brillo y la opacidad del cristal\n- Al tocar tu nombre abajo: tarjeta de perfil con banner, estado y accesos rápidos\n- Flechita junto al micrófono y los audífonos para elegir el dispositivo de entrada y salida al instante\n- Firma DarkPrince ✍️",
+  "pub_date": "2026-12-06T01:58:52.477Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDJ1YVhTazRET0ZPcW1TUDN4eFErcFllQkwzcnErNjBvbXVacEtNODMrMndqOEZyR2ovcmtjNkE0Z3lkY241TEgxTEcvNk5BSExYN1lPWkljdXhCV2dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTIxNDIxCWZpbGU6RGFya05leF8xLjguMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS44LjEKY1BrQThKVWtTVHo1aStjOWZxYmQ4Y2tFdkVreHlQalA1ZFRFOVBIZGZmbjBkVHdpYjI2TEpzWG9CZjVubWE0cE9JL2Fzd0VxQVBiWExUZ2pVTVRNQWc9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.8.1/DarkNex_1.8.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDV2K0hBKytxTjMyWXJuVytzZUtab09iaFkyOUR1MUlFcWZvbThVNVYwNndwek1jOVN1ZmRxZ2lzQ2dwRjhJMjBSY1NhQmNqaXowU05SY01FR1BtdndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTIyMTEyCWZpbGU6RGFya05leF8yLjAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjAKQkZzNis1ZGpGOHJKaDN5TU81N0JVcTFYbEV5UnFJNmdqS1g3UGE2ODhHZjRKcEp2dVNXODdRNzI1aW01a3l0YzVxTnJSeTZULzVVOVpMQ2lUcmIvQlE9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.0.0/DarkNex_2.0.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDJ1YVhTazRET0ZPcW1TUDN4eFErcFllQkwzcnErNjBvbXVacEtNODMrMndqOEZyR2ovcmtjNkE0Z3lkY241TEgxTEcvNk5BSExYN1lPWkljdXhCV2dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTIxNDIxCWZpbGU6RGFya05leF8xLjguMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS44LjEKY1BrQThKVWtTVHo1aStjOWZxYmQ4Y2tFdkVreHlQalA1ZFRFOVBIZGZmbjBkVHdpYjI2TEpzWG9CZjVubWE0cE9JL2Fzd0VxQVBiWExUZ2pVTVRNQWc9PQo=",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v1.8.1/DarkNex_1.8.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDV2K0hBKytxTjMyWXJuVytzZUtab09iaFkyOUR1MUlFcWZvbThVNVYwNndwek1jOVN1ZmRxZ2lzQ2dwRjhJMjBSY1NhQmNqaXowU05SY01FR1BtdndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTIyMTEyCWZpbGU6RGFya05leF8yLjAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjAKQkZzNis1ZGpGOHJKaDN5TU81N0JVcTFYbEV5UnFJNmdqS1g3UGE2ODhHZjRKcEp2dVNXODdRNzI1aW01a3l0YzVxTnJSeTZULzVVOVpMQ2lUcmIvQlE9PQo=",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.0.0/DarkNex_2.0.0_x64-setup.exe"
     }
   }
 }
