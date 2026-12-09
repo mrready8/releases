@@ -1,6 +1,6 @@
 {
-  "version": "2.18.1",
-  "notes": "📱 Android: la caja para escribir ahora ocupa todo el ancho (antes se aplastaba) y sube encima del teclado; al cerrar el teclado vuelve a bajar\n📱 Al abrir el teclado sigues viendo el último mensaje",
-  "pub_date": "2026-12-06T21:32:44.444Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.18.1/DarkNex_2.18.1_android.apk"
+  "version": "2.19.0",
+  "notes": "🤖 Foto y nombre del Ayudante: cada servidor le pone su propia foto y nombre (Ajustes del servidor → Ayudante). También cambia en los mensajes que ya publicó",
+  "pub_date": "2026-12-09T20:08:33.186Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.19.0/DarkNex_2.19.0_android.apk"
 }
