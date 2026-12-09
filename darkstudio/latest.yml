@@ -1,0 +1,15 @@
+version: 0.1.0
+files:
+  - url: https://github.com/mrready8/releases/releases/download/darkstudio-v0.1.0/DarkStudio-Setup-0.1.0.exe
+    sha512: B5+tnZrZIFJqLt/DW/8Sve8SssGPAlkBfsdVQxfpwibfyFUf3Tz5JCLM8JPbMakfl1Yv36fCGz7NR4B23jTmHA==
+    size: 142327558
+path: https://github.com/mrready8/releases/releases/download/darkstudio-v0.1.0/DarkStudio-Setup-0.1.0.exe
+sha512: B5+tnZrZIFJqLt/DW/8Sve8SssGPAlkBfsdVQxfpwibfyFUf3Tz5JCLM8JPbMakfl1Yv36fCGz7NR4B23jTmHA==
+releaseDate: '2026-12-09T03:11:59.503Z'
+releaseNotes: |
+  - Primera versión: biblioteca con importación automática de las grabaciones de DarkStream.
+  - Transcripción con Whisper en la GPU, con búsqueda y exportación .srt.
+  - Chat en vivo de Twitch, Kick y YouTube, y lectura del registro de sesión de DarkStream.
+  - Detector de momentos y pantalla de Highlights para aprobar, descartar y ajustar.
+  - Exportación de clips en 16:9 y 9:16 con subtítulos palabra por palabra.
+  - Actualizaciones automáticas y botón "Buscar actualizaciones".
