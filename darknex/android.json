@@ -1,6 +1,6 @@
 {
-  "version": "2.19.0",
-  "notes": "🤖 Foto y nombre del Ayudante: cada servidor le pone su propia foto y nombre (Ajustes del servidor → Ayudante). También cambia en los mensajes que ya publicó",
-  "pub_date": "2026-12-09T20:08:33.186Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.19.0/DarkNex_2.19.0_android.apk"
+  "version": "2.19.1",
+  "notes": "🐛 Arreglado: en Ayudante, la foto del Ayudante y la imagen de fondo de la bienvenida no se guardaban al subirlas",
+  "pub_date": "2026-12-09T20:33:37.514Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.19.1/DarkNex_2.19.1_android.apk"
 }
