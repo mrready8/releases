@@ -1,57 +1,13 @@
-version: 0.2.0
+version: 0.2.1
 files:
-  - url: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.0/DarkStudio-Setup-0.2.0.exe
-    sha512: MDkhOlaT9NpMNpUPqIcEtJX1XAicm9PtNyktp5PgJHEqf4y9GGArFZNYI4XMxrXkx9c1hhmZkNiTjxPTd0ku2Q==
-    size: 142925300
-path: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.0/DarkStudio-Setup-0.2.0.exe
-sha512: MDkhOlaT9NpMNpUPqIcEtJX1XAicm9PtNyktp5PgJHEqf4y9GGArFZNYI4XMxrXkx9c1hhmZkNiTjxPTd0ku2Q==
-releaseDate: '2026-12-10T01:25:03.447Z'
+  - url: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.1/DarkStudio-Setup-0.2.1.exe
+    sha512: W3p1vKEhJ1MfpuJebflTvi39AVEbuyG91Tay60LtrEjpLDanSt3pGRVNPQQGwFzQeycbhpWunN4iutVxPkzQbA==
+    size: 142925938
+path: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.1/DarkStudio-Setup-0.2.1.exe
+sha512: W3p1vKEhJ1MfpuJebflTvi39AVEbuyG91Tay60LtrEjpLDanSt3pGRVNPQQGwFzQeycbhpWunN4iutVxPkzQbA==
+releaseDate: '2026-12-10T03:50:21.699Z'
 releaseNotes: |
-  - Editor nuevo: video grande al centro, herramientas a la izquierda (Lo que dijiste, Texto, Efectos, Capas, Audio, Estilo), sus opciones a la derecha y la línea de tiempo a todo lo ancho.
-  - Ajustes ordenados por secciones con un menú a la izquierda.
-  - Nyssa habla: le hablas con el micrófono y responde en voz alta (Kokoro, en tu PC).
-  - Nyssa recuerda lo que le cuentas y conoce tus streams: busca lo que dijiste o lo que escribió el chat.
-  - Internet opcional para Nyssa (apagado por defecto).
-  - Publicación: conecta YouTube y TikTok, cola con calendario, subida al aprobar o automática, y aviso en DarkNex.
-  - Montajes: fotos, videos y música al ritmo, con intros, finales, textos y portada con el color del tema.
-  - Automatizaciones: clips de cada stream, short diario y resumen semanal, con historial.
-  - Editor de video: cortas borrando frases de la transcripción, quitas silencios y muletillas, música que baja cuando hablas, limpieza de voz, textos, subtítulos y proyecto para DaVinci Resolve.
-  - Modelos avanzados opcionales: buscar en fotos (CLIP), reconocer sonidos en los streams (CLAP), crear canciones (ACE-Step 1.5) y portadas con IA (Qwen-Image).
-  - Nyssa arma montajes, ediciones, canciones e imágenes y prepara publicaciones desde el chat.
-  - Pitido de groserías en clips y en el editor: automático, a mano palabra por palabra, o solo silencio; en los subtítulos salen tapadas.
-  - Gancho: los clips verticales arrancan con la frase más fuerte y después empiezan desde el principio.
-  - Editor con capas: tu cámara o reacción encima del video (rectángulo o círculo, con borde, quitar fondo verde y su propio sonido), logo en todo el video, imágenes y stickers; se mueven arrastrando en una mini pantalla y pasan al proyecto de DaVinci.
-  - Clips con efectos automáticos: temblor y destello en explosiones y balaceras, acercamiento en los gritos, «JAJAJA» y «¡GG!» que saltan.
-  - REPLAY: el mejor segundo se repite en cámara lenta al final del clip.
-  - El chat del stream dentro del clip, con los nombres de color.
-  - Filtros de color con vista previa de tu propio video, y volumen para redes (-14 LUFS).
-  - Editor: zoom animado hacia el punto que elijas, capas que entran deslizando, color y volumen final.
-  - Limpieza de voz con IA (RNNoise) en clips y en el editor.
-  - Quitar el fondo de una imagen con IA para stickers y recortes.
-  - Buscar escenas por lo que se ve («cuando choqué el carro rojo») en la Biblioteca y con Nyssa.
-  - Doblaje al inglés de un clip con tu voz propia o una voz en inglés, con subtítulos en inglés.
-  - Línea de tiempo de verdad en el editor: pistas de video, capas, textos, efectos, zoom y música; arrastrar, recortar con los bordes, dividir, borrar y atajos de teclado.
-  - 9 transiciones entre cortes (zoom con desenfoque, barrido, glitch, destellos, negro, giro, zoom alterno) elegibles en cada corte.
-  - Velocidad por tramos (×0,25 a ×4) y estabilizar videos movidos.
-  - 12 efectos para la línea de tiempo (glitch, VHS, RGB, neón, impacto, sacudida, pixelado y más).
-  - Subtítulos animados: Caja, Rebote, Neón, Karaoke y Minimal, además del Clásico.
-  - Vertical inteligente: el recorte 9:16 sigue la acción.
-  - Plantillas de estilo (DarkPrince Shorts, Gamer neón, Cine, Karaoke y las tuyas) para clips y ediciones.
-  - Modo juego: mientras DarkStream graba, lo pesado espera; todo corre con prioridad baja.
-  - Sonidos propios en transiciones, efectos, gancho y replay (whoosh, golpe, glitch, pop, rebobinar…).
-  - Tapar zonas (desenfoque, pixelado o negro) que pueden seguir lo que se mueve.
-  - Títulos animados: máquina de escribir, rebote, deslizar, brillo neón, rótulo y conteo 3-2-1.
-  - Efectos al ritmo de la música y pantalla dividida para verticales (juego + acercamiento).
-  - Versiones automáticas de cada edición y vista rápida de 6 segundos con todo aplicado.
-  - Voz propia para Nyssa: con tu voz grabada o una muestra (por ejemplo, la voz separada de Suno), en el procesador y con modo stream.
-  - Voz en off: escribes el texto y se lee con tu voz o con la de Nyssa (eliges cada vez); tu audio baja mientras suena.
-  - Cámara lenta fluida (se inventan los cuadros intermedios), mejorar imagen (menos ruido, más nitidez) y exportar en 2K o 4K.
-  - Capas pegadas a algo que se mueve: un texto o sticker sigue al jugador o al carro.
-  - Nyssa edita por ti la edición abierta: «pon un zoom aquí», «glitch en todos los cortes», «subtítulos karaoke», «quita la música».
-  - Objeto con un clic (Segment Anything): lo dejas a color con el resto en blanco y negro, con el fondo borroso u oscuro, o con brillo alrededor; sigue al objeto.
-  - Quitar la música con derechos (Demucs): por video, sin música o con la música muy baja.
-  - Efectos de sonido escritos con IA (AudioLDM 2): «explosión lejana», «puerta que se cierra»…
-  - Congelar y presentar: la imagen se detiene con un destello y entra un rótulo con el nombre.
-  - Rampas suaves de velocidad y estela de movimiento al acelerar.
-  - Buscar tus kills en cualquier juego (lee el registro de muertes buscando tu nombre): suman puntos a los momentos y los clips llevan «KILL ×2».
-  - Fotos en 3D en los montajes (Depth Anything) y mejorar videos viejos con IA (Real-ESRGAN).
+  - Arreglo: «Reconocer sonidos» se instalaba sin el modelo; ahora baja completo (si te sale «Instalar» de nuevo, instálalo otra vez).
+  - Arreglo: «Quitar la música con derechos» fallaba al terminar de instalar.
+  - Arreglo: «Crear canciones» no bajaba un archivo que necesita.
+  - DarkStudio revisa que cada modelo esté completo antes de decir que está instalado.
