@@ -1,6 +1,6 @@
 {
-  "version": "2.20.0",
-  "notes": "📜 Documentos legales: Términos, Privacidad, Normas de la Comunidad, Normas para propietarios, Moderación y Derechos de autor, en español e inglés (darknex.finzaur.com/legal)\n🎂 Al crear cuenta se pide la fecha de nacimiento (no se muestra a nadie) y aceptar los términos. Si ya tienes cuenta, te lo pide una vez al entrar\n🔞 Canales +18: los dueños pueden marcar un canal para mayores de edad (Editar canal). Solo lo ven cuentas de 18 años o más y la primera vez sale un aviso\n⚖️ Si tu cuenta está suspendida, ahora puedes apelar desde la pantalla de inicio de sesión\n🚩 Nuevos motivos de reporte: Seguridad de menores (se revisa primero) y Derechos de autor",
-  "pub_date": "2026-12-09T22:23:59.231Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.20.0/DarkNex_2.20.0_android.apk"
+  "version": "2.21.0",
+  "notes": "🔑 Entrar con Google: crea tu cuenta o entra con un toque con \"Continuar con Google\" (web, PC y Android)\n🔗 Si ya tienes cuenta con el mismo correo, se conecta sola. También puedes conectar o desconectar Google en Ajustes → Cuenta y seguridad\n🔒 Las cuentas creadas con Google pueden crearse una contraseña cuando quieran",
+  "pub_date": "2026-12-10T04:31:34.008Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.21.0/DarkNex_2.21.0_android.apk"
 }
