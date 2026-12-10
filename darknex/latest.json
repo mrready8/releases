@@ -1,15 +1,15 @@
 {
-  "version": "2.23.0",
-  "notes": "🖥️ Nuevo menú para compartir en la llamada: pantalla completa, una ventana o juego, una pestaña (web) o una cámara virtual o capturadora (DarkStream, OBS, consola)\n🔁 Cambia lo que compartes sin cortar: los demás siguen viéndote mientras cambias de ventana, de pantalla o de fuente\n🎚️ Elige el sonido que mandas con la cámara virtual o la capturadora, y la calidad, desde el mismo menú\n🙈 En la app de PC ya no sale la barra blanca de \"… está compartiendo tu pantalla\"",
-  "pub_date": "2026-12-10T12:12:49.343Z",
+  "version": "2.24.0",
+  "notes": "🔗 Los links de invitación abren la app directamente (PC y Android), sin volver a iniciar sesión en la web\n🪪 Nueva página de invitación: muestra el servidor sin iniciar sesión y te deja elegir app o navegador (y lo recuerda)\n💬 Los links de invitación que te pasan en un chat se abren ahí mismo\n📋 Botón Copiar junto al link personalizado del servidor y en la ventana de invitar\n🎥 DarkStream puede transmitir a un canal de voz con video y audio juntos (Ajustes → Cuenta → Apps conectadas)",
+  "pub_date": "2026-12-10T18:04:32.179Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHphTmxEQW5YVUZEVmVCYnhvWWRYQWMzVUh5T0ZZcXk4SkY2M0RWSzNwSERjNGVWVktXZVFhSDVjUnBVSkZTT0RJZTh4Y2gxMDdVN0JyQk9IaHRURXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA0NTQ0CWZpbGU6RGFya05leF8yLjIzLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMjMuMApZK3JlK2EwQktKdUdvVUdGZkF3YldoL0xuQlM0ZzB2K0xFQ3hiNTVqR09NU1FyQ3RJYWFqYnMyWHhUcmdtUjR5MnNCcmNVejVWUG8vTEcrYWdvKzFDUT09Cg==",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.23.0/DarkNex_2.23.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDNwS0tBQ1k3UjI4NmtFczBYbXc5KzQ3aWdjaU5pRzRjM0ZDeWI3OFE3UXU4VXNTZkx6T1NDVHFYSTh2azN0QSt5bklXOVNTY2IraHIzSTBtUlNGbWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTI1NjE0CWZpbGU6RGFya05leF8yLjI0LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMjQuMAp3N1lBcW5zWlJLdjBDM0RRYS9wbDExcTF1TlpkNzM2UHZTZ2YxUWRjVTREZFlIRVdicy9BdFM4d2tJTjV4ZmFQMjFySEkxVUhST1locFB2aDRnL2FDZz09Cg==",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.24.0/DarkNex_2.24.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHphTmxEQW5YVUZEVmVCYnhvWWRYQWMzVUh5T0ZZcXk4SkY2M0RWSzNwSERjNGVWVktXZVFhSDVjUnBVSkZTT0RJZTh4Y2gxMDdVN0JyQk9IaHRURXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA0NTQ0CWZpbGU6RGFya05leF8yLjIzLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMjMuMApZK3JlK2EwQktKdUdvVUdGZkF3YldoL0xuQlM0ZzB2K0xFQ3hiNTVqR09NU1FyQ3RJYWFqYnMyWHhUcmdtUjR5MnNCcmNVejVWUG8vTEcrYWdvKzFDUT09Cg==",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.23.0/DarkNex_2.23.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDNwS0tBQ1k3UjI4NmtFczBYbXc5KzQ3aWdjaU5pRzRjM0ZDeWI3OFE3UXU4VXNTZkx6T1NDVHFYSTh2azN0QSt5bklXOVNTY2IraHIzSTBtUlNGbWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTI1NjE0CWZpbGU6RGFya05leF8yLjI0LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMjQuMAp3N1lBcW5zWlJLdjBDM0RRYS9wbDExcTF1TlpkNzM2UHZTZ2YxUWRjVTREZFlIRVdicy9BdFM4d2tJTjV4ZmFQMjFySEkxVUhST1locFB2aDRnL2FDZz09Cg==",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.24.0/DarkNex_2.24.0_x64-setup.exe"
     }
   }
 }
