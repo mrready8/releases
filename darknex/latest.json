@@ -1,15 +1,15 @@
 {
-  "version": "2.21.0",
-  "notes": "🔑 Entrar con Google: crea tu cuenta o entra con un toque con \"Continuar con Google\" (web, PC y Android)\n🔗 Si ya tienes cuenta con el mismo correo, se conecta sola. También puedes conectar o desconectar Google en Ajustes → Cuenta y seguridad\n🔒 Las cuentas creadas con Google pueden crearse una contraseña cuando quieran",
-  "pub_date": "2026-12-10T04:31:34.008Z",
+  "version": "2.21.1",
+  "notes": "🛠️ Los administradores pueden corregir el texto de los mensajes de webhooks y bots (por ejemplo, paneles de reglas importados de Discord)",
+  "pub_date": "2026-12-10T05:10:25.430Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHlXMEhVaEU0ZnZKbVdRTFJwUXFKNFRJSkdHeFBrMVpHYUZrZXdNaVRLZmdhU1RYTi9Cdk5tc3ZqdE1ZRUFiN01Ta3JPMTRBZTIxUWY2SDJ6dU1yWWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODc2OTE4CWZpbGU6RGFya05leF8yLjIxLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMjEuMApjS2lqMTlFVzFwUDF3WDFHRFdSZHJLZGR2NE8zWVJUTjY4aHQvb29iOW5hMXpnbjh5bGV0K3cvcnNnbEVCOUVoRSt2Vlo5V0NmTm45ZUpmQzlzK25DQT09Cg==",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.21.0/DarkNex_2.21.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDRkZ3hYdWxydzhOK25yOXR1dzJmNjdkU0EzTnU3YUlSOW5vOVIzcGlkRlprYW1rajJ0TktRcnlGQ2V6Q0pGVVQyNVM2S284WXJZMW96bE1HRXEwY0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODc5MzE0CWZpbGU6RGFya05leF8yLjIxLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMjEuMQpsYm9zVTJRazhHamVYZVdCV09hdWNOOWJxVENraFhPOXF4NEVKYkQvdEhtcGk3c0YzNEs1MXBqOHd1TjY0anpwMDI2Y2ovMHVMMVlqTmduVktQOHVBZz09Cg==",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.21.1/DarkNex_2.21.1_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHlXMEhVaEU0ZnZKbVdRTFJwUXFKNFRJSkdHeFBrMVpHYUZrZXdNaVRLZmdhU1RYTi9Cdk5tc3ZqdE1ZRUFiN01Ta3JPMTRBZTIxUWY2SDJ6dU1yWWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODc2OTE4CWZpbGU6RGFya05leF8yLjIxLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMjEuMApjS2lqMTlFVzFwUDF3WDFHRFdSZHJLZGR2NE8zWVJUTjY4aHQvb29iOW5hMXpnbjh5bGV0K3cvcnNnbEVCOUVoRSt2Vlo5V0NmTm45ZUpmQzlzK25DQT09Cg==",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.21.0/DarkNex_2.21.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDRkZ3hYdWxydzhOK25yOXR1dzJmNjdkU0EzTnU3YUlSOW5vOVIzcGlkRlprYW1rajJ0TktRcnlGQ2V6Q0pGVVQyNVM2S284WXJZMW96bE1HRXEwY0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODc5MzE0CWZpbGU6RGFya05leF8yLjIxLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMjEuMQpsYm9zVTJRazhHamVYZVdCV09hdWNOOWJxVENraFhPOXF4NEVKYkQvdEhtcGk3c0YzNEs1MXBqOHd1TjY0anpwMDI2Y2ovMHVMMVlqTmduVktQOHVBZz09Cg==",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.21.1/DarkNex_2.21.1_x64-setup.exe"
     }
   }
 }
