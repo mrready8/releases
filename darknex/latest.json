@@ -1,15 +1,15 @@
 {
-  "version": "2.21.2",
-  "notes": "⬇️ En Ajustes → Acerca de, el botón de descargas ahora abre la página oficial de DarkNex\n🔗 Links directos que siempre bajan la última versión: darknex.finzaur.com/descargar/windows y /descargar/android",
-  "pub_date": "2026-12-10T05:36:41.935Z",
+  "version": "2.21.3",
+  "notes": "🔊 Arreglado: al compartir pantalla con el audio del sistema se escuchaba un pitido o chirrido en vez del sonido. Ahora el audio compartido llega limpio, en estéreo y sin el filtro de micrófono\n🔁 DarkNex ya no se captura a sí mismo al compartir el audio del sistema (evita ecos y bucles)",
+  "pub_date": "2026-12-10T06:22:00.074Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHlTV1duMStMM1M3dWMzZytRNDdCem9FS2dyWU4ya0FTS1BFaFN2dXVtTzBLYzY4eDN1MTZKbWVFT3ZnMDdEcWRWZG5uOUJCRVl1Z21FRE9HUVBrS1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODgwODgyCWZpbGU6RGFya05leF8yLjIxLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMjEuMgpSS2RCcGc1QXUyUXpaM3lwdlRaaXc5c0FIVzFYOFA4L1F4T3JUeUpBSUVCU3AyNU14ZmZoMHNyKzlQTmE0L0NkcTZ6bE96UUtpL01RVkFMSzZUMGJBZz09Cg==",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.21.2/DarkNex_2.21.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaC80QzBBMjhLSEwrUkVqR05aeVVGOXVIZkZKOTdhOXlYN0IwRVFIZDNPdzRqbDJrT25DMm5XcmRrRmdrZUFlcEVMbTlNRnRzRGxML2U4MXI3RzE5SGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODgzNTI0CWZpbGU6RGFya05leF8yLjIxLjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMjEuMwpjMzlEcHNHWnBZQXRXUFNXbVlBMkRHWE5HUjlWcDJ5RjAvazBCSG9ML2xmREFMblRhQ3JvQk9OcmZMQkpiZU80bFUvKzBQc0RjTFZGd3l4bThCQWxBUT09Cg==",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.21.3/DarkNex_2.21.3_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHlTV1duMStMM1M3dWMzZytRNDdCem9FS2dyWU4ya0FTS1BFaFN2dXVtTzBLYzY4eDN1MTZKbWVFT3ZnMDdEcWRWZG5uOUJCRVl1Z21FRE9HUVBrS1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODgwODgyCWZpbGU6RGFya05leF8yLjIxLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMjEuMgpSS2RCcGc1QXUyUXpaM3lwdlRaaXc5c0FIVzFYOFA4L1F4T3JUeUpBSUVCU3AyNU14ZmZoMHNyKzlQTmE0L0NkcTZ6bE96UUtpL01RVkFMSzZUMGJBZz09Cg==",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.21.2/DarkNex_2.21.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaC80QzBBMjhLSEwrUkVqR05aeVVGOXVIZkZKOTdhOXlYN0IwRVFIZDNPdzRqbDJrT25DMm5XcmRrRmdrZUFlcEVMbTlNRnRzRGxML2U4MXI3RzE5SGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODgzNTI0CWZpbGU6RGFya05leF8yLjIxLjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMjEuMwpjMzlEcHNHWnBZQXRXUFNXbVlBMkRHWE5HUjlWcDJ5RjAvazBCSG9ML2xmREFMblRhQ3JvQk9OcmZMQkpiZU80bFUvKzBQc0RjTFZGd3l4bThCQWxBUT09Cg==",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.21.3/DarkNex_2.21.3_x64-setup.exe"
     }
   }
 }
