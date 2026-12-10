@@ -1,11 +1,13 @@
-version: 0.2.2
+version: 0.2.3
 files:
-  - url: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.2/DarkStudio-Setup-0.2.2.exe
-    sha512: BjcEgc53hC1CUfllq82h7h59q9VsnjZ3/Ido8ujvy0Xt3RCAWZSQZwu3pM/LgW/sBPZ61+OwZhQs2xo7caJ7Fw==
-    size: 142929277
-path: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.2/DarkStudio-Setup-0.2.2.exe
-sha512: BjcEgc53hC1CUfllq82h7h59q9VsnjZ3/Ido8ujvy0Xt3RCAWZSQZwu3pM/LgW/sBPZ61+OwZhQs2xo7caJ7Fw==
-releaseDate: '2026-12-10T04:19:30.919Z'
+  - url: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.3/DarkStudio-Setup-0.2.3.exe
+    sha512: 5EPFibbrGRCNCe/7bOK7Jo26S7W+vjs+fCM5Rcpy0GXkHzXsbPP34/d2r78gKABEoRVixefc0uinFe9FUnReZQ==
+    size: 142930490
+path: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.3/DarkStudio-Setup-0.2.3.exe
+sha512: 5EPFibbrGRCNCe/7bOK7Jo26S7W+vjs+fCM5Rcpy0GXkHzXsbPP34/d2r78gKABEoRVixefc0uinFe9FUnReZQ==
+releaseDate: '2026-12-10T04:29:15.291Z'
 releaseNotes: |
-  - Nyssa puede tener rostro: eliges su imagen en Ajustes → IA y Nyssa y reemplaza a la esfera. Se recorta sola del fondo y queda nítida sobre el panel; respira, brilla y parpadea.
-  - «Rostro de Nyssa que habla» (LivePortrait): fabrica una sola vez sus gestos (bocas, parpadeos, giros de cabeza, sonrisa y mirada pensativa). Después habla siguiendo su voz y te mira con el mouse, sin usar la tarjeta de video.
+  - Arreglo: los trabajos que terminaban a veces se quedaban mostrando 99 %.
+  - Arreglo: un error largo tapaba el botón «Instalar» en Modelos avanzados.
+  - Las descargas de modelos grandes reintentan solas si se corta internet y siguen desde donde iban.
+  - «Quitar la música con derechos» guarda sus pesos en su carpeta (antes decía 0 MB); si te aparece «Instalar», instálalo de nuevo.
