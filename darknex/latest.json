@@ -1,15 +1,15 @@
 {
-  "version": "2.21.4",
-  "notes": "📷 Cámara: si no arranca con la calidad elegida, lo reintenta sola con la calidad de la cámara\n💬 Si la cámara está ocupada por otro programa (OBS, Zoom, Teams…), ahora te dice cuál puede ser el problema",
-  "pub_date": "2026-12-10T06:31:42.000Z",
+  "version": "2.22.0",
+  "notes": "🖱️ Clic derecho en todo, como en Discord:\n• Canales: marcar como leído, silenciar, notificaciones, invitar, copiar link, editar, duplicar, crear y borrar\n• Categorías: contraer, crear canales, renombrar, mover y borrar\n• Personas (lista de miembros, chat, voz, amigos y mensajes directos): perfil, mencionar, mensaje, volumen, amistad, apodo, roles, silenciar, expulsar, banear, mover y desconectar de voz\n• Mensajes: reaccionar, responder, hilo, reenviar, editar, fijar, guardar, copiar y borrar\n• Servidores (arriba y en la barra izquierda): marcar todo como leído, invitar, ajustes, silenciar, crear canales y salir",
+  "pub_date": "2026-12-10T06:39:52.583Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaC92c1JsZEpZS3Y0L3VoT0Qvb3JGVnlFM1hrMWdzSy9ZNkNtUG4rc3BJKzdoRHF4WWtqWTlFSzZiVlpqYjRtaUVZNVk2ZHVyRjBlZG9zNkcralRMeFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODg0MDg2CWZpbGU6RGFya05leF8yLjIxLjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMjEuNAovbE1HZVZjYkIzYlplRDRLR1lIN0x0NTB3MHFLc0xjNThWK3J5Ky9EQjRlaWkxcW5rSElzVSs0Tnl1MjVuMmZPUlhsQ3VaeWRadmNUcEQ1dGxNaGxEUT09Cg==",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.21.4/DarkNex_2.21.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDVsVmRsT08xWlNpK2k4NW53QUtKVHlmSUZEMXEzUzh3OU45cGU5aDZCRDlBWmRQaWpEOWFpdUw4VXVnMUdIVmF5SHc5U0duRS9lV2YwODBnRUs3K2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODg0NjA2CWZpbGU6RGFya05leF8yLjIyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMjIuMAo5dlk1QmNjTWl3K2NieUYrWlZPbTZtVlMwYjZSUytZMktsaVYzVzNnODF5VWgwUm5yVHV3RFJWV1RZVTZjM3lTYXg3dkJIWmNCY2Q2Vk42bHpxZjVDUT09Cg==",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.22.0/DarkNex_2.22.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaC92c1JsZEpZS3Y0L3VoT0Qvb3JGVnlFM1hrMWdzSy9ZNkNtUG4rc3BJKzdoRHF4WWtqWTlFSzZiVlpqYjRtaUVZNVk2ZHVyRjBlZG9zNkcralRMeFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODg0MDg2CWZpbGU6RGFya05leF8yLjIxLjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMjEuNAovbE1HZVZjYkIzYlplRDRLR1lIN0x0NTB3MHFLc0xjNThWK3J5Ky9EQjRlaWkxcW5rSElzVSs0Tnl1MjVuMmZPUlhsQ3VaeWRadmNUcEQ1dGxNaGxEUT09Cg==",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.21.4/DarkNex_2.21.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDVsVmRsT08xWlNpK2k4NW53QUtKVHlmSUZEMXEzUzh3OU45cGU5aDZCRDlBWmRQaWpEOWFpdUw4VXVnMUdIVmF5SHc5U0duRS9lV2YwODBnRUs3K2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODg0NjA2CWZpbGU6RGFya05leF8yLjIyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMjIuMAo5dlk1QmNjTWl3K2NieUYrWlZPbTZtVlMwYjZSUytZMktsaVYzVzNnODF5VWgwUm5yVHV3RFJWV1RZVTZjM3lTYXg3dkJIWmNCY2Q2Vk42bHpxZjVDUT09Cg==",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.22.0/DarkNex_2.22.0_x64-setup.exe"
     }
   }
 }
