@@ -1,15 +1,15 @@
 {
-  "version": "2.22.0",
-  "notes": "🖱️ Clic derecho en todo, como en Discord:\n• Canales: marcar como leído, silenciar, notificaciones, invitar, copiar link, editar, duplicar, crear y borrar\n• Categorías: contraer, crear canales, renombrar, mover y borrar\n• Personas (lista de miembros, chat, voz, amigos y mensajes directos): perfil, mencionar, mensaje, volumen, amistad, apodo, roles, silenciar, expulsar, banear, mover y desconectar de voz\n• Mensajes: reaccionar, responder, hilo, reenviar, editar, fijar, guardar, copiar y borrar\n• Servidores (arriba y en la barra izquierda): marcar todo como leído, invitar, ajustes, silenciar, crear canales y salir",
-  "pub_date": "2026-12-10T06:39:52.583Z",
+  "version": "2.23.0",
+  "notes": "🖥️ Nuevo menú para compartir en la llamada: pantalla completa, una ventana o juego, una pestaña (web) o una cámara virtual o capturadora (DarkStream, OBS, consola)\n🔁 Cambia lo que compartes sin cortar: los demás siguen viéndote mientras cambias de ventana, de pantalla o de fuente\n🎚️ Elige el sonido que mandas con la cámara virtual o la capturadora, y la calidad, desde el mismo menú\n🙈 En la app de PC ya no sale la barra blanca de \"… está compartiendo tu pantalla\"",
+  "pub_date": "2026-12-10T12:12:49.343Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDVsVmRsT08xWlNpK2k4NW53QUtKVHlmSUZEMXEzUzh3OU45cGU5aDZCRDlBWmRQaWpEOWFpdUw4VXVnMUdIVmF5SHc5U0duRS9lV2YwODBnRUs3K2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODg0NjA2CWZpbGU6RGFya05leF8yLjIyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMjIuMAo5dlk1QmNjTWl3K2NieUYrWlZPbTZtVlMwYjZSUytZMktsaVYzVzNnODF5VWgwUm5yVHV3RFJWV1RZVTZjM3lTYXg3dkJIWmNCY2Q2Vk42bHpxZjVDUT09Cg==",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.22.0/DarkNex_2.22.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHphTmxEQW5YVUZEVmVCYnhvWWRYQWMzVUh5T0ZZcXk4SkY2M0RWSzNwSERjNGVWVktXZVFhSDVjUnBVSkZTT0RJZTh4Y2gxMDdVN0JyQk9IaHRURXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA0NTQ0CWZpbGU6RGFya05leF8yLjIzLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMjMuMApZK3JlK2EwQktKdUdvVUdGZkF3YldoL0xuQlM0ZzB2K0xFQ3hiNTVqR09NU1FyQ3RJYWFqYnMyWHhUcmdtUjR5MnNCcmNVejVWUG8vTEcrYWdvKzFDUT09Cg==",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.23.0/DarkNex_2.23.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDVsVmRsT08xWlNpK2k4NW53QUtKVHlmSUZEMXEzUzh3OU45cGU5aDZCRDlBWmRQaWpEOWFpdUw4VXVnMUdIVmF5SHc5U0duRS9lV2YwODBnRUs3K2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODg0NjA2CWZpbGU6RGFya05leF8yLjIyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMjIuMAo5dlk1QmNjTWl3K2NieUYrWlZPbTZtVlMwYjZSUytZMktsaVYzVzNnODF5VWgwUm5yVHV3RFJWV1RZVTZjM3lTYXg3dkJIWmNCY2Q2Vk42bHpxZjVDUT09Cg==",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.22.0/DarkNex_2.22.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaHphTmxEQW5YVUZEVmVCYnhvWWRYQWMzVUh5T0ZZcXk4SkY2M0RWSzNwSERjNGVWVktXZVFhSDVjUnBVSkZTT0RJZTh4Y2gxMDdVN0JyQk9IaHRURXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA0NTQ0CWZpbGU6RGFya05leF8yLjIzLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMjMuMApZK3JlK2EwQktKdUdvVUdGZkF3YldoL0xuQlM0ZzB2K0xFQ3hiNTVqR09NU1FyQ3RJYWFqYnMyWHhUcmdtUjR5MnNCcmNVejVWUG8vTEcrYWdvKzFDUT09Cg==",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.23.0/DarkNex_2.23.0_x64-setup.exe"
     }
   }
 }
