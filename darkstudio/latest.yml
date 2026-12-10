@@ -1,13 +1,11 @@
-version: 0.2.1
+version: 0.2.2
 files:
-  - url: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.1/DarkStudio-Setup-0.2.1.exe
-    sha512: W3p1vKEhJ1MfpuJebflTvi39AVEbuyG91Tay60LtrEjpLDanSt3pGRVNPQQGwFzQeycbhpWunN4iutVxPkzQbA==
-    size: 142925938
-path: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.1/DarkStudio-Setup-0.2.1.exe
-sha512: W3p1vKEhJ1MfpuJebflTvi39AVEbuyG91Tay60LtrEjpLDanSt3pGRVNPQQGwFzQeycbhpWunN4iutVxPkzQbA==
-releaseDate: '2026-12-10T03:50:21.699Z'
+  - url: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.2/DarkStudio-Setup-0.2.2.exe
+    sha512: BjcEgc53hC1CUfllq82h7h59q9VsnjZ3/Ido8ujvy0Xt3RCAWZSQZwu3pM/LgW/sBPZ61+OwZhQs2xo7caJ7Fw==
+    size: 142929277
+path: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.2/DarkStudio-Setup-0.2.2.exe
+sha512: BjcEgc53hC1CUfllq82h7h59q9VsnjZ3/Ido8ujvy0Xt3RCAWZSQZwu3pM/LgW/sBPZ61+OwZhQs2xo7caJ7Fw==
+releaseDate: '2026-12-10T04:19:30.919Z'
 releaseNotes: |
-  - Arreglo: «Reconocer sonidos» se instalaba sin el modelo; ahora baja completo (si te sale «Instalar» de nuevo, instálalo otra vez).
-  - Arreglo: «Quitar la música con derechos» fallaba al terminar de instalar.
-  - Arreglo: «Crear canciones» no bajaba un archivo que necesita.
-  - DarkStudio revisa que cada modelo esté completo antes de decir que está instalado.
+  - Nyssa puede tener rostro: eliges su imagen en Ajustes → IA y Nyssa y reemplaza a la esfera. Se recorta sola del fondo y queda nítida sobre el panel; respira, brilla y parpadea.
+  - «Rostro de Nyssa que habla» (LivePortrait): fabrica una sola vez sus gestos (bocas, parpadeos, giros de cabeza, sonrisa y mirada pensativa). Después habla siguiendo su voz y te mira con el mouse, sin usar la tarjeta de video.
