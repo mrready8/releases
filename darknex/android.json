@@ -1,6 +1,6 @@
 {
-  "version": "2.21.2",
-  "notes": "⬇️ En Ajustes → Acerca de, el botón de descargas ahora abre la página oficial de DarkNex\n🔗 Links directos que siempre bajan la última versión: darknex.finzaur.com/descargar/windows y /descargar/android",
-  "pub_date": "2026-12-10T05:36:41.935Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.21.2/DarkNex_2.21.2_android.apk"
+  "version": "2.21.3",
+  "notes": "🔊 Arreglado: al compartir pantalla con el audio del sistema se escuchaba un pitido o chirrido en vez del sonido. Ahora el audio compartido llega limpio, en estéreo y sin el filtro de micrófono\n🔁 DarkNex ya no se captura a sí mismo al compartir el audio del sistema (evita ecos y bucles)",
+  "pub_date": "2026-12-10T06:22:00.074Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.21.3/DarkNex_2.21.3_android.apk"
 }
