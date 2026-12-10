@@ -1,6 +1,6 @@
 {
-  "version": "2.21.3",
-  "notes": "🔊 Arreglado: al compartir pantalla con el audio del sistema se escuchaba un pitido o chirrido en vez del sonido. Ahora el audio compartido llega limpio, en estéreo y sin el filtro de micrófono\n🔁 DarkNex ya no se captura a sí mismo al compartir el audio del sistema (evita ecos y bucles)",
-  "pub_date": "2026-12-10T06:22:00.074Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.21.3/DarkNex_2.21.3_android.apk"
+  "version": "2.21.4",
+  "notes": "📷 Cámara: si no arranca con la calidad elegida, lo reintenta sola con la calidad de la cámara\n💬 Si la cámara está ocupada por otro programa (OBS, Zoom, Teams…), ahora te dice cuál puede ser el problema",
+  "pub_date": "2026-12-10T06:31:42.000Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.21.4/DarkNex_2.21.4_android.apk"
 }
