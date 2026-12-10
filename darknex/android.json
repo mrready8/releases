@@ -1,6 +1,6 @@
 {
-  "version": "2.22.0",
-  "notes": "🖱️ Clic derecho en todo, como en Discord:\n• Canales: marcar como leído, silenciar, notificaciones, invitar, copiar link, editar, duplicar, crear y borrar\n• Categorías: contraer, crear canales, renombrar, mover y borrar\n• Personas (lista de miembros, chat, voz, amigos y mensajes directos): perfil, mencionar, mensaje, volumen, amistad, apodo, roles, silenciar, expulsar, banear, mover y desconectar de voz\n• Mensajes: reaccionar, responder, hilo, reenviar, editar, fijar, guardar, copiar y borrar\n• Servidores (arriba y en la barra izquierda): marcar todo como leído, invitar, ajustes, silenciar, crear canales y salir",
-  "pub_date": "2026-12-10T06:39:52.583Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.22.0/DarkNex_2.22.0_android.apk"
+  "version": "2.23.0",
+  "notes": "🖥️ Nuevo menú para compartir en la llamada: pantalla completa, una ventana o juego, una pestaña (web) o una cámara virtual o capturadora (DarkStream, OBS, consola)\n🔁 Cambia lo que compartes sin cortar: los demás siguen viéndote mientras cambias de ventana, de pantalla o de fuente\n🎚️ Elige el sonido que mandas con la cámara virtual o la capturadora, y la calidad, desde el mismo menú\n🙈 En la app de PC ya no sale la barra blanca de \"… está compartiendo tu pantalla\"",
+  "pub_date": "2026-12-10T12:12:49.343Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.23.0/DarkNex_2.23.0_android.apk"
 }
