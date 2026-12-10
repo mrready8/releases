@@ -1,6 +1,6 @@
 {
-  "version": "2.21.1",
-  "notes": "🛠️ Los administradores pueden corregir el texto de los mensajes de webhooks y bots (por ejemplo, paneles de reglas importados de Discord)",
-  "pub_date": "2026-12-10T05:10:25.430Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.21.1/DarkNex_2.21.1_android.apk"
+  "version": "2.21.2",
+  "notes": "⬇️ En Ajustes → Acerca de, el botón de descargas ahora abre la página oficial de DarkNex\n🔗 Links directos que siempre bajan la última versión: darknex.finzaur.com/descargar/windows y /descargar/android",
+  "pub_date": "2026-12-10T05:36:41.935Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.21.2/DarkNex_2.21.2_android.apk"
 }
