@@ -1,10 +1,13 @@
-version: 0.2.4
+version: 0.2.5
 files:
-  - url: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.4/DarkStudio-Setup-0.2.4.exe
-    sha512: q3KjugkvIWUltfQvwrLyfIptFzqtnB/kZOliyREAY0SNVT8no1hVyA7bCm3gLCHXP+//Iqr6jN2rLlonT4jhiw==
-    size: 142931784
-path: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.4/DarkStudio-Setup-0.2.4.exe
-sha512: q3KjugkvIWUltfQvwrLyfIptFzqtnB/kZOliyREAY0SNVT8no1hVyA7bCm3gLCHXP+//Iqr6jN2rLlonT4jhiw==
-releaseDate: '2026-12-10T04:52:33.887Z'
+  - url: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.5/DarkStudio-Setup-0.2.5.exe
+    sha512: fdCgfIw+BFGy2ZgTM0LRjZUqwCq1xj9EifV6CFuWw9wloy69BzxYZ8qIILFK2lh+0wcYfy1plCChPsXjZ3Dt/A==
+    size: 142938247
+path: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.5/DarkStudio-Setup-0.2.5.exe
+sha512: fdCgfIw+BFGy2ZgTM0LRjZUqwCq1xj9EifV6CFuWw9wloy69BzxYZ8qIILFK2lh+0wcYfy1plCChPsXjZ3Dt/A==
+releaseDate: '2026-12-10T05:32:22.794Z'
 releaseNotes: |
-  - Nyssa mueve la cabeza de verdad: 35 posiciones con movimiento suave (acelera y frena), un recorrido natural en reposo, te mira de vez en cuando si mueves el mouse, asiente al hablar, mira hacia arriba al pensar y te presta atención al escucharte. Para estrenarlo, pulsa «Fabricar de nuevo» en Ajustes → IA y Nyssa.
+  - Cuando la IA falla, Nyssa te dice qué pasó y qué hacer (por ejemplo «Ollama no pudo cargar el modelo… reinicia Ollama») en vez de «HTTP Error 500».
+  - Botón «Probar» en Ajustes → IA y Nyssa: carga el modelo de verdad y te dice si responde.
+  - Nuevo «Conectar con Claude» (apagado por defecto): deja que la app de escritorio de Claude revise el estado de DarkStudio, lea sus registros y cambie ajustes cuando le pidas ayuda.
+  - DarkStudio guarda lo que dice su motor en registro-motor.log para poder revisar fallas.
