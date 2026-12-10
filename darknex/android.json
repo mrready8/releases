@@ -1,6 +1,6 @@
 {
-  "version": "2.21.4",
-  "notes": "📷 Cámara: si no arranca con la calidad elegida, lo reintenta sola con la calidad de la cámara\n💬 Si la cámara está ocupada por otro programa (OBS, Zoom, Teams…), ahora te dice cuál puede ser el problema",
-  "pub_date": "2026-12-10T06:31:42.000Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.21.4/DarkNex_2.21.4_android.apk"
+  "version": "2.22.0",
+  "notes": "🖱️ Clic derecho en todo, como en Discord:\n• Canales: marcar como leído, silenciar, notificaciones, invitar, copiar link, editar, duplicar, crear y borrar\n• Categorías: contraer, crear canales, renombrar, mover y borrar\n• Personas (lista de miembros, chat, voz, amigos y mensajes directos): perfil, mencionar, mensaje, volumen, amistad, apodo, roles, silenciar, expulsar, banear, mover y desconectar de voz\n• Mensajes: reaccionar, responder, hilo, reenviar, editar, fijar, guardar, copiar y borrar\n• Servidores (arriba y en la barra izquierda): marcar todo como leído, invitar, ajustes, silenciar, crear canales y salir",
+  "pub_date": "2026-12-10T06:39:52.583Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.22.0/DarkNex_2.22.0_android.apk"
 }
