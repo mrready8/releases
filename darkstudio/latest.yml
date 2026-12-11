@@ -1,12 +1,10 @@
-version: 0.2.7
+version: 0.2.8
 files:
-  - url: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.7/DarkStudio-Setup-0.2.7.exe
-    sha512: UKBBicnZM+pnx2mJWLpE+o7r/JHt21EAEuFvjunxg5Sfjx8NFKjJFyNIgPkP684t7c1Kc6v5aZvJDcRGzp8nZQ==
-    size: 142944427
-path: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.7/DarkStudio-Setup-0.2.7.exe
-sha512: UKBBicnZM+pnx2mJWLpE+o7r/JHt21EAEuFvjunxg5Sfjx8NFKjJFyNIgPkP684t7c1Kc6v5aZvJDcRGzp8nZQ==
-releaseDate: '2026-12-11T00:55:23.551Z'
+  - url: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.8/DarkStudio-Setup-0.2.8.exe
+    sha512: 7tcKbKKQDf1mFaQb60mKFEsWel8YDTayvuDorxir6SSqtu/L5Co/yx4bO0OEpaJFu08A9rpWXn1ph0T3WysaZg==
+    size: 142945964
+path: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.8/DarkStudio-Setup-0.2.8.exe
+sha512: 7tcKbKKQDf1mFaQb60mKFEsWel8YDTayvuDorxir6SSqtu/L5Co/yx4bO0OEpaJFu08A9rpWXn1ph0T3WysaZg==
+releaseDate: '2026-12-11T01:29:02.276Z'
 releaseNotes: |
-  - Arreglo: crear imágenes con IA fallaba en silencio (un componente intentaba descargar algo de internet al cargar el modelo).
-  - Lo que Nyssa crea (imágenes, canciones, sonidos, voz en off) muestra una barra de avance en su panel, y al terminar avisa en el chat con el archivo para abrir su carpeta. Si falla, también lo dice.
-  - Nyssa dice la carpeta exacta donde queda cada creación (dentro de tu carpeta de exportación).
+  - Crear imágenes, música o sonidos con IA ya no se vuelve lentísimo si le hablas a Nyssa mientras tanto: durante esos trabajos Nyssa piensa con el procesador (responde un poco más lenta) y deja toda la tarjeta de video al trabajo. Al terminar, vuelve sola a la tarjeta.
