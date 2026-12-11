@@ -1,6 +1,6 @@
 {
-  "version": "2.24.0",
-  "notes": "🔗 Los links de invitación abren la app directamente (PC y Android), sin volver a iniciar sesión en la web\n🪪 Nueva página de invitación: muestra el servidor sin iniciar sesión y te deja elegir app o navegador (y lo recuerda)\n💬 Los links de invitación que te pasan en un chat se abren ahí mismo\n📋 Botón Copiar junto al link personalizado del servidor y en la ventana de invitar\n🎥 DarkStream puede transmitir a un canal de voz con video y audio juntos (Ajustes → Cuenta → Apps conectadas)",
-  "pub_date": "2026-12-10T18:04:32.179Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.24.0/DarkNex_2.24.0_android.apk"
+  "version": "2.25.0",
+  "notes": "🔊 Al compartir una ventana (un juego, por ejemplo) desde la app de PC ya se manda su sonido, como en Discord: solo el de ese programa, sin la llamada ni otros sonidos de tu PC\n💬 Aviso claro si el sonido de una ventana no se puede mandar (por ejemplo, desde el navegador)",
+  "pub_date": "2026-12-11T01:43:12.798Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.25.0/DarkNex_2.25.0_android.apk"
 }
