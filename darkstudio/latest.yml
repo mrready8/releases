@@ -1,12 +1,12 @@
-version: 0.2.6
+version: 0.2.7
 files:
-  - url: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.6/DarkStudio-Setup-0.2.6.exe
-    sha512: OuRSZaJL+XygI2yh1PBYQQpOeoiEen9xnvFc+/8nzVV0TxFfZl6vPa7BZRCdjpTY5qf0XTfub+dkb1xUKwOk+A==
-    size: 142939171
-path: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.6/DarkStudio-Setup-0.2.6.exe
-sha512: OuRSZaJL+XygI2yh1PBYQQpOeoiEen9xnvFc+/8nzVV0TxFfZl6vPa7BZRCdjpTY5qf0XTfub+dkb1xUKwOk+A==
-releaseDate: '2026-12-11T00:46:01.403Z'
+  - url: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.7/DarkStudio-Setup-0.2.7.exe
+    sha512: UKBBicnZM+pnx2mJWLpE+o7r/JHt21EAEuFvjunxg5Sfjx8NFKjJFyNIgPkP684t7c1Kc6v5aZvJDcRGzp8nZQ==
+    size: 142944427
+path: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.7/DarkStudio-Setup-0.2.7.exe
+sha512: UKBBicnZM+pnx2mJWLpE+o7r/JHt21EAEuFvjunxg5Sfjx8NFKjJFyNIgPkP684t7c1Kc6v5aZvJDcRGzp8nZQ==
+releaseDate: '2026-12-11T00:55:23.551Z'
 releaseNotes: |
-  - Las letras de Nyssa salen al mismo tiempo que su voz: cada frase aparece cuando empieza a decirla.
-  - Hablarle sin volver a tocar el botón: tocas 🎤, hablas y cuando haces una pausa te responde sola. Se ajusta en Ajustes → Voz → «Enviar al quedarte callado» (pausa corta, normal, larga o muy larga), o se apaga para volver al modo de dos toques.
-  - Arreglo: en Ajustes → Voz, al agregar una voz propia el texto de «Tipo de voz y velocidad» quedaba aplastado en una columna angosta. Ahora los controles bajan de línea cuando no caben, en todos los ajustes.
+  - Arreglo: crear imágenes con IA fallaba en silencio (un componente intentaba descargar algo de internet al cargar el modelo).
+  - Lo que Nyssa crea (imágenes, canciones, sonidos, voz en off) muestra una barra de avance en su panel, y al terminar avisa en el chat con el archivo para abrir su carpeta. Si falla, también lo dice.
+  - Nyssa dice la carpeta exacta donde queda cada creación (dentro de tu carpeta de exportación).
