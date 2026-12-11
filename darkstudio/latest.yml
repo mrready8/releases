@@ -1,13 +1,12 @@
-version: 0.2.5
+version: 0.2.6
 files:
-  - url: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.5/DarkStudio-Setup-0.2.5.exe
-    sha512: fdCgfIw+BFGy2ZgTM0LRjZUqwCq1xj9EifV6CFuWw9wloy69BzxYZ8qIILFK2lh+0wcYfy1plCChPsXjZ3Dt/A==
-    size: 142938247
-path: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.5/DarkStudio-Setup-0.2.5.exe
-sha512: fdCgfIw+BFGy2ZgTM0LRjZUqwCq1xj9EifV6CFuWw9wloy69BzxYZ8qIILFK2lh+0wcYfy1plCChPsXjZ3Dt/A==
-releaseDate: '2026-12-10T05:32:22.794Z'
+  - url: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.6/DarkStudio-Setup-0.2.6.exe
+    sha512: OuRSZaJL+XygI2yh1PBYQQpOeoiEen9xnvFc+/8nzVV0TxFfZl6vPa7BZRCdjpTY5qf0XTfub+dkb1xUKwOk+A==
+    size: 142939171
+path: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.6/DarkStudio-Setup-0.2.6.exe
+sha512: OuRSZaJL+XygI2yh1PBYQQpOeoiEen9xnvFc+/8nzVV0TxFfZl6vPa7BZRCdjpTY5qf0XTfub+dkb1xUKwOk+A==
+releaseDate: '2026-12-11T00:46:01.403Z'
 releaseNotes: |
-  - Cuando la IA falla, Nyssa te dice qué pasó y qué hacer (por ejemplo «Ollama no pudo cargar el modelo… reinicia Ollama») en vez de «HTTP Error 500».
-  - Botón «Probar» en Ajustes → IA y Nyssa: carga el modelo de verdad y te dice si responde.
-  - Nuevo «Conectar con Claude» (apagado por defecto): deja que la app de escritorio de Claude revise el estado de DarkStudio, lea sus registros y cambie ajustes cuando le pidas ayuda.
-  - DarkStudio guarda lo que dice su motor en registro-motor.log para poder revisar fallas.
+  - Las letras de Nyssa salen al mismo tiempo que su voz: cada frase aparece cuando empieza a decirla.
+  - Hablarle sin volver a tocar el botón: tocas 🎤, hablas y cuando haces una pausa te responde sola. Se ajusta en Ajustes → Voz → «Enviar al quedarte callado» (pausa corta, normal, larga o muy larga), o se apaga para volver al modo de dos toques.
+  - Arreglo: en Ajustes → Voz, al agregar una voz propia el texto de «Tipo de voz y velocidad» quedaba aplastado en una columna angosta. Ahora los controles bajan de línea cuando no caben, en todos los ajustes.
