@@ -1,10 +1,10 @@
-version: 0.2.8
+version: 0.2.9
 files:
-  - url: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.8/DarkStudio-Setup-0.2.8.exe
-    sha512: 7tcKbKKQDf1mFaQb60mKFEsWel8YDTayvuDorxir6SSqtu/L5Co/yx4bO0OEpaJFu08A9rpWXn1ph0T3WysaZg==
-    size: 142945964
-path: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.8/DarkStudio-Setup-0.2.8.exe
-sha512: 7tcKbKKQDf1mFaQb60mKFEsWel8YDTayvuDorxir6SSqtu/L5Co/yx4bO0OEpaJFu08A9rpWXn1ph0T3WysaZg==
-releaseDate: '2026-12-11T01:29:02.276Z'
+  - url: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.9/DarkStudio-Setup-0.2.9.exe
+    sha512: 5RksHoBGHj3mloxkzTOj3swHpvLkMlyMMYFeh5aYdvu6ikrG+Qq7pxj6Wx/j43OGSuKrmC9vG810hp7v+KfpsA==
+    size: 142946913
+path: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.9/DarkStudio-Setup-0.2.9.exe
+sha512: 5RksHoBGHj3mloxkzTOj3swHpvLkMlyMMYFeh5aYdvu6ikrG+Qq7pxj6Wx/j43OGSuKrmC9vG810hp7v+KfpsA==
+releaseDate: '2026-12-13T07:35:33.304Z'
 releaseNotes: |
-  - Crear imágenes, música o sonidos con IA ya no se vuelve lentísimo si le hablas a Nyssa mientras tanto: durante esos trabajos Nyssa piensa con el procesador (responde un poco más lenta) y deja toda la tarjeta de video al trabajo. Al terminar, vuelve sola a la tarjeta.
+  - Nyssa ya no habla a la vez que la Nyssa independiente (el asistente de toda la PC): si una está hablando, la otra espera su turno, y si le hablas a una, la otra se calla al momento.
