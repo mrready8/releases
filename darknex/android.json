@@ -1,6 +1,6 @@
 {
-  "version": "2.25.0",
-  "notes": "🔊 Al compartir una ventana (un juego, por ejemplo) desde la app de PC ya se manda su sonido, como en Discord: solo el de ese programa, sin la llamada ni otros sonidos de tu PC\n💬 Aviso claro si el sonido de una ventana no se puede mandar (por ejemplo, desde el navegador)",
-  "pub_date": "2026-12-11T01:43:12.798Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.25.0/DarkNex_2.25.0_android.apk"
+  "version": "2.26.0",
+  "notes": "🎨 Dos skins nuevas en Apariencia: Negro Puro (negro y gris plata) y Blanco Frío (clara, blanca y azul)\n👀 En Blanco Frío los textos, líneas, avisos de error y de éxito se oscurecen para que se lean bien sobre blanco",
+  "pub_date": "2026-12-13T21:32:05.881Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.26.0/DarkNex_2.26.0_android.apk"
 }
