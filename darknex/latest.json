@@ -1,15 +1,15 @@
 {
-  "version": "2.25.0",
-  "notes": "🔊 Al compartir una ventana (un juego, por ejemplo) desde la app de PC ya se manda su sonido, como en Discord: solo el de ese programa, sin la llamada ni otros sonidos de tu PC\n💬 Aviso claro si el sonido de una ventana no se puede mandar (por ejemplo, desde el navegador)",
-  "pub_date": "2026-12-11T01:43:12.798Z",
+  "version": "2.26.0",
+  "notes": "🎨 Dos skins nuevas en Apariencia: Negro Puro (negro y gris plata) y Blanco Frío (clara, blanca y azul)\n👀 En Blanco Frío los textos, líneas, avisos de error y de éxito se oscurecen para que se lean bien sobre blanco",
+  "pub_date": "2026-12-13T21:32:05.881Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDFQL2tIazdOTTR5V3pTaWlqVWhFS3gxWGFibGFmMDNLanhzQzF0akJFcXZJT2QyRG55SEt6MmIzNTZhaElFTHFHcXNpcFpWU1VrZGlMNkFRRXQ3UFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTUzMjQ1CWZpbGU6RGFya05leF8yLjI1LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMjUuMApPWW5VZURQNmZDOGR3aytsdkdxNGlpam4zWXBLdXRVZUJHaS9DajA2dE5TRFYyd21Dam1aN1VtVlpmeHRpQnU5ZTA0cC92MU44cGhtY21QbzAyNTlEdz09Cg==",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.25.0/DarkNex_2.25.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDFnb2Z1VVhVY0JnZ2gxQWpvOGNBSXp4eHlEK3RnaVJudVYydVBuRGZuMkdaTWFONTg1RlFCcFNlejNhTkNlZDRvL09zWFdKOGxuN1JNcFRZWTI5a3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTk3MzgyCWZpbGU6RGFya05leF8yLjI2LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMjYuMApTbFg2QThMbXZtSXNaWHBnQUpvcG9QbzJMUDFNV1FUTUJQZ3pScGFTTG0vQzNPYVdicTRSK2hEMHcxcXdIZzc4SEVxRjR4dnIveVpmZzErYjhya2hBZz09Cg==",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.26.0/DarkNex_2.26.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDFQL2tIazdOTTR5V3pTaWlqVWhFS3gxWGFibGFmMDNLanhzQzF0akJFcXZJT2QyRG55SEt6MmIzNTZhaElFTHFHcXNpcFpWU1VrZGlMNkFRRXQ3UFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTUzMjQ1CWZpbGU6RGFya05leF8yLjI1LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMjUuMApPWW5VZURQNmZDOGR3aytsdkdxNGlpam4zWXBLdXRVZUJHaS9DajA2dE5TRFYyd21Dam1aN1VtVlpmeHRpQnU5ZTA0cC92MU44cGhtY21QbzAyNTlEdz09Cg==",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.25.0/DarkNex_2.25.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDFnb2Z1VVhVY0JnZ2gxQWpvOGNBSXp4eHlEK3RnaVJudVYydVBuRGZuMkdaTWFONTg1RlFCcFNlejNhTkNlZDRvL09zWFdKOGxuN1JNcFRZWTI5a3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTk3MzgyCWZpbGU6RGFya05leF8yLjI2LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMjYuMApTbFg2QThMbXZtSXNaWHBnQUpvcG9QbzJMUDFNV1FUTUJQZ3pScGFTTG0vQzNPYVdicTRSK2hEMHcxcXdIZzc4SEVxRjR4dnIveVpmZzErYjhya2hBZz09Cg==",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.26.0/DarkNex_2.26.0_x64-setup.exe"
     }
   }
 }
