@@ -1,6 +1,6 @@
 {
-  "version": "2.26.0",
-  "notes": "🎨 Dos skins nuevas en Apariencia: Negro Puro (negro y gris plata) y Blanco Frío (clara, blanca y azul)\n👀 En Blanco Frío los textos, líneas, avisos de error y de éxito se oscurecen para que se lean bien sobre blanco",
-  "pub_date": "2026-12-13T21:32:05.881Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.26.0/DarkNex_2.26.0_android.apk"
+  "version": "2.26.1",
+  "notes": "🤍 Blanco Frío ya se ve claro dentro de la app: antes el fondo se quedaba negro y los paneles salían grises\n🔵 El canal elegido y los menús activos de Ajustes se leen bien en Blanco Frío",
+  "pub_date": "2026-12-13T23:24:39.839Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.26.1/DarkNex_2.26.1_android.apk"
 }
