@@ -1,15 +1,15 @@
 {
-  "version": "2.26.1",
-  "notes": "🤍 Blanco Frío ya se ve claro dentro de la app: antes el fondo se quedaba negro y los paneles salían grises\n🔵 El canal elegido y los menús activos de Ajustes se leen bien en Blanco Frío",
-  "pub_date": "2026-12-13T23:24:39.839Z",
+  "version": "2.26.2",
+  "notes": "✨ Los canales de texto ya aceptan emojis y adornos en el nombre (•『🛒』, letras pequeñas…), igual que los que vinieron de Discord",
+  "pub_date": "2026-12-15T21:33:14.912Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaCswRVBvdXFTeVRUUGlWTXRWNnFCekliNDdOSHJ2UG91S2FvdlIwT2JsMmo4RE5BTVlTK2FqYWIwaFpXaE5iVURVSHptcGxwanVyMW1yVnRycE5sOFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTk4NjU4CWZpbGU6RGFya05leF8yLjI2LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMjYuMQo2azh4WjREV2RRL2h5RjArdVU2OXlsaHNzVlBNU09uRllQdnhHYmhVMm42dnFjbzM5NklwRm56ejFDR1d0VFFmVXB4bklXMGNqZjV2cmNtVDAzZ0pEQT09Cg==",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.26.1/DarkNex_2.26.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDFaWk9rWG5Ra1pwOStJNG9KNFdNS1U3Vm1wMXVvdEZYdkxaR1RPRDBtY2c0RlE4WFZrTlRXbnFWaC9UVm00QUZxYzExN2hwZGE0MlF4a014dmZtdEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzcwMTc2CWZpbGU6RGFya05leF8yLjI2LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMjYuMgpuaC9YR3hGcWo0dE53dytKSW5vWURNOWdhVUVPai9wZHhVdURmYll3L01xT0srWWZWV3hyRVE4NWx6VWk1VjhoRytxQkxHOS9VRWw1SU5uK3dXTmhBdz09Cg==",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.26.2/DarkNex_2.26.2_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaCswRVBvdXFTeVRUUGlWTXRWNnFCekliNDdOSHJ2UG91S2FvdlIwT2JsMmo4RE5BTVlTK2FqYWIwaFpXaE5iVURVSHptcGxwanVyMW1yVnRycE5sOFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTk4NjU4CWZpbGU6RGFya05leF8yLjI2LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMjYuMQo2azh4WjREV2RRL2h5RjArdVU2OXlsaHNzVlBNU09uRllQdnhHYmhVMm42dnFjbzM5NklwRm56ejFDR1d0VFFmVXB4bklXMGNqZjV2cmNtVDAzZ0pEQT09Cg==",
-      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.26.1/DarkNex_2.26.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdE5zeW91dTZlaDFaWk9rWG5Ra1pwOStJNG9KNFdNS1U3Vm1wMXVvdEZYdkxaR1RPRDBtY2c0RlE4WFZrTlRXbnFWaC9UVm00QUZxYzExN2hwZGE0MlF4a014dmZtdEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzcwMTc2CWZpbGU6RGFya05leF8yLjI2LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMjYuMgpuaC9YR3hGcWo0dE53dytKSW5vWURNOWdhVUVPai9wZHhVdURmYll3L01xT0srWWZWV3hyRVE4NWx6VWk1VjhoRytxQkxHOS9VRWw1SU5uK3dXTmhBdz09Cg==",
+      "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.26.2/DarkNex_2.26.2_x64-setup.exe"
     }
   }
 }
