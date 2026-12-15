@@ -1,6 +1,6 @@
 {
-  "version": "2.26.1",
-  "notes": "🤍 Blanco Frío ya se ve claro dentro de la app: antes el fondo se quedaba negro y los paneles salían grises\n🔵 El canal elegido y los menús activos de Ajustes se leen bien en Blanco Frío",
-  "pub_date": "2026-12-13T23:24:39.839Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.26.1/DarkNex_2.26.1_android.apk"
+  "version": "2.26.2",
+  "notes": "✨ Los canales de texto ya aceptan emojis y adornos en el nombre (•『🛒』, letras pequeñas…), igual que los que vinieron de Discord",
+  "pub_date": "2026-12-15T21:33:14.912Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.26.2/DarkNex_2.26.2_android.apk"
 }
