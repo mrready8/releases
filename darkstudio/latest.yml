@@ -1,10 +1,10 @@
-version: 0.2.9
+version: 0.2.10
 files:
-  - url: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.9/DarkStudio-Setup-0.2.9.exe
-    sha512: 5RksHoBGHj3mloxkzTOj3swHpvLkMlyMMYFeh5aYdvu6ikrG+Qq7pxj6Wx/j43OGSuKrmC9vG810hp7v+KfpsA==
-    size: 142946913
-path: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.9/DarkStudio-Setup-0.2.9.exe
-sha512: 5RksHoBGHj3mloxkzTOj3swHpvLkMlyMMYFeh5aYdvu6ikrG+Qq7pxj6Wx/j43OGSuKrmC9vG810hp7v+KfpsA==
-releaseDate: '2026-12-13T07:35:33.304Z'
+  - url: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.10/DarkStudio-Setup-0.2.10.exe
+    sha512: yThSKPwKu8fwQQ3QIB3FDACkHRflgFh/uFS+uqpkVyDxm8gyDA0GCFeq0lCFO/61qry9HxzExV4beOUNmJrM1w==
+    size: 148402340
+path: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.10/DarkStudio-Setup-0.2.10.exe
+sha512: yThSKPwKu8fwQQ3QIB3FDACkHRflgFh/uFS+uqpkVyDxm8gyDA0GCFeq0lCFO/61qry9HxzExV4beOUNmJrM1w==
+releaseDate: '2026-12-26T06:08:21.917Z'
 releaseNotes: |
-  - Nyssa ya no habla a la vez que la Nyssa independiente (el asistente de toda la PC): si una está hablando, la otra espera su turno, y si le hablas a una, la otra se calla al momento.
+  - Quitar fondos queda mucho mejor, también con logos y letras: usa un modelo nuevo que se baja una sola vez y se comparte con Nyssa y DarkImage.
