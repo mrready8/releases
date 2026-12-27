@@ -1,6 +1,6 @@
 {
-  "version": "2.26.2",
-  "notes": "✨ Los canales de texto ya aceptan emojis y adornos en el nombre (•『🛒』, letras pequeñas…), igual que los que vinieron de Discord",
-  "pub_date": "2026-12-15T21:33:14.912Z",
-  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.26.2/DarkNex_2.26.2_android.apk"
+  "version": "2.27.0",
+  "notes": "✨ App de PC: un cometa de luz recorre el borde de la ventana con el color de tu tema. Se para si la ventana no está delante\n🖱️ Botones con brillo al pasar el ratón y onda al hacer clic\n🎨 Se cambian o se quitan en Apariencia → Luces",
+  "pub_date": "2026-12-27T23:51:04.507Z",
+  "url": "https://github.com/mrready8/releases/releases/download/darknex-v2.27.0/DarkNex_2.27.0_android.apk"
 }
