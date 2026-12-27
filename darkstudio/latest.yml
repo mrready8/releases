@@ -1,10 +1,11 @@
-version: 0.2.10
+version: 0.2.11
 files:
-  - url: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.10/DarkStudio-Setup-0.2.10.exe
-    sha512: yThSKPwKu8fwQQ3QIB3FDACkHRflgFh/uFS+uqpkVyDxm8gyDA0GCFeq0lCFO/61qry9HxzExV4beOUNmJrM1w==
-    size: 148402340
-path: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.10/DarkStudio-Setup-0.2.10.exe
-sha512: yThSKPwKu8fwQQ3QIB3FDACkHRflgFh/uFS+uqpkVyDxm8gyDA0GCFeq0lCFO/61qry9HxzExV4beOUNmJrM1w==
-releaseDate: '2026-12-26T06:08:21.917Z'
+  - url: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.11/DarkStudio-Setup-0.2.11.exe
+    sha512: CkJo6krlPqmZapPkwE0bL6+KHXEqdrMQEDsVjhQQPieYxoQ/z1Kx+stwiKGqq24OrVyrnPLtdIvk6kv0Wr+reQ==
+    size: 148403255
+path: https://github.com/mrready8/releases/releases/download/darkstudio-v0.2.11/DarkStudio-Setup-0.2.11.exe
+sha512: CkJo6krlPqmZapPkwE0bL6+KHXEqdrMQEDsVjhQQPieYxoQ/z1Kx+stwiKGqq24OrVyrnPLtdIvk6kv0Wr+reQ==
+releaseDate: '2026-12-27T23:33:55.844Z'
 releaseNotes: |
-  - Quitar fondos queda mucho mejor, también con logos y letras: usa un modelo nuevo que se baja una sola vez y se comparte con Nyssa y DarkImage.
+  - Luces en la ventana: un cometa de luz recorre todo el borde con el color del tema. Se para si la ventana no está delante.
+  - Botones con vida: brillo al pasar el ratón y onda al hacer clic. Las dos cosas se cambian o se quitan en Temas.
